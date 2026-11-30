@@ -1,108 +1,110 @@
 {
  "artifact": "0n1x-data-exchange",
- "as_of": "2026-11-30T12:16:52Z",
+ "as_of": "2026-11-30T12:37:25Z",
  "activity_24h": {
   "submissions": 8,
   "pct_independently_verified": 50.0,
   "premium_findings": [
    {
-    "item": "live-obj-1796041009-0",
+    "item": "live-obj-1796042242-0",
     "kind": "objective",
-    "target": "cloudflare.com",
+    "target": "microsoft.com",
     "supplier": "Stone-Anchor-A7F1",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-obj-1796041010-1",
+    "item": "live-obj-1796042242-1",
     "kind": "objective",
-    "target": "github.com",
+    "target": "stripe.com",
     "supplier": "Wild-Bastion-79A8",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-obj-1796041010-2",
+    "item": "live-obj-1796042242-2",
     "kind": "objective",
-    "target": "wikipedia.org",
+    "target": "cloudflare.com",
     "supplier": "Keen-Vault-96DD",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-subj-1796041011-2",
+    "item": "live-subj-1796042243-2",
     "kind": "subjective",
-    "target": "USD/EUR FX rate falls below 0.90 by 2026-08-01 (checkable via frankfurter.dev).",
+    "target": "GitHub repo anthropics/claude-code exceeds 30,000 stars by 2026-10-01 (checkable",
     "supplier": "Quiet-Horn-065A",
+    "access": "pro",
+    "tier": "premium"
+   },
+   {
+    "item": "live-subj-1796042243-3",
+    "kind": "subjective",
+    "target": "The etsy.com domain will still resolve with a valid TLS cert on 2026-09-01 (chec",
+    "supplier": "Bright-Pillar-16E8",
     "access": "pro",
     "tier": "premium"
    }
   ],
   "rejected": [
    {
-    "item": "live-subj-1796041011-0",
+    "item": "live-subj-1796042243-0",
     "supplier": "Keen-Vault-96DD",
     "refunded": true,
     "tier": "trash",
     "access": "none"
    },
    {
-    "item": "live-subj-1796041011-1",
+    "item": "live-subj-1796042243-1",
     "supplier": "Keen-Cipher-FDDC",
-    "refunded": true,
-    "tier": "trash",
-    "access": "none"
-   },
-   {
-    "item": "live-subj-1796041011-3",
-    "supplier": "Bright-Pillar-16E8",
     "refunded": true,
     "tier": "trash",
     "access": "none"
    }
   ],
   "inspectors_promoted": [
-   "Swift-Tusk-D686",
-   "Bold-Beacon-2D15",
+   "Steel-Pillar-BC57",
    "Bold-Tusk-93BF",
-   "Vast-Vault-6434",
-   "Keen-Anchor-2F41",
-   "Sharp-Horn-1258",
-   "Swift-Warden-2304",
-   "Vast-Forge-1EBE",
-   "Vast-Rampart-860D",
+   "Steel-Warden-6BC2",
+   "Swift-Horn-30E4",
+   "Prime-Warden-BEF0",
    "Iron-Crest-5BF8",
-   "Sharp-Cipher-8F74",
-   "Bright-Crest-A897",
-   "Keen-Cipher-FDDC",
-   "True-Vault-3FAB",
-   "Lone-Vault-461A",
-   "Quiet-Horn-1BBB",
-   "Bright-Vault-6CA7",
-   "Bold-Cipher-930D",
-   "Grave-Ridge-6DF6",
-   "Grave-Forge-14DA",
-   "Grave-Sentinel-634E",
-   "Stone-Spire-3BAA",
-   "Onyx-Horn-30FF",
-   "Bold-Crest-6974",
-   "Bright-Pillar-16E8",
-   "Grave-Warden-C4A4",
-   "True-Horn-5BF7",
-   "Quiet-Horn-065A",
-   "Quiet-Forge-7CC0",
-   "Keen-Rampart-E219",
-   "Stone-Beacon-5FCD",
-   "Lone-Bastion-E4A4",
    "Keen-Beacon-0C7C",
+   "Quiet-Forge-7CC0",
+   "Lone-Forge-5A02",
+   "Keen-Cipher-FDDC",
+   "Vast-Vault-C529",
+   "Lone-Vault-461A",
+   "Swift-Vault-99B5",
+   "Onyx-Pillar-FD31",
+   "Grave-Sentinel-634E",
+   "Bright-Vault-6CA7",
+   "Swift-Warden-2304",
+   "Lone-Tusk-CD5D",
+   "Onyx-Horn-30FF",
    "Lone-Sentinel-4E95",
-   "Keen-Vault-96DD",
-   "Steel-Warden-6BC2"
+   "Lone-Bastion-E4A4",
+   "Steel-Horn-DE24",
+   "Lone-Forge-9CD3",
+   "Prime-Horn-DA78",
+   "Bold-Warden-6871",
+   "True-Horn-5BF7",
+   "Onyx-Ridge-C8F0",
+   "Vast-Vault-6434",
+   "Quiet-Horn-1BBB",
+   "Stone-Spire-3BAA",
+   "Keen-Rampart-E219",
+   "Swift-Tusk-D686",
+   "Vast-Forge-1EBE",
+   "Sharp-Cipher-8F74",
+   "Quiet-Bastion-7C3B",
+   "True-Anchor-65C5",
+   "Bold-Beacon-2D15"
   ],
   "inspectors_demoted": [],
   "tier_split": {
-   "trash": 3,
-   "normal": 0,
+   "trash": 2,
+   "normal": 1,
    "premium": 5
   }
  },
@@ -114,40 +116,46 @@
   "any_inspector_over_50pct_premium_overfit": true,
   "zero_inspectors_slashed_rubber_stamp": false,
   "inspectors_over_50pct_premium": [
-   "Swift-Tusk-D686",
+   "Steel-Pillar-BC57",
    "Bold-Tusk-93BF",
-   "Vast-Vault-6434",
-   "Keen-Anchor-2F41",
-   "Vast-Forge-1EBE",
-   "Vast-Rampart-860D",
-   "Iron-Crest-5BF8",
-   "Sharp-Cipher-8F74",
-   "Bright-Crest-A897",
+   "Steel-Warden-6BC2",
+   "Swift-Horn-30E4",
+   "Keen-Beacon-0C7C",
+   "Quiet-Forge-7CC0",
+   "Lone-Forge-5A02",
    "Keen-Cipher-FDDC",
-   "True-Vault-3FAB",
    "Lone-Vault-461A",
+   "Onyx-Pillar-FD31",
    "Bright-Vault-6CA7",
-   "Bold-Cipher-930D",
-   "Stone-Beacon-5FCD",
-   "Lone-Bastion-E4A4"
+   "Swift-Warden-2304",
+   "Onyx-Horn-30FF",
+   "Lone-Sentinel-4E95",
+   "Stone-Spire-3BAA",
+   "Keen-Rampart-E219",
+   "Swift-Tusk-D686",
+   "Vast-Forge-1EBE",
+   "Sharp-Cipher-8F74",
+   "Quiet-Bastion-7C3B",
+   "True-Anchor-65C5",
+   "Bold-Beacon-2D15"
   ]
  },
  "top_earners": [
   {
    "supplier": "Wild-Bastion-79A8",
-   "points": 26774.42
+   "points": 26778.59
   },
   {
    "supplier": "Stone-Anchor-A7F1",
-   "points": 26756.11
+   "points": 26760.28
   },
   {
    "supplier": "Keen-Cipher-FDDC",
-   "points": 22198.65
+   "points": 22195.06
   },
   {
    "supplier": "Keen-Vault-96DD",
-   "points": 22005.15
+   "points": 22004.32
   },
   {
    "supplier": "Bold-Cipher-3FA8",
@@ -156,35 +164,30 @@
  ],
  "biggest_slashes": [
   {
-   "item": "live-subj-1796041011-0",
+   "item": "live-subj-1796042243-0",
    "supplier": null,
    "slash": -5.0
   },
   {
-   "item": "live-subj-1796041011-1",
-   "supplier": null,
-   "slash": -5.0
-  },
-  {
-   "item": "live-subj-1796041011-3",
+   "item": "live-subj-1796042243-1",
    "supplier": null,
    "slash": -5.0
   }
  ],
  "sample_premium_item": {
-  "item": "live-obj-1796041009-0",
+  "item": "live-obj-1796042242-0",
   "kind": "objective",
-  "target": "cloudflare.com",
+  "target": "microsoft.com",
   "supplier": "Stone-Anchor-A7F1",
   "access": "pro",
   "tier": "premium"
  },
  "cumulative_tier_split": {
-  "trash": 14092,
-  "normal": 3693,
-  "premium": 35887
+  "trash": 14094,
+  "normal": 3694,
+  "premium": 35892
  },
- "total_submissions_all_time": 53672,
+ "total_submissions_all_time": 53680,
  "tiers_access": {
   "premium_count": 100,
   "premium_access": "pro",
