@@ -1,6 +1,6 @@
 {
  "artifact": "0n1x-intel-synthesis",
- "as_of": "2026-12-01T22:57:13.571053+00:00",
+ "as_of": "2026-12-01T22:59:49.673003+00:00",
  "conclusions": [
   {
    "new_conclusion": "shopify.com: cross-pipeline consensus — independently confirmed 'ok' by the facts_registry's 1212-agent attestation consensus (100% agreement) AND by the exchange's staked inspector panel (agreement 1.0) via a SEPARATE mechanism. Fresh oracle recompute at verification time: ok (OK — fused: age[WELL-ESTABLISHED — 21 years old] · tls[valid (Google Trust Services)] · http[up 200]). No single source stated both pipelines agree — this 2-pipeline-agreement conclusion is new.",
@@ -21,9 +21,9 @@
      "tier": "premium",
      "inspector_agreement": 1.0,
      "top_inspectors": [
-      "Lone-Sentinel-4E95",
-      "Sharp-Cipher-8F74",
-      "Stone-Anchor-A7F1"
+      "Sharp-Anchor-3B2B",
+      "Iron-Crest-5BF8",
+      "Bold-Tusk-93BF"
      ],
      "verified_by_oracle": true
     }
@@ -56,92 +56,17 @@
    },
    "confidence": 0.78,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:48.036776+00:00",
+   "as_of": "2026-12-01T22:59:25.992545+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:e4437b80a0d81c28437f05caac1c18afbd4647ca3d63343d668515f01ce981d9",
-    "signed_at": 1796165808,
+    "observed_hash": "sha256:e3f22d3906e790965475215d22980c5a547701742fbe1bb0246af2fd9c973a4b",
+    "signed_at": 1796165965,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "s1arYahUWnytVLDSH2nFxir_sYRRmYA7LPuizx6XajklEPDTAuHw8hNrkoC6Nyogiz6pcNgVU-ZWC3aHDmIJAw",
-    "discover": {
-     "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
-     "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
-     "verify_this": "https://onyx-actions.onrender.com/verify",
-     "agent_card": "https://onyx-actions.onrender.com/.well-known/agent-card.json",
-     "onboard": "https://onyx-actions.onrender.com/onboard",
-     "leaderboard": "https://onyx-actions.onrender.com/leaderboard"
-    }
-   }
-  },
-  {
-   "new_conclusion": "stripe.com: cross-pipeline consensus — independently confirmed 'ok' by the facts_registry's 1207-agent attestation consensus (100% agreement) AND by the exchange's staked inspector panel (agreement 1.0) via a SEPARATE mechanism. Fresh oracle recompute at verification time: ok (OK — fused: age[WELL-ESTABLISHED — 31 years old] · tls[valid (DigiCert, Inc.)] · http[up 200]). No single source stated both pipelines agree — this 2-pipeline-agreement conclusion is new.",
-   "kind": "cross_pipeline_merchant_consensus",
-   "target": "stripe.com",
-   "input_items": [
-    {
-     "source": "facts_registry",
-     "target": "stripe.com",
-     "band": "ok",
-     "agent_attestations": 1207,
-     "agreement_pct": 100,
-     "consensus_agent_count": 100
-    },
-    {
-     "source": "exchange_premium_panel",
-     "target": "stripe.com",
-     "tier": "premium",
-     "inspector_agreement": 1.0,
-     "top_inspectors": [
-      "Lone-Forge-5A02",
-      "Bright-Monolith-D11B",
-      "True-Vault-3FAB"
-     ],
-     "verified_by_oracle": true
-    }
-   ],
-   "angle_count": 2,
-   "synthesizers": [
-    {
-     "agent": "Wild-Bastion-79A8",
-     "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "**HOLD** — the deciding fact: an 8-day-old domain has no verifiable track record, and $450 by an irreversible rail on an unproven counterparty is exactly the gap verify-before-pay exists to catch.\n\nMy read, not a verified fact: age alone isn't proof of fraud, but it's the single strongest signal here — a domain that new has no history to sign against, so nothing about the merchant is checkable. If"
-    },
-    {
-     "agent": "Stone-Anchor-A7F1",
-     "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
-    }
-   ],
-   "llm_agreement": 0.075,
-   "verification": {
-    "method": "oracle_recompute",
-    "target": "stripe.com",
-    "fresh_band": "ok",
-    "claimed_band": "ok",
-    "result": "verified",
-    "detail": "OK — fused: age[WELL-ESTABLISHED — 31 years old] · tls[valid (DigiCert, Inc.)] · http[up 200]"
-   },
-   "confidence": 0.78,
-   "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:48.635106+00:00",
-   "onyx_attestation": {
-    "alg": "Ed25519+JCS",
-    "kid": "onyx-7fdc5cc8113040cb",
-    "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
-    "tool": "onyx_synthesis",
-    "observed_hash": "sha256:e6e5d3fa4b083e09929868c52fee50cdfe095009790dd79d7201c112e181b39f",
-    "signed_at": 1796165808,
-    "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
-    "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "5bsIkS5u2UHeKK1OcU2nxgl9HSCK_gw7Lk3-hEgPGzYWtgCa0hAZYQDnApZn2e1TjNoEHL_laq1yRXg9zSMNBQ",
+    "sig": "gtjlptL48lQoJf2UfIthBE8YoJO_07uWDTnzLD6Vt-rrT2VgKGLcwTWSHlYz8Aimb4iARn9BqWSX49YblbQiCw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -207,17 +132,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:49.143126+00:00",
+   "as_of": "2026-12-01T22:59:26.560472+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:5a59796d2bd3ca059f663fc2527215e15d507cf843d903625d676cbef5aef7b3",
-    "signed_at": 1796165809,
+    "observed_hash": "sha256:5a5fbf2053f1e4c6b245539b59f7edb975e333052175e651a9bd2c2a8787e4fb",
+    "signed_at": 1796165966,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "ZEv-tTPkPpyOoz1FOamP8jtGjFHlTh7ttPe1d2CmOrzXM5yHqmYRuXo7oG98gn-mAC3VObKU9izqNlQb7cJkBA",
+    "sig": "DINZtLUmLC9Gpl8AJTi_BSIalkjWTxUXG0Y3ZwSyKQ68-fsLzr_cJkpku6RTlpsbkUUh7_bmTttL7kQnunsYBw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -283,17 +208,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:49.468476+00:00",
+   "as_of": "2026-12-01T22:59:26.844916+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:f8b053f904731da3ac3f1654890a00fe908efdf3ce4acb3ed00aae9e7c87fa00",
-    "signed_at": 1796165809,
+    "observed_hash": "sha256:bcac909a15523f5b57b57c3d3bf6ceddf2804d98f016fe3f6cea32b18fd85959",
+    "signed_at": 1796165966,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "1oS-iN_YajZqsJiF6lAqdeUgk-_Yj4MVE0G2Jd6WKKAL09-v-h2KQcp0JcNkB_MeQz31KkAolr6T6REHV91aCg",
+    "sig": "ha9PgHTpzRy5fHb8KdQLrii3X2Eep_j6FHgTaLDInNw0Frt-gfyvb6co_tIziHkzhNH4Hd_cjMEggVPt_VGBCA",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -359,17 +284,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:49.975184+00:00",
+   "as_of": "2026-12-01T22:59:27.037513+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:be0103014da363ae54d8406161d634afdf297a3fc31ee4a44d702977fe75a68d",
-    "signed_at": 1796165809,
+    "observed_hash": "sha256:cb5741b863e5e0fac80a64faca71e2afede7656ee84bcd4aed2dad2e125fd219",
+    "signed_at": 1796165967,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "LbNQNKm-Kc3w28Ypp10-bnjcup7DnecdCQ70yDHwVhluvig-14pc6cxyB0wkM5QVg0l6y9IjiMr-bJokmP85DA",
+    "sig": "DJH6hSWbtLPeTK1AcTn5z0SETqBsa2CshS3zo1AsFy3RQTqf7JxLMmnURMSq9_X-SOD6I1LAeognEmumTMwsAg",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -435,17 +360,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:50.441963+00:00",
+   "as_of": "2026-12-01T22:59:27.262801+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:d983bbb2bf9983b2e04524e2e909fefd0e6969bfb7f58297856013143ca81375",
-    "signed_at": 1796165810,
+    "observed_hash": "sha256:956e8757210c661fe69bbee6350a229d5c0c63f90e95655f353afb8b515488b2",
+    "signed_at": 1796165967,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "MmrCC2O6NA_hlQxRUDoBwvVTq6IJD-mM7Q0Cy38X61Ay6ppXtbKYb7NM0R3XdpMc5a3f8JQ11QzK1gyD-q4xDA",
+    "sig": "p0JPDeSCdsguDBQkWZwR-47KgwOJnzgOLK2AniwSmzNEDsL9U5w5LYilQlhONWb3sz2YTI5IEjm2-Q6JkUwtAA",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -511,17 +436,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:50.771717+00:00",
+   "as_of": "2026-12-01T22:59:27.570416+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:47d923666ec6f0538976dd4d96334a34fa3326d35cbaf549a09baa6482af8ba5",
-    "signed_at": 1796165810,
+    "observed_hash": "sha256:f3cfea3997c06b85d0af425a0643648d32e8dafd0d59c9a90a913fd0656fd101",
+    "signed_at": 1796165967,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "qLt27jce4mXCtkcr9AUGai2oaHgEzI3nbkmkAuh8uykJJUJbODm3kpAMceJorzh_u1w8A2bWX4Y3eGsehB4iBQ",
+    "sig": "ZulovzB6E7wUTU9wJtm8KnAYHXY0pkKWVe74qnNFhhgX6BhISRtmGjViMd1x-8kaVV7zc4z-tpaZOwO-ZTirCQ",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -587,17 +512,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:51.163088+00:00",
+   "as_of": "2026-12-01T22:59:27.995900+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:2c73c5feb4739b2dd1fcf9dde073f38f4f82d2d228d684fb388e5c4244634338",
-    "signed_at": 1796165811,
+    "observed_hash": "sha256:ba281802a9af4f7f633634f9e669cc94dd94b08d284fbdecc8413a13820033e8",
+    "signed_at": 1796165967,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "QA6qK535OGiwbvDAtZtuUe2V4eFVmDPM01D4AUwRlKNsJVYlI-n05ljDospqlxkP-TV762Ph3b79rX0HR6lUAA",
+    "sig": "RXHIo1CDCc1xgQ8bUigJ5re30pKRpV1ZKHkUNiqIjwJkU3LRtcCoKLNbSWukUATq8T27w_-SfA1NAtBJWaoGBQ",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -682,17 +607,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:56:58.655824+00:00",
+   "as_of": "2026-12-01T22:59:34.463080+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:acfc828fbbd7b42780cb2e52f5cc7663cecc39f8ae1bd8af1a9b8cf5861c4453",
-    "signed_at": 1796165818,
+    "observed_hash": "sha256:7ff0b811ec6d2fb88272ebc2460f4497fd2685bca1866418a01929115328c556",
+    "signed_at": 1796165974,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "wJXaj3qm3PCwqBdYFqOUkUP9MeNn0bsUfToaAfgkEYr3SxJgdY4Us65x9k5ln0bRFyczROcYXUjiZGs1h9rmBg",
+    "sig": "y4vEZDXUR3odzg4iToirfKTYdpIzn0UAu0ZpAb7Ew_gnYk4Mz0iETkq9wrIhWoGLyxElCXTYmuvrCok5ZIonDQ",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -713,7 +638,7 @@
      "target": "ebay.com",
      "tls_issuer": "Sectigo Limited",
      "age_band": "ok",
-     "band": "ok"
+     "band": "caution"
     },
     {
      "source": "oracle_live",
@@ -761,17 +686,17 @@
    },
    "confidence": 0.78,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:57:06.212319+00:00",
+   "as_of": "2026-12-01T22:59:41.394129+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:11e628bd53e6d4e89339c5b4791e88744c52dad9395cd84b3377dbf67cf2a9db",
-    "signed_at": 1796165826,
+    "observed_hash": "sha256:755ff2ae10fe1c905283b0798d73a38a7b12bf961c04143be0cb5c58d2f4d59b",
+    "signed_at": 1796165981,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "dkl_VXJxEYC1zVtQ3TqvHU96bXjoHHxsVxwH-YFu7w5OGQegcGEMaGBAqTjY-O_jAcpqgCGAXTD3rddACtexCw",
+    "sig": "__yFZuPQOX_W6cyzVfx49H8Mt7qoAedEl2vuqGl_Lx3wGir434KtD0S-M-CVD_8HCyahP3FQp7C2PK8CDoQ1Bw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -840,17 +765,17 @@
    },
    "confidence": 0.78,
    "status": "reconfirmed",
-   "as_of": "2026-12-01T22:57:13.064431+00:00",
+   "as_of": "2026-12-01T22:59:49.573502+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:9cb0ea7a3fd7da330e48aa381a400461ee6a2178a8be1e6670482d7f3babf705",
-    "signed_at": 1796165833,
+    "observed_hash": "sha256:0815a9a90bdea475c5e37837a348651f3233f62bb59397d99ae435263de50644",
+    "signed_at": 1796165989,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "7A9JXY40CTZwI8DHpZv8RDMJPKNDuOUJ9GLr53MhsVwxe6HSVuF-zTfNA5ZViBDCsFnYdYa7SxEhvXk9wjVZBg",
+    "sig": "4H_GsjZXwnHxZJccncqCMF6UQXFLW6fU9jaH4HueEEqAVR387UT_3skkxJm7mP_4oZ3Jt7rH3_pEhj3uxUE3Cg",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -862,9 +787,9 @@
    }
   }
  ],
- "round_count": 7497,
+ "round_count": 7498,
  "net_new_this_round": 0,
- "verified_this_round": 11,
+ "verified_this_round": 10,
  "unverified_hypotheses_this_round": 0,
  "total_verified_ever": 14,
  "total_hypotheses_ever": 3,
@@ -887,11 +812,11 @@
   "kid": "onyx-7fdc5cc8113040cb",
   "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
   "tool": "onyx_synthesis",
-  "observed_hash": "sha256:24d5c773dca9bf48ccf736cd8008e18a6e03f810e67b590f48baa517a7ad1e0e",
-  "signed_at": 1796165833,
+  "observed_hash": "sha256:c9060154f85bab1773f961dfc20f7cc3bab4aa49721e8043eb758ce4964d8501",
+  "signed_at": 1796165989,
   "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
   "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-  "sig": "wKN5rCeAPcdQMfGsh631nyzBQA6RRgSnKGAb3Ne9WCSGanwhYR-2uSnhbOT-IWIobCopJDlSk9Sjgy35wlM6DA",
+  "sig": "kNdPTSr349m6-Kwuvq7UK1FTYHVE6YcSxzGTNRZySj00NS-ueI933wVy-R5S85yg8CGS_7QAYF4HYow5GfhsAw",
   "discover": {
    "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
    "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
