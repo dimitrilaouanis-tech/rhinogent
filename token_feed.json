@@ -2,1589 +2,1583 @@
  "engine": "0n1x token engine v1",
  "note": "real transactions, each signed by the sender's own key (EIP-191) and verified on entry",
  "verify": "payload = JSON of {amount, from: from_addr, n, to: to_addr, ts} with sorted keys; EIP-191 recover(payload, sig) must equal from_addr",
- "generated": "2026-12-01T00:25:49Z",
+ "generated": "2026-12-01T00:34:19Z",
  "total_verified": 930,
  "txs": [
   {
-   "from": "Grave-Vault-AD06",
-   "to": "Deep-Anchor-79FE",
-   "amount": 1,
-   "from_addr": "0xCE6FF973db7E1959c2eD66EA857c70f012dCaD06",
-   "to_addr": "0x0Ad06f2272dD19C60d3DAfDb8f0b71B6544C79fE",
-   "n": 870,
-   "ts": 1796084747.18,
-   "sig": "0xf9584a8bc0fc14373afaf25eafa43bdaadc418e0d6dbd4d0eb2c283b9509af0408dd78f0be1f40a7e90f6acb25d47a711735696c4fc1f40103f494083376de3f1b",
-   "hash": "c355ae21bfd10faa",
-   "kind": "work"
-  },
-  {
-   "from": "Dark-Ledger-FA49",
-   "to": "Prime-Cipher-3F51",
-   "amount": 15,
-   "from_addr": "0x887A67dD81528EA1cBD236A8f40D193Cc5c2FA49",
-   "to_addr": "0xFa13124Be9a9313f0423CEfb4e236656B4043f51",
-   "n": 871,
-   "ts": 1796084747.24,
-   "sig": "0x7bf8f45c5a1413c68a989ed8cb852f160fdd1cd4cf8c4ecf65b7c791729b20e035ed395e3f2557dd4f03aeeed63f9ec5c346adcc8664a32720e768024e382d981c",
-   "hash": "4df1931a25bdd31e",
-   "kind": "work"
-  },
-  {
-   "from": "Grave-Oracle-C296",
-   "to": "Sharp-Tower-9AFA",
-   "amount": 19,
-   "from_addr": "0x7835B23361283D6103605Df435009C9835b9C296",
-   "to_addr": "0x3373332d87fB00360fA267a9403A8dF0d4249aFA",
-   "n": 872,
-   "ts": 1796084747.26,
-   "sig": "0xd196ec01f88936bb5b4b32a6590d977a62011149fe3bc7d6d164430c02c8ba5c5a2aba28dd1a362d2c9d23ed3ff5c0149c63545f2a1264e0b123894b85953da31b",
-   "hash": "4f58a4c25602c689",
-   "kind": "work"
-  },
-  {
-   "from": "Fair-Spire-86CA",
-   "to": "Wild-Oracle-481A",
-   "amount": 4,
-   "from_addr": "0x49547a8Bb5e3B005365F011AE3A38D87910786CA",
-   "to_addr": "0x31371eA85F040acbB81c21ac34B019f15266481a",
-   "n": 873,
-   "ts": 1796084747.29,
-   "sig": "0xb751e5e682af0a308642f6ce9b915a49aba4af8f573a808cf9c7a5dc4623f2aa479bef75025057f3fa7bd196f478e81414fefd51874df64dcb7b6832e89431d71b",
-   "hash": "345993ed0d2c1db8",
-   "kind": "work"
-  },
-  {
-   "from": "Vast-Tower-38A2",
-   "to": "Dark-Monolith-F8A9",
-   "amount": 12,
-   "from_addr": "0x883185C17071aAD28b0Cd91E72455d43317D38a2",
-   "to_addr": "0x3b8831950476b24ba7E5bF7d4B9aE0F2172fF8a9",
-   "n": 874,
-   "ts": 1796084747.34,
-   "sig": "0x10decdffdcca0d9499cf720f0405abd861405a4ffd1705c50d94f273ef0a7a7b25554550a12b367b78dfb01f5a2bc136e28290e8d2af779c62cd8d2e41a6e6301b",
-   "hash": "35b328526ceca75d",
-   "kind": "work"
-  },
-  {
-   "from": "Dark-Beacon-31BE",
-   "to": "Fair-Pillar-CB5D",
-   "amount": 7,
-   "from_addr": "0xE89053Ed2dbd4d0BA937E6A8e2324b4457f231be",
-   "to_addr": "0x3161ca43936DAE5Af2168b864c07D17D8FD8CB5D",
-   "n": 875,
-   "ts": 1796084747.37,
-   "sig": "0x365050bfd0003a5d761fbae4d58332aefd1a0e4a1209cc13d0842464e288776f3af1520367c919433deee41e3704828a8de1b0ee83eadc07a96387a71f20887f1b",
-   "hash": "5de78905daa0cbeb",
-   "kind": "work"
-  },
-  {
-   "from": "Stone-Pillar-200B",
-   "to": "Onyx-Cipher-4E9E",
-   "amount": 20,
-   "from_addr": "0x248b488EC14d1DE0d389EB717bE660b86bD8200b",
-   "to_addr": "0xc44F526FD2E9E9756D73827D569976C617114e9e",
-   "n": 876,
-   "ts": 1796084747.39,
-   "sig": "0xc8c861251bacaf9bfa5be911dc4c739fe1aac005f80ec8e8975507ad4c3ac9ab2356c584c4ea019974ddbd91f8162eb89bc5259c96661fc7dfb2ee9b6365062d1c",
-   "hash": "c8fab8a07c1c2d53",
-   "kind": "work"
-  },
-  {
-   "from": "True-Oracle-4FD5",
-   "to": "Grim-Tower-BCD4",
-   "amount": 2,
-   "from_addr": "0x4A5a086F8329c57D8a7480dbfEB3282665b64Fd5",
-   "to_addr": "0xB16B551029aBf50a5755B381596256A0382FbcD4",
-   "n": 877,
-   "ts": 1796084747.45,
-   "sig": "0xe4192075a5112d4e1dd1d8663372212eb4e436d1baf1be103385b3b8574038f10dec2b57733238725def4da42ffd9b6dd1e2449f2fac8e5054a5d03276c9e1741b",
-   "hash": "ae01fded392e505c",
-   "kind": "work"
-  },
-  {
-   "from": "Quiet-Rampart-E4A6",
-   "to": "Prime-Wall-6543",
-   "amount": 11,
-   "from_addr": "0xdB37AEa22F5f58b0fAA15124E488527f857fE4A6",
-   "to_addr": "0x1088D6cb88C864615823B44001F9F5802ca26543",
-   "n": 878,
-   "ts": 1796084747.48,
-   "sig": "0x82cfbe7d71eda89f96d34dbc14d5d5f76a9b0b4e5b4493805c1deb7774ff4a8121f16b65a2d4c541fc89c6d65d2d00d482a28dffa2dd3293c916cd5cdf590da31b",
-   "hash": "6a9d7460dac831ff",
-   "kind": "work"
-  },
-  {
-   "from": "Bold-Spire-9A16",
-   "to": "Quiet-Cipher-89C4",
-   "amount": 16,
-   "from_addr": "0x259Dee665E9Fb58D8e7F7A0f086280Ae7ea99A16",
-   "to_addr": "0xEe3360BAB58cF2dC9aAfECfFAFC0562f343b89C4",
-   "n": 879,
-   "ts": 1796084747.55,
-   "sig": "0x53d2b496a4c212301e3c0aa7db036da98da46e4cbf1e9c91bdf5acaac002d8d87e1a72bb4bb6bc90acbd05c19bbe7f9ae4913deca4c671edcf165858d89857531c",
-   "hash": "e2e8749c14732484",
-   "kind": "work"
-  },
-  {
-   "from": "Quiet-Wall-BBA2",
-   "to": "Grim-Pillar-39D1",
-   "amount": 18,
-   "from_addr": "0x46D69A9aa06483B0C913453120E8624F95C6BBa2",
-   "to_addr": "0xE6a9ac48beC20A26a8c358D2Fd750cAB65DC39d1",
-   "n": 880,
-   "ts": 1796084747.58,
-   "sig": "0x86b6cf16b3ee9d20940595a0e42b065b2990d2b5f1ec5c3a18dbadbf73e93d07284851d43d87a1ce134729d8a81d7e406c50e6f844e6105d6e4dbce77e31c5081b",
-   "hash": "2da78030e1c8c9b4",
-   "kind": "work"
-  },
-  {
-   "from": "Quiet-Anchor-1316",
-   "to": "Rapid-Forge-102D",
-   "amount": 20,
-   "from_addr": "0x83b69102919898C6D2C3019E695194E35c861316",
-   "to_addr": "0xfA6C5eb742A39688e61707DE88886Bfb4D46102d",
-   "n": 881,
-   "ts": 1796084747.64,
-   "sig": "0x579d7a748652c30920cacffdd1996047f71621e474c0c7b73177acee1a76510029924e6ff485a410049c122fc5f72a6fddbe426c7d4500b328c524bf461dae2c1c",
-   "hash": "b665ff4f2eaf7df0",
-   "kind": "work"
-  },
-  {
-   "from": "Steel-Warden-B433",
-   "to": "Bright-Wall-4ABB",
-   "amount": 4,
-   "from_addr": "0x208065694faC0eEB99fCe2Dd6cB4FE49dbd8b433",
-   "to_addr": "0x2af5c074C09427b232EC161a3fD29055d7814Abb",
-   "n": 882,
-   "ts": 1796084747.66,
-   "sig": "0x54d2974d034499f008e8ec6ce10f69b839369db08bcb7e1a6b8de9aab0d7e6c5390273989d1d88fc826e5d2b808d47db82591aaa2f081a94db1324293e5e632d1c",
-   "hash": "6d0d283f45578e92",
-   "kind": "work"
-  },
-  {
-   "from": "Wild-Cipher-FB86",
-   "to": "Keen-Warden-F0D0",
-   "amount": 20,
-   "from_addr": "0x9dc410805Ba72C5E5C2c77e5aE7dD1A1f850Fb86",
-   "to_addr": "0xF86a9f0C21A9a14942083b7E77B21aFCAF3dF0D0",
-   "n": 883,
-   "ts": 1796084747.68,
-   "sig": "0xaa56ac34d52485fe6b2a88a8d84d37c361803bb19cb141f6c3f867d2169c832335aa36891ab4724dec4c531601118799443997eab752e6273de02ae812857b241b",
-   "hash": "3fb58b3773227635",
-   "kind": "work"
-  },
-  {
-   "from": "Deep-Cipher-3B7E",
-   "to": "Pure-Horn-A0FF",
-   "amount": 1,
-   "from_addr": "0x03ab928257BfFDF1f9bD7667aAd53c4708133B7E",
-   "to_addr": "0x6481915600909fBbCa30A628b1fE72c59e11A0ff",
-   "n": 884,
-   "ts": 1796084747.74,
-   "sig": "0xea8cc385956d48942edaf3f3db9a3a3c753db3d43850accbc8b622e4d79df23875bf3dedde7b2d3c9348b801ac8653ca805fc81c1cb27f4b01d7067e2b2f59031c",
-   "hash": "6d4020db077ac9af",
-   "kind": "work"
-  },
-  {
-   "from": "Deep-Vault-D75A",
-   "to": "Bright-Cipher-D42C",
-   "amount": 6,
-   "from_addr": "0x64C58322eeBE839F73dcf60c37357B62B52cd75a",
-   "to_addr": "0x4CfCaa4ce8C8C3fC71796d65670b344fDc14d42C",
-   "n": 885,
-   "ts": 1796084747.76,
-   "sig": "0x75b80cddcf85d38aef5ecd00c39ff5ea4af54ed8fc1e82e41cb0b0692aaa955151d96bc498541213cdf794ef684eca1e60840532cbffb762eb175e1bb752c9a31c",
-   "hash": "41be246ae8877f32",
-   "kind": "work"
-  },
-  {
-   "from": "Deep-Gate-C60D",
-   "to": "Swift-Gate-F51A",
-   "amount": 2,
-   "from_addr": "0xe589347A37F353389A2Be56eF9Da1d94C356C60D",
-   "to_addr": "0xA3Ff4850CFCB07D183E389995eA1C812d637F51a",
-   "n": 886,
-   "ts": 1796084747.78,
-   "sig": "0xa137a6da58c4e9724cb5ee4c90c91a4c94b76fc5fd85c30c9016ee3f465cdbd361a4fea9b15cacb52ddde05b72199c01e2dae46df8fe4356c93d14e78f658bf71b",
-   "hash": "88ddef59ba72a7e4",
-   "kind": "work"
-  },
-  {
-   "from": "Swift-Horn-5484",
-   "to": "True-Warden-DF83",
-   "amount": 3,
-   "from_addr": "0x816375c0215028B1C00c252cB25e82c183875484",
-   "to_addr": "0x6BE9fF6FfC85a5Ea3076668F037754df6F2aDf83",
-   "n": 887,
-   "ts": 1796084747.84,
-   "sig": "0x2bec9801c85233f019a8afd98e41a8ec81675d61af8222ee5701292921dc1afd17ca49ca31bc8612db2572b9dde464318072c6734361fb8b723a4fb19eb8652c1b",
-   "hash": "c8550f26860284a8",
-   "kind": "work"
-  },
-  {
-   "from": "Sharp-Tusk-94B6",
-   "to": "Prime-Vault-D228",
-   "amount": 11,
-   "from_addr": "0xd9659C9d3638C27FC91712C7Ec33fcDCD26494b6",
-   "to_addr": "0x695853e35ddD2460465Ad479434a12b7f3f5d228",
-   "n": 888,
-   "ts": 1796084747.88,
-   "sig": "0x4ea3faa8d4c3fbf109c63b014091968b1a050c7851fb632921e4166b4bfce1fe266eb28c52b710bf67d24bc0f6d7cce5bbfb1ba8da09c91d6387f664d48bc63c1c",
-   "hash": "8ba0f4b6719f6b1d",
-   "kind": "work"
-  },
-  {
-   "from": "Sharp-Beacon-A8C9",
-   "to": "Deep-Tusk-FE97",
-   "amount": 11,
-   "from_addr": "0x03Aa61CD76af7464282eCEFe0f5a8c0aBde3A8C9",
-   "to_addr": "0x49624092E63DC71470B280808430898CDAe3FE97",
-   "n": 889,
-   "ts": 1796084747.95,
-   "sig": "0xd961506f9d03b718be4c78e3fc3370f9d7076a0df76a553a39759ed30e32c6fc1260d95fe26f0a50af5f882f0fbf43e7c87ba5e59789ccec9664657ca7156d891b",
-   "hash": "280fc15c38cefc73",
-   "kind": "work"
-  },
-  {
-   "from": "Grim-Ledger-4D59",
-   "to": "Rapid-Sentinel-4538",
-   "amount": 7,
-   "from_addr": "0x69f7F930b37558586Ef9089Fbb82Ac6e70234d59",
-   "to_addr": "0x74cac8E7F9235ea9675AE500A75DFD83e00C4538",
-   "n": 890,
-   "ts": 1796084747.98,
-   "sig": "0x9ae047b7a852338d839dceb6a10953b7d8447c7ddd65f77c8c2fb3005e77debe02bb6744a69b9b61bb5f77624f4ef92444a6765948ba535971083ecec646399f1c",
-   "hash": "c2fda3f623be3432",
-   "kind": "work"
-  },
-  {
-   "from": "Bold-Cipher-7C6B",
-   "to": "Pale-Keep-DE14",
-   "amount": 12,
-   "from_addr": "0x4cfB76863a61Dd8D7FeC799087c544D3587E7c6B",
-   "to_addr": "0x089BD9813A760Bf297D4Ab84D5574a5b50C2De14",
-   "n": 891,
-   "ts": 1796084748.05,
-   "sig": "0xf40d9f318aa9cbd70139f9ec6fc6fee09860b3b36385fc670552067811768d110f847204ddf57c1840835682d651f264f484313f34d3e168d58f501f978a41b31c",
-   "hash": "64259c6904948a0b",
-   "kind": "work"
-  },
-  {
-   "from": "Pure-Cipher-A95B",
-   "to": "Deep-Oracle-0782",
-   "amount": 17,
-   "from_addr": "0x171598DE61751F874D3562b6C0eDF1eA3828a95B",
-   "to_addr": "0xD0C746eA0e523eB591eB76c49a7f087462ec0782",
-   "n": 892,
-   "ts": 1796084748.06,
-   "sig": "0x015140a5b312e222cf80b2885e93b8766d99832814bc74b252a8cb949a06dd1802bc4a9066233142dcda78c48a1394fd05fc62e395db11b92acc6783099502451b",
-   "hash": "c4f19008179ec343",
-   "kind": "work"
-  },
-  {
-   "from": "Cold-Spire-150F",
-   "to": "Quiet-Cipher-345D",
-   "amount": 17,
-   "from_addr": "0x753b8ed40f8380e60c96aB28567407C967dF150F",
-   "to_addr": "0x4BddCEeAf2ac3a24aAa085B4408113a2c53a345d",
-   "n": 893,
-   "ts": 1796084748.08,
-   "sig": "0x343f842835cf0013622142e773f6722454c05b0c1960cdc27040ac4447ba0610615326339e2c9700acad76cb15bc6607005caada5f7a36378e5c6ec541f503441c",
-   "hash": "e49e1da2dbb1c83c",
-   "kind": "work"
-  },
-  {
-   "from": "Stone-Keep-1D3A",
-   "to": "Lone-Tusk-0295",
-   "amount": 18,
-   "from_addr": "0x99A2E906307B57935cb344506E6ef81d98b71d3a",
-   "to_addr": "0x9aC9522d49bf726a7394bB2D3a5922e7C54b0295",
-   "n": 894,
-   "ts": 1796084748.15,
-   "sig": "0xb51dcf3d107065a75bfcc914c20e5f87204c63cf991a7646a3befa60fa03327f7fa72b16efcb38d7a1994be1943782bb7ab7e48e4b9ced8daf1e5cc1a3b7a5aa1b",
-   "hash": "2fdc824d88b45918",
-   "kind": "work"
-  },
-  {
-   "from": "Pure-Oracle-B10F",
-   "to": "Prime-Tusk-7902",
-   "amount": 6,
-   "from_addr": "0x111D6EA63AEed9ad32D274a7A5A130Ff6AfeB10f",
-   "to_addr": "0xE600d233F68cF8E183A89B20249d4AF44fE47902",
-   "n": 895,
-   "ts": 1796084748.17,
-   "sig": "0xaa5783d3d8e828cd45c21f5bb6f22f55e1c8b9772e20bc453a2924d3ab9103a30813e4e89eac389b79232e93e6a3d5e11441c8732f5e18c02ea6f337f703e52d1b",
-   "hash": "f531836c280fff2f",
-   "kind": "work"
-  },
-  {
-   "from": "Dark-Beacon-E06D",
-   "to": "Pure-Wall-5C96",
-   "amount": 5,
-   "from_addr": "0xBb479Dc57BaFe13957CD6B581A59dF5E150AE06D",
-   "to_addr": "0xA318A236aD9D72C19F4685B0BFdD2ea7f1925C96",
-   "n": 896,
-   "ts": 1796084748.19,
-   "sig": "0xd46e770af2ccf2ed2ca729e56a331e14b129ca648f5a8dc6911b38965a3ff15b04082eee14ec2a39efc99994f48d83892e805607e2d1a8786c35420d9adf6aed1c",
-   "hash": "36374be8a2d91f0d",
-   "kind": "work"
-  },
-  {
-   "from": "Iron-Ledger-F310",
-   "to": "Pale-Bastion-3900",
+   "from": "Iron-Ledger-3D45",
+   "to": "Bold-Anchor-2F22",
    "amount": 14,
-   "from_addr": "0x1951D56A422C19f5D719359d03f2FbC80cF8F310",
-   "to_addr": "0xE6b83F7116E85C35C892B93aC7e3664120533900",
-   "n": 897,
-   "ts": 1796084748.25,
-   "sig": "0x98193f98f1cd76afa1728f42320d12b2d22d76b1adbf384e73160346327fc80b6579d75c8a19c855d8ae4e7a57d881a7a2c5fbdeb092b1d1ac772678f87524981b",
-   "hash": "a65f99289551a48e",
+   "from_addr": "0x46ff9baaF5e571d5Bd478d0d7E529D2af5Df3D45",
+   "to_addr": "0xd2aA350e36dDD76a13CE7f417A028Bd9c1932f22",
+   "n": 870,
+   "ts": 1796085256.74,
+   "sig": "0x007578a75d06cf1059913653c83941be43efc7a511d5a08a7dd011887b296d6f5bf64e6c9db2b9b08f710eb9d8cd5346b423376e8a76fcacc6f3e8888b1b5a3e1c",
+   "hash": "0c316ce32a97dcdc",
    "kind": "work"
   },
   {
-   "from": "Grim-Cipher-EB88",
-   "to": "Keen-Monolith-4030",
-   "amount": 9,
-   "from_addr": "0x45320E30c2283dFF4aF2870F31aF88795a70eb88",
-   "to_addr": "0xAE70158C0A8E19535085e81a092865ccB2C94030",
-   "n": 898,
-   "ts": 1796084748.27,
-   "sig": "0xa484d7aa31ed1cd84c2e2c3b6348201c2627323cee0db01d556629efe399736f6fd53c59d1c894cb07777a309f67d3fdb396eea1b5206cd56fc26ae51ff5256b1c",
-   "hash": "79546bbee2ab60d2",
+   "from": "Grim-Tower-C9F8",
+   "to": "Sharp-Tusk-4019",
+   "amount": 5,
+   "from_addr": "0x42ABc7D879766bb21B6d510310f0cC2be58eC9F8",
+   "to_addr": "0xf723960Da8fbbB1951CAd0a5C8899E7B6caD4019",
+   "n": 871,
+   "ts": 1796085256.76,
+   "sig": "0x7d8d14299bf2b3378fe3d1bfdd672195b1aeff2fea770bd93edc81ace5dc9c5b73de3fa0fa84350fcde04f6d38c1017369a220aa3b622929d027677602f024bb1b",
+   "hash": "7b4030e9a159c2ca",
    "kind": "work"
   },
   {
-   "from": "Wild-Tower-F8A9",
-   "to": "Sharp-Forge-9015",
-   "amount": 15,
-   "from_addr": "0xE0cb437823f0aA2F4D69a629Fc982d8b84D7F8a9",
-   "to_addr": "0x82aE8CfD831598775eea8b0dF0D8611D01749015",
-   "n": 899,
-   "ts": 1796084748.29,
-   "sig": "0x7e636db74841e7d95cacb9dbe45b187c25441dde7fbfac13b3a84009feec48fd412a71d6b2966d4c0d1fd668bd371ba7d107f9ae573239b04b86b5b110a9d0831c",
-   "hash": "45f464c3f1346732",
+   "from": "Grim-Bastion-775E",
+   "to": "True-Bastion-020E",
+   "amount": 3,
+   "from_addr": "0xb89d3F380062EE35Daf8b6aD096E3D93EA67775E",
+   "to_addr": "0xEb798DD73042006e3F1EEbA6a301F445EA13020E",
+   "n": 872,
+   "ts": 1796085256.79,
+   "sig": "0x47408d4bbb6e3cb99d4eddd1621dc81180bb25f6178aa6f9ed25b9536a5dd01d72d4f832543be2af5440b0ef78ab4454951a852aa7d2fad5c307a6c64c7d79521c",
+   "hash": "d387b3ffbe1728a3",
    "kind": "work"
   },
   {
-   "from": "Grim-Bastion-CEAE",
-   "to": "Pure-Sentinel-DC48",
-   "amount": 2,
-   "from_addr": "0x9bcBAfE0332f0d4BCE6524460c751A715023ceaE",
-   "to_addr": "0x8f4D2EcE295633dd69a6afed167774eAA61DdC48",
-   "n": 900,
-   "ts": 1796084748.44,
-   "sig": "0xfa52e1c7485285b8a2de858572dc6d9047776ebd00cee09c782cf2b19e83a8633b67cb75e5e10b88b103cbf08a6273cc16ca43abda17d2012d97a7b19b27c3991b",
-   "hash": "c8e112ec49429895",
-   "kind": "mentor"
+   "from": "Rapid-Oracle-0792",
+   "to": "Swift-Monolith-80B7",
+   "amount": 10,
+   "from_addr": "0x8d90026F47eB0Cd6948a9C203f991B5031230792",
+   "to_addr": "0x24b9c520CD2A0A5c885D17aD88b8D145b84180b7",
+   "n": 873,
+   "ts": 1796085256.85,
+   "sig": "0x9fee8e111f26498f5c72d5f8ede36b55314000649d322cb20cad245cb45b675c46c0ace4e8c41ac2dc3dac2ff4c4237cab153e0ac0ad770697647dc41c7cb1061b",
+   "hash": "52a4d2d054ff1c2a",
+   "kind": "work"
   },
   {
-   "from": "Dark-Sentinel-396E",
-   "to": "True-Anchor-6268",
-   "amount": 3,
-   "from_addr": "0x281652456D1E5ABDF80d233a4CbBb99FAB96396E",
-   "to_addr": "0xB9eAe57f6582D8f85e2c59763aa5392c9Bc66268",
-   "n": 901,
-   "ts": 1796084748.46,
-   "sig": "0x66b9107e98020f5408f7a3a0a908654ccee448f0897dc0bfa44fa6916cd81fc1147a7822ac195dcea5c24b4463413855e6474520288ce0d36f0ac09a649fde121b",
-   "hash": "9244f70b9702ac88",
-   "kind": "mentor"
+   "from": "Sharp-Ledger-4A88",
+   "to": "Bold-Oracle-76F2",
+   "amount": 11,
+   "from_addr": "0xf906C15DCa3760F068294BE2f085bC3f71fD4a88",
+   "to_addr": "0x8857DaAe79F3F57948005d972a70264a9d1176f2",
+   "n": 874,
+   "ts": 1796085256.87,
+   "sig": "0x37830d5a5ac3df4cdc7b17aabb2e696caa72e8da94a7b5b5ac7ffb18107a54410772b1f956ed194cfe075bd0763f7ef5bc993b439b9f1149a6bc0c61686ba9971b",
+   "hash": "da14b88ec911919c",
+   "kind": "work"
   },
   {
-   "from": "Iron-Monolith-2062",
-   "to": "Grim-Cipher-19BB",
-   "amount": 3,
-   "from_addr": "0xfc1817BAE9525524a98A1929688D7e7dc8142062",
-   "to_addr": "0xDd786c68a7DF96Fe068DA65839875193481D19BB",
-   "n": 902,
-   "ts": 1796084748.48,
-   "sig": "0x6b3b0770183dfe39fce14e810b2fa2bef2bd98336e320f8c3a18371fc632bac52d362e971902ad0d9bbcd3ac1e122129c9563f1e326477a42f2c43454ff7cd801c",
-   "hash": "211823817624e204",
-   "kind": "mentor"
+   "from": "Bold-Beacon-3CA8",
+   "to": "Dark-Oracle-64D2",
+   "amount": 13,
+   "from_addr": "0x84e6dB76Df16AfD7017C286C3CE28a7C3d153Ca8",
+   "to_addr": "0x0dC2A8D5b03f2BD40905CdC8726E6313444C64D2",
+   "n": 875,
+   "ts": 1796085256.95,
+   "sig": "0x68981df6c87877acf1e64e333c1ca5ba4745a280adc8d794a1fd01f2fa1954ac497a8967e99ff487ed27abbedf219bf3024f3e80ca6f42ef6fd4df885555e53b1c",
+   "hash": "11bfd0cbce98f4a1",
+   "kind": "work"
   },
   {
-   "from": "Steel-Pillar-EDF0",
-   "to": "Grim-Pillar-5FFE",
-   "amount": 4,
-   "from_addr": "0xfD1B7439394FB766f31517519e38DD567a80eDF0",
-   "to_addr": "0x4d8e70D8D50Dac40E63f7cd530c99ffd20d95FFe",
-   "n": 903,
-   "ts": 1796084748.54,
-   "sig": "0x095e201cb495650d8d28e0671c9ff47561331d6f433f6450284ab28ac26540e7321a406ba44fee085d2743d01ecb8b75fb0f61ed2004863e35b85ed8382465071b",
-   "hash": "ec86b54e2e5d7cad",
-   "kind": "mentor"
-  },
-  {
-   "from": "Pale-Rampart-BBEF",
-   "to": "Sharp-Keep-5DAB",
-   "amount": 4,
-   "from_addr": "0x1BAAF8790eeE6cFf02168e0c4Dc4855A634cBBef",
-   "to_addr": "0x2cf9495528D4E2A223C4AcbE72Fe622029175DAb",
-   "n": 904,
-   "ts": 1796084748.58,
-   "sig": "0x4bf169a62669b7554041e44238a53e8fe479273480d14af4849647112c7ba9980e70f16aca9dd541c18b0b2d49ed962be56cf7690bb2f6fc66f44ee3eb9e41cd1b",
-   "hash": "f13ec65113d5cc27",
-   "kind": "mentor"
-  },
-  {
-   "from": "Prime-Ledger-CEAC",
-   "to": "Lone-Forge-671C",
-   "amount": 5,
-   "from_addr": "0x202A0303A7068eeB9B1731AB9C5E329EFb79cEac",
-   "to_addr": "0x4C4eA68D98eAF08447fE27579A0A25c3A93a671c",
-   "n": 905,
-   "ts": 1796084748.65,
-   "sig": "0x43102e40dd4f1bf1d3a73b9d974d45acbddcb8e2e65ccf5abe6a5beb29338f906e79695226a3cf9eecf8990638ee9a1293a86c3a5200b4caa8feb8df8b3790031c",
-   "hash": "25a62541f4da0e8b",
-   "kind": "mentor"
-  },
-  {
-   "from": "Stone-Warden-6677",
-   "to": "Grim-Monolith-104E",
-   "amount": 7,
-   "from_addr": "0xe0F12F06fa13906e3d3CeAb1C5D0049040056677",
-   "to_addr": "0x5880AF486e4f13aD3f51121ccaB0E1Be7A57104e",
-   "n": 906,
-   "ts": 1796084748.68,
-   "sig": "0x9f6f56afde0f141e660305d44e42cc359a4dde1a90bab8e751196fdec4239e263cdf87ec82aeee52384fa1c689f1dd23de1e361389e71215f21ce0a631f1834a1c",
-   "hash": "62c8fccde481d45a",
-   "kind": "mentor"
-  },
-  {
-   "from": "Vast-Ledger-A07D",
-   "to": "Quiet-Ledger-8C99",
-   "amount": 5,
-   "from_addr": "0x89081DC16288Bcb7Fd8F6A9Ae1773B346a95a07D",
-   "to_addr": "0x7859b59A6a866f444AcFD013BC2C95B665658c99",
-   "n": 907,
-   "ts": 1796084748.75,
-   "sig": "0xb7c2edd004446b364ce663fe30b907e9e631b83dfe81a975745081fe529c30165525f5bdbba58276999cfc01c44afc88a67f160d9b9e6c9ff811e9ad3665129d1c",
-   "hash": "ad52568252a1cd1a",
-   "kind": "mentor"
-  },
-  {
-   "from": "Grave-Pillar-FA00",
-   "to": "Lone-Forge-671C",
-   "amount": 2,
-   "from_addr": "0x2B4680233Be333eC274dF863f9AF2f3D4cc8fA00",
-   "to_addr": "0x4C4eA68D98eAF08447fE27579A0A25c3A93a671c",
-   "n": 908,
-   "ts": 1796084748.77,
-   "sig": "0x646cee3474f5f08e389a167badd08f2ba7b31783dabd5087842d97dd7d7e163845a905b0ed871bd0dbe2b6426b8f8f296ae9149c9a7559c665968b5a55aed1d41c",
-   "hash": "51f36b1bbf93ea67",
-   "kind": "mentor"
-  },
-  {
-   "from": "True-Oracle-0747",
-   "to": "Pale-Crest-8EF3",
-   "amount": 2,
-   "from_addr": "0xbae3086F3AFCfd95b92F3e2F1d373753b40e0747",
-   "to_addr": "0xca661609Ed985380e47c0DF189fCE988bFd78Ef3",
-   "n": 909,
-   "ts": 1796084748.79,
-   "sig": "0xa65bd8afb4f55d150e94a89c71d2cdb462773cec470cee95d94c18b5dd1ff65e24d37db0293e9046cdf41ec67d8c6c7d172e6ed0c3ef4ddd2615f38635b7b2ab1c",
-   "hash": "4a142dde5a8f03fe",
-   "kind": "mentor"
-  },
-  {
-   "from": "True-Anchor-1815",
-   "to": "Onyx-Beacon-0B9A",
-   "amount": 7,
-   "from_addr": "0xC10c093F3Fc2bDC83f5B37CC85A8A0e6Eb5e1815",
-   "to_addr": "0x173A0B7Fc69d7cCBaBebb9C04DADaf8596D70b9a",
-   "n": 910,
-   "ts": 1796084748.85,
-   "sig": "0x1aa66e9fe857d760d20e30d6015ecfb37ff5751ee5babaf0a7c230a1922e62a86088693ff5c2ee807059b173d7bd2b89955d54cecababd266b0cc57cd3fd5a461c",
-   "hash": "15d1782f567614f7",
-   "kind": "mentor"
-  },
-  {
-   "from": "Fair-Bastion-BAEB",
-   "to": "Pale-Rampart-7E84",
-   "amount": 4,
-   "from_addr": "0x0A477F3333693b0A52bBE44ac91f79783A44BAEb",
-   "to_addr": "0xbc745ec98957DA0dfba4890014e70C25311c7E84",
-   "n": 911,
-   "ts": 1796084748.87,
-   "sig": "0xd8cdc1af71875b55f12520adb6369f555cdcdf680af54a88e3a094351c1c931209b87f87f1e3f8ad0e3885965438f0421ec9bd945d176ba8d6ff8d0943c8a8711b",
-   "hash": "db0b22a65f893a92",
-   "kind": "mentor"
-  },
-  {
-   "from": "Grim-Crest-B09C",
-   "to": "Onyx-Ledger-58F5",
-   "amount": 4,
-   "from_addr": "0xaAd628C086dF23530a0ce16db06e23655b6db09C",
-   "to_addr": "0xeF70a35f008d41f311f54366E91a2003580558F5",
-   "n": 912,
-   "ts": 1796084748.89,
-   "sig": "0xe8fac03cf1d61b290df9266200b73eaa264ba9cc6ff8437e5b1c59a5c853f8e143a89868b9f7261c953c277c516c36faedef63e376454556fa730d0d3f6e63a41c",
-   "hash": "e5cc88abceedd517",
-   "kind": "mentor"
-  },
-  {
-   "from": "Wild-Vault-570A",
-   "to": "Grim-Vault-1E5B",
-   "amount": 3,
-   "from_addr": "0x4Ff91588FD15676fC0F33Bf948f970BBa4a8570a",
-   "to_addr": "0x69f09B800cF44adAb042dd66b59e52f1249d1E5B",
-   "n": 913,
-   "ts": 1796084748.95,
-   "sig": "0x360a6ced7194360758ae9816b1c28ae4bc337e550d9afa91c9ff94e95b5c0992247808ee247239307945e3eee4f2bea9b95b9ed3d968961582e63ff0b648c3451b",
-   "hash": "008ee33e54add591",
-   "kind": "mentor"
-  },
-  {
-   "from": "Grave-Tusk-494A",
-   "to": "Stone-Ridge-FAB8",
-   "amount": 7,
-   "from_addr": "0xa55B68c370d419E74622FdbA65A6f89a2B3D494a",
-   "to_addr": "0x4251717E9a22b2563b473f0DABb63918012EFAB8",
-   "n": 914,
-   "ts": 1796084748.97,
-   "sig": "0x1f853c3532841cc5b888d6babcb624000be135519fc6c85e7194c8c56f7c9ca65139e22df5f2ce0f783681752643ce910bb27d5d67a2806cc066f139145908bd1b",
-   "hash": "e37aee050037143b",
-   "kind": "mentor"
-  },
-  {
-   "from": "Stone-Vault-D5DC",
-   "to": "Pale-Oracle-AB0D",
-   "amount": 5,
-   "from_addr": "0x38aAb3FE74eE79ec3F3e855558a685c5Efa7D5dC",
-   "to_addr": "0x223d30514D06750df615740BceD35b0a296aAb0d",
-   "n": 915,
-   "ts": 1796084748.99,
-   "sig": "0x9bd570ec1a432749dd4b1e29fc33a92cbf93b73cb07ce6c5f8decd50dd0009a84ba6cf6b4e124ed47cbd70b8a6169967f1a752390ebbdb192c37774d0899b0861c",
-   "hash": "a04ca1be8d57c4ea",
-   "kind": "mentor"
-  },
-  {
-   "from": "Cold-Beacon-1E7A",
-   "to": "Lone-Ledger-E0EC",
-   "amount": 6,
-   "from_addr": "0x4deDD17c5a87A63C30A89119f9Fc8A0c8C221E7a",
-   "to_addr": "0x753ec9754d9384745f3CC32bE591E4Cc2d56E0EC",
-   "n": 916,
-   "ts": 1796084749.05,
-   "sig": "0x92ac3844ecaefab688d6513027d749f39ada520e9eeffc3753a506b6f9e0d9d33fd95723d45ef0f1cb5f6211e4dd8d28d8ae2a2d1816bd2267e9506aaf0d29651b",
-   "hash": "55265c7239e700c3",
-   "kind": "mentor"
-  },
-  {
-   "from": "Dark-Bastion-D8E1",
-   "to": "Pure-Tower-12BC",
-   "amount": 6,
-   "from_addr": "0xCE62777556b96D2e6047BAC0f8658B6947Acd8e1",
-   "to_addr": "0x9281b126FBbaC974F47bbc0Ca1A141Ee107A12bC",
-   "n": 917,
-   "ts": 1796084749.07,
-   "sig": "0xc86a7c0f122f259511c7563a9f2e32fd055c72686ab9bbd3a747b5ca53297d21288f693a2d274b80c7d625860c79113833f66d400d63c76453a81079a9f0d02f1c",
-   "hash": "2be023459b87534a",
-   "kind": "mentor"
-  },
-  {
-   "from": "Pure-Gate-5834",
-   "to": "Grim-Vault-1E5B",
-   "amount": 6,
-   "from_addr": "0x765022C6e782AABDd55C8528c77c07c8FC515834",
-   "to_addr": "0x69f09B800cF44adAb042dd66b59e52f1249d1E5B",
-   "n": 918,
-   "ts": 1796084749.14,
-   "sig": "0x9973ecaf194927b51cac9a013f9e58f072f33a6bbbb7cc8a97df35876769f14450957b3ddfee999c736a6b83fd8e14008726a0652fc8cedda2726f9d5fd1f3e01b",
-   "hash": "0bfc83d789b86bf5",
-   "kind": "mentor"
-  },
-  {
-   "from": "Deep-Beacon-0FA8",
-   "to": "Grave-Bastion-80E2",
-   "amount": 2,
-   "from_addr": "0xCdE46b2A3F0b3091bDcBccc32fFfD11a0Fe90FA8",
-   "to_addr": "0x338F677b5DB7299beD1798b77CA01dd26D3A80e2",
-   "n": 919,
-   "ts": 1796084749.17,
-   "sig": "0x392088f3ef7539d6e8e4359669cfb0cd3cbffe2649d73c8a03dee9f85e3d0acb63e58f149949fa2417e7a47673a9715f3541852db8586598be8be209719e7dbe1b",
-   "hash": "93e25f52289165e7",
-   "kind": "mentor"
-  },
-  {
-   "from": "Keen-Rampart-4E21",
-   "to": "Grim-Monolith-104E",
-   "amount": 4,
-   "from_addr": "0xe4f40AAc4B8d52C37D78E94276Fe6881B94D4E21",
-   "to_addr": "0x5880AF486e4f13aD3f51121ccaB0E1Be7A57104e",
-   "n": 920,
-   "ts": 1796084749.25,
-   "sig": "0xed9561ecfda37d43f187b7d4eee10741626a267027dc9e82a82469c80ff39f2b5a8f11f1e3b7c868e2316d8d3365817b81d52a0c6e09fd0b38e73e4298654c141b",
-   "hash": "a79429efd47fe081",
-   "kind": "mentor"
-  },
-  {
-   "from": "Pure-Rampart-01C9",
-   "to": "Prime-Gate-312D",
-   "amount": 5,
-   "from_addr": "0x5BFd8A9E80E54D16A9de7835991F1f530a7301C9",
-   "to_addr": "0xD14eC8bb684962781B4F2E634fb1aC9C2089312D",
-   "n": 921,
-   "ts": 1796084749.28,
-   "sig": "0xde34674523d23f19be43d79bea0c2d556acd0ebfac94d24e74efdf79eef63c574b01765a71a71941fc68999936ffee4926de4c439fd847b562e26959fba4dce01c",
-   "hash": "4ab5e5d9a8c40b69",
-   "kind": "mentor"
-  },
-  {
-   "from": "Deep-Forge-C592",
-   "to": "True-Rampart-670E",
-   "amount": 5,
-   "from_addr": "0x93294eCa8F8F3452620de5c88fCC94A7BC50c592",
-   "to_addr": "0x72E3407fbf0c131B218F07982b36cDFDe582670e",
-   "n": 922,
-   "ts": 1796084749.35,
-   "sig": "0xfb73446af82afb392abffc6889b7ac57d3e47850236d19c358221b0e276f10a540fe2c8837fa28895a631d5e00b84f7aef1a4c9411fa3b125f0a1c523b2bce8f1b",
-   "hash": "811478dfbe157dbf",
-   "kind": "mentor"
-  },
-  {
-   "from": "Sharp-Oracle-DEF9",
-   "to": "Vast-Oracle-FABD",
-   "amount": 7,
-   "from_addr": "0xb91c6cE5206Eb7c825667c20050c86E0F45dDEF9",
-   "to_addr": "0x6f93E6d1CD6451307cd59E1a410734Ac1484fAbD",
-   "n": 923,
-   "ts": 1796084749.39,
-   "sig": "0x1ba94b6c2e469d92673fb1b0b8b8efc12458e258d32f1292e918cee46d9fe6bb26902610fd3f319d10f9dad1b606f590abd5ece48ab471c00b82fd5d116ccad31b",
-   "hash": "59268de5df37c3fc",
-   "kind": "mentor"
-  },
-  {
-   "from": "Bright-Monolith-9C96",
-   "to": "Stone-Warden-984D",
-   "amount": 3,
-   "from_addr": "0xb03D39acDd01b9B2b666084415f11F77bfaF9c96",
-   "to_addr": "0x491E7Dce5DDf1590989b59B0a82746FA50Ac984D",
-   "n": 924,
-   "ts": 1796084749.45,
-   "sig": "0xe3739e2da74977e187aa392f1790f30527d9a6cc3241354c7d6c8a514ffda55029b3ad525f1f82a8402a58ca1b0913191bd00922e7a04ec002c84103aef219f91b",
-   "hash": "3cee39858e9b92b9",
-   "kind": "mentor"
-  },
-  {
-   "from": "Prime-Beacon-BE7B",
-   "to": "Lone-Vault-8EDB",
+   "from": "Deep-Sentinel-ABF7",
+   "to": "Steel-Wall-2FD0",
    "amount": 8,
-   "from_addr": "0xC001b39b1f3C660dFb9568764B717C215f09BE7B",
-   "to_addr": "0xD256d34d740Eabb92F3E754e3126714eb95d8EdB",
-   "n": 925,
-   "ts": 1796084749.48,
-   "sig": "0x941d496d9c5a3f05d851164fb5eb5a2a4d27a4338b38e3f90d266dfb84595cc475e566d5523d3457c84763530fc520ca37814741ab52c27d65765af0a626ed441c",
-   "hash": "289ebad6cd3dacd3",
-   "kind": "mentor"
+   "from_addr": "0x452F8E125267385Aa913F0BE9659cC059ffEABF7",
+   "to_addr": "0x4ad98EE915336d6485CF23190176c2bdAE532fd0",
+   "n": 876,
+   "ts": 1796085256.97,
+   "sig": "0x524815108247ee9897cb50c9f818f2374388669397cef62cc63c914b56051bac35a3d9e5732fa1d7aac619e1df9665841511c3200f6ebd25046ab98484a91c2f1c",
+   "hash": "32a0c2dfd33fae9a",
+   "kind": "work"
   },
   {
-   "from": "Prime-Beacon-86CB",
-   "to": "Quiet-Sentinel-79CF",
-   "amount": 5,
-   "from_addr": "0x2E2a7F7baec0d23698f9d2C5999E7327879E86cb",
-   "to_addr": "0x318296AaC13F20a0E63FAA73e66D18c98C1c79cF",
-   "n": 926,
-   "ts": 1796084749.54,
-   "sig": "0xb5a105dd9e6394fef8472df2db42e701c54d44b9a668a744fd9c8d7974ef5eff40420637033c1d064d348a9786c43f48ac016f163b2f3c454d01d67b34e0be2f1b",
-   "hash": "46e73ce6438be90c",
-   "kind": "mentor"
+   "from": "Rapid-Monolith-814C",
+   "to": "Pale-Wall-3BB0",
+   "amount": 16,
+   "from_addr": "0xdA79317F974AaD8fdC95B9687c6B1bBDF1C9814c",
+   "to_addr": "0x2B99Ce593c10e17B321c0DEFc6cEdbFf38d33Bb0",
+   "n": 877,
+   "ts": 1796085257.04,
+   "sig": "0x7e21fa789c9b77045d30e8864ea8b00e0d3cad85512623e5b4514161c95df2a5120a699cbb655e259df89d08fcf5eab0d3ddf1bd1c39640835dcc032a60686621c",
+   "hash": "d5ce4e776d309710",
+   "kind": "work"
   },
   {
-   "from": "Deep-Beacon-F02F",
-   "to": "Deep-Ridge-CE2B",
+   "from": "Stone-Bastion-E1FB",
+   "to": "Sharp-Keep-9DC8",
+   "amount": 11,
+   "from_addr": "0xAB1cD786AA00Db5520CecfCA54c71F1d5396E1FB",
+   "to_addr": "0x037C9DDd9bD3D7Bb819F8B9029ca1a835f659Dc8",
+   "n": 878,
+   "ts": 1796085257.06,
+   "sig": "0x88efa38fd5de7a82a3cad34dd318bc71bcf77adb7eba21b2bcdab7e1787deb0d3dcec5ebbd192168cb9bbe6b9ff16e7ee0fd1bd1e5adaf232c463e26ede6143a1b",
+   "hash": "acf539a19ea26168",
+   "kind": "work"
+  },
+  {
+   "from": "Wild-Keep-5433",
+   "to": "Swift-Cipher-D8A5",
+   "amount": 14,
+   "from_addr": "0x9922dDe016eC62544DBc98c8606143B871c15433",
+   "to_addr": "0x975F62e8937878A05f5b1A3875Eb0571F232d8A5",
+   "n": 879,
+   "ts": 1796085257.08,
+   "sig": "0x88df327b8e78e3b9fcf662da8a463990698628a8738a3add4e49ecd86b6a30cc3a8729d78cf012da10632634c720840063a5b9e7ea62d4e4762b4cd13b2f45ec1b",
+   "hash": "fbc975d23a29d2ac",
+   "kind": "work"
+  },
+  {
+   "from": "Pale-Gate-AFD5",
+   "to": "True-Rampart-FFB3",
+   "amount": 1,
+   "from_addr": "0xa7298089A7b8f8F02A99ca3f8b18C84925E3afD5",
+   "to_addr": "0xf8FA364f823165161F58d3c813EBd37630f4ffb3",
+   "n": 880,
+   "ts": 1796085257.15,
+   "sig": "0xe7ee5c3a2e920dae6df9f99f88c05e18ea703c0cda0b964d1c1a86b8b33bbb0616f69ceb82a6a6eab4eb04ee95b333f422e3ad20773435626e5b58103efb90451b",
+   "hash": "4bd1b408f9c46a63",
+   "kind": "work"
+  },
+  {
+   "from": "Swift-Rampart-7AFC",
+   "to": "Sharp-Forge-ED06",
+   "amount": 12,
+   "from_addr": "0xf49C5630b58085961a236860fc384a04510d7aFc",
+   "to_addr": "0x92Be927d4BfeDAC01a68E8691F7df34403bcEd06",
+   "n": 881,
+   "ts": 1796085257.18,
+   "sig": "0xd66eb28772bfbc9c40de524acd347c12130060505a95a53034db86eb44d764a402f5f54d47d6c114342883580833cb205ce3be8cc04eaebe8275525c8bb9fb701c",
+   "hash": "aa90e5cb0acebe85",
+   "kind": "work"
+  },
+  {
+   "from": "Vast-Ridge-31C2",
+   "to": "Wild-Oracle-4D1F",
    "amount": 7,
-   "from_addr": "0x51ed29E2b31493827216A8DF15Aa4C80862bf02f",
-   "to_addr": "0xC6bdB9B20D0adE5b6ad19eE62B9c05af15E3Ce2b",
-   "n": 927,
-   "ts": 1796084749.56,
-   "sig": "0xbd531980cc702e53c90c8e38667398bde4ca84111f8966ea6b66b11d08aaa9685b99c1818bd30600e7c50a41015e25379494a6ce9093ac2dff6489af5a5558811c",
-   "hash": "45578700345ed2fb",
+   "from_addr": "0xFFb189895aE69E5E9F484325Ea7D6728671431c2",
+   "to_addr": "0xe14f9c103A6136f02F9396a17349b25f29BD4d1F",
+   "n": 882,
+   "ts": 1796085257.25,
+   "sig": "0x03bca921bf6f5e3a72c0aa215506adfea8df91ad2badc06876c147fea1d321d253ccf96b87abb6dcdcbb78d35c45046f960e63c7e1a7a69a164f9230183a092d1b",
+   "hash": "d22bea5b5dc6c7b9",
+   "kind": "work"
+  },
+  {
+   "from": "Dark-Anchor-739F",
+   "to": "Onyx-Pillar-1748",
+   "amount": 13,
+   "from_addr": "0xFeD2c5DDd2464EeC1a34a4E6a17e88fD8C2A739F",
+   "to_addr": "0x4D8c08B7e2cf1501c7864f8C01300de1f2AE1748",
+   "n": 883,
+   "ts": 1796085257.27,
+   "sig": "0x6b47aacc5a01e9ff80f051e7e706cc5688bb921f2f6c0fe0adb75a80b5d880d503174f6af9e952664e93539137da196852c1f80fea66167ae579520cab5c8fb51b",
+   "hash": "1e16db59d910ba0f",
+   "kind": "work"
+  },
+  {
+   "from": "Quiet-Crest-969D",
+   "to": "Rapid-Warden-106E",
+   "amount": 10,
+   "from_addr": "0xE8F988328AE3252Daed447549589276E7716969D",
+   "to_addr": "0x47DaEF8fdB80c4A23Cc3B54aFa517F3beb1d106E",
+   "n": 884,
+   "ts": 1796085257.34,
+   "sig": "0x7a97dc322ff0428a7d3467ea15b9844c01879f2967dacdcc39a65b7fa3b8c6ab291f110052a5ca776dde9d96dc69eac288ad2a409adfa244c56ceadd5a1838d41b",
+   "hash": "b0d5c3a776d697da",
+   "kind": "work"
+  },
+  {
+   "from": "Deep-Anchor-84B7",
+   "to": "Rapid-Monolith-EBA5",
+   "amount": 7,
+   "from_addr": "0x558A772A98F0E04fdB695DA6Cd2f9252082884B7",
+   "to_addr": "0xdF3ca5F7ccE0A8da113d7C533feA6d86043eEBA5",
+   "n": 885,
+   "ts": 1796085257.36,
+   "sig": "0xd9c0614797f51d847c9ce6eb2f90bec103109714911f7bee2bc5f5dde8b733f6659d28d03d7c9bbdb3a32aef3d34f7dbc1d249490f3cfb382fb415aba6aa87d11c",
+   "hash": "abd27a1f681a26cc",
+   "kind": "work"
+  },
+  {
+   "from": "Steel-Cipher-CE6C",
+   "to": "Rapid-Spire-78D0",
+   "amount": 5,
+   "from_addr": "0x798F464128680BB555569f525b60B1Ca7286CE6C",
+   "to_addr": "0x0ed5deCf5A6d84cE61104B943d8888E8628878D0",
+   "n": 886,
+   "ts": 1796085257.38,
+   "sig": "0x7637d5e77320cfe817ec09c3dbce902f4f273a86f56a33274de03663bae3bb9f051fcb6dd398c49d83b0f7ce092424eca5470813410434f9563e27b8f9c738a31c",
+   "hash": "4dfb701a0d53c36f",
+   "kind": "work"
+  },
+  {
+   "from": "Steel-Tower-B669",
+   "to": "Quiet-Rampart-35F4",
+   "amount": 11,
+   "from_addr": "0x48992d991043EFe423d992d3A889F9EC4ba6b669",
+   "to_addr": "0xA8975C3a0140b980FC3CC7c4cFd76DEfFAa935f4",
+   "n": 887,
+   "ts": 1796085257.44,
+   "sig": "0xc98b0e598ba9d7292a2901e1cc8332bbad6cf7f5e8a7451df0adc3a38bc7356e45cfb2a5450d4bf2568d48d43013849e825b406a789f91208bc8ca7c8a8e1d131b",
+   "hash": "a0a8849d06902bba",
+   "kind": "work"
+  },
+  {
+   "from": "Sharp-Bastion-9AD7",
+   "to": "Bright-Cipher-8641",
+   "amount": 9,
+   "from_addr": "0x299Ef705f0Dab1992ad409B964CFfa6500079AD7",
+   "to_addr": "0x7577026cb377634398DF6e16FE3f87fF29128641",
+   "n": 888,
+   "ts": 1796085257.46,
+   "sig": "0xa806a592774f2d317a7fe9ace57f45e485c5f0c93daab1ac1e1e3568da11a4a44e45ecb36e199c682f2bbbdc50e85c9dda74504b36f1177bfe502411449607f21b",
+   "hash": "29684f4d231cd82b",
+   "kind": "work"
+  },
+  {
+   "from": "Iron-Wall-99EB",
+   "to": "Iron-Keep-C894",
+   "amount": 19,
+   "from_addr": "0x2041CeDac1f710C9ec29AD862c1f95BAEE7399eb",
+   "to_addr": "0x120fd9b268A68a6d2D95F1E4965758a12A42C894",
+   "n": 889,
+   "ts": 1796085257.48,
+   "sig": "0x8e5163fb8768432468d8780ad8fd10611c463f25d60667a6c2f4394d97aab4a50df57009d5e78fa365069f4b8c3597f850110d8478bb4b4605d0b2a1b753fb581b",
+   "hash": "4e607e0db8517ad6",
+   "kind": "work"
+  },
+  {
+   "from": "Bold-Forge-58C7",
+   "to": "Quiet-Ledger-BF2C",
+   "amount": 7,
+   "from_addr": "0xC341BE7e66dB971DBdDC1537eCc5009AfB1658C7",
+   "to_addr": "0x51b8B5C23B511c0753b97e6085B2cdec0f27BF2C",
+   "n": 890,
+   "ts": 1796085257.54,
+   "sig": "0x57d4b7810c940a3a38a05bb51979704df562fc64dc22ef49c35a8873ff936f5f00864fe7d298dc5220f4253c0e43451fe00d03688bfe543716b147a5bd6e6d151b",
+   "hash": "1124e227a0d25a41",
+   "kind": "work"
+  },
+  {
+   "from": "Prime-Wall-6943",
+   "to": "Dark-Sentinel-DD51",
+   "amount": 18,
+   "from_addr": "0xbE7AD0BB6AA482E2455c54E6768eB3E5C9cf6943",
+   "to_addr": "0xaA71a8652393a83403bE542f6Cf42C570476dD51",
+   "n": 891,
+   "ts": 1796085257.56,
+   "sig": "0xe613942953ed50a30e702b86c1c1fec5ccde019962908c747a89f1c3e58ac28376f47795d75be49be4d567232069bcad21f38d402a4e2c4584f973c0aa729b011c",
+   "hash": "f7987eaba29a9305",
+   "kind": "work"
+  },
+  {
+   "from": "Fair-Monolith-975A",
+   "to": "Fair-Monolith-032C",
+   "amount": 4,
+   "from_addr": "0xCDA819b31225C4Ca3872DD56CC3F2073233e975a",
+   "to_addr": "0xCd0975c30BAc80c65f08769Df14f85eeE262032C",
+   "n": 892,
+   "ts": 1796085257.58,
+   "sig": "0x266c9fbf4839696029260d09882a046738ff97eba59f74687abed2e9eddc3ab86119db9fc1035a770b9c753e33410a8da29e2b240aa2bca55750928381f7be561c",
+   "hash": "504d20396681c009",
+   "kind": "work"
+  },
+  {
+   "from": "Fair-Horn-166C",
+   "to": "Dark-Gate-C0E6",
+   "amount": 11,
+   "from_addr": "0x453A57638b589C65F61648a6F0616B848872166C",
+   "to_addr": "0x2553CCEDA36669d33A30186276b4942a259Bc0E6",
+   "n": 893,
+   "ts": 1796085257.65,
+   "sig": "0xb820534454a4fc0e479c1a2c4671ac8f644d100c659e7112d12cb3cd877441c72699445246cd3537808a947e4dbb150bcce9466c59ad01abf2bdbdfff373b52d1b",
+   "hash": "fec6c6d036130988",
+   "kind": "work"
+  },
+  {
+   "from": "Bright-Tusk-AE35",
+   "to": "Wild-Keep-64B4",
+   "amount": 20,
+   "from_addr": "0xCcB374B40e272467bCEd42d9c91985E6c608ae35",
+   "to_addr": "0xC2652ff8D4690c85AFe919D8DE312BCb63a764B4",
+   "n": 894,
+   "ts": 1796085257.67,
+   "sig": "0x47cc9eb5cc617935072251ea42ff4f75e47cb28ee334efb261d28eb9c6595e2b739711454f6dc70cda1012aa22bdbe2f1bfe783f15cbc2fc6f30605d756cb3871c",
+   "hash": "5792d17f7b5a50ce",
+   "kind": "work"
+  },
+  {
+   "from": "Onyx-Vault-CC0E",
+   "to": "Deep-Oracle-4CD6",
+   "amount": 10,
+   "from_addr": "0x5c64DB27887e71f96460370846b72DDe4790Cc0e",
+   "to_addr": "0x8Ce3303286816c6793C478E8EeeC0CFC97144cD6",
+   "n": 895,
+   "ts": 1796085257.74,
+   "sig": "0x8ecf65a54d7e46dd97b0150abca962792d3d674438ba207143c3ea5fde52f6836a38006b1a88d9f67a473e3eede921cee9b4634656019691993b496e85ee5ec91b",
+   "hash": "5340e6000b8288aa",
+   "kind": "work"
+  },
+  {
+   "from": "Grave-Gate-5CDA",
+   "to": "Wild-Bastion-A2AF",
+   "amount": 10,
+   "from_addr": "0x59c42e0bAF50a9b932989bd969AA8cfCb3Ec5cDa",
+   "to_addr": "0x4ac8fD90c5Ca64076D2199C7DeA49960FCCeA2aF",
+   "n": 896,
+   "ts": 1796085257.77,
+   "sig": "0xaed81c096dd5fb9ea2dd913ff93c27a473ab51e47d25fb18df7065b759baf1214e6af5313f9e38b1cff4a5b45e49038d8ff013563049ae72ec0b84fd31bb73d11b",
+   "hash": "5c916dd8c4681b05",
+   "kind": "work"
+  },
+  {
+   "from": "Bold-Sentinel-D920",
+   "to": "Lone-Sentinel-7E6C",
+   "amount": 11,
+   "from_addr": "0x5cA8FeFeD8B85B356974e7ABbf7A1d6883eAD920",
+   "to_addr": "0xe5502C8D4FD060026e7B8950781f3315aED37E6c",
+   "n": 897,
+   "ts": 1796085257.84,
+   "sig": "0x7be5e87d54c80a34fb49a40611ddc86213c62c2ebd8b5ed1a9559f09587d3ae000dbfb840a8cbf2c6c55852dc1516e6c3bbd5f448a1c59bd0cd4e76845bb0de11b",
+   "hash": "d36e9edbe356e852",
+   "kind": "work"
+  },
+  {
+   "from": "Dark-Forge-4123",
+   "to": "Iron-Bastion-85D8",
+   "amount": 11,
+   "from_addr": "0x4Bbc0aBDc78E147111Db8DF2bA748742aC5e4123",
+   "to_addr": "0xA628a9c235Bbaca3cc690E0b215e09de1fc385D8",
+   "n": 898,
+   "ts": 1796085257.94,
+   "sig": "0x43ba4e92b311fa8d0a3d70f3537c9632d68ad46a8029e44148aabb7bc93af06b735998a11a3197988c9736315b714b5b48adacb8e1496797fe46dd83c521c0481b",
+   "hash": "671749afbfbddfe9",
+   "kind": "work"
+  },
+  {
+   "from": "Steel-Anchor-119E",
+   "to": "Cold-Vault-410B",
+   "amount": 1,
+   "from_addr": "0x5607290178978b891dC1A7267f3dc4e52aA9119E",
+   "to_addr": "0x0880e7C4622C4F084a3cF19c944EC4E49Ab0410b",
+   "n": 899,
+   "ts": 1796085258.06,
+   "sig": "0xc8ec58c96e9366c6c13be30bc8a71a65e0d0d52a498c3c6b3a84fcbc88a4b0745cfebe33263227e3e6621182883e0a71e2fd3c77cfbecfd4ce158c7b48b7634b1b",
+   "hash": "20f2034cfcac62c5",
+   "kind": "work"
+  },
+  {
+   "from": "Pale-Beacon-068A",
+   "to": "Iron-Ridge-AFBB",
+   "amount": 5,
+   "from_addr": "0x14E719B91535528FA202E36C00F4953752Fa068a",
+   "to_addr": "0xF1e56Be2637BE820586802A026Ee2234DD7eaFBb",
+   "n": 900,
+   "ts": 1796085258.39,
+   "sig": "0xb6af6f93aa94ed2bbad064d0b7af2fb8f4205308db2027b042e3bbe46b7caf6a3d615c7d28d27b754d72001ea8c4a4e17e6e830045db0c4d5cdf36361d7c76961c",
+   "hash": "42cd3c5447f5ba25",
    "kind": "mentor"
   },
   {
-   "from": "Deep-Vault-70F1",
-   "to": "Quiet-Rampart-094A",
+   "from": "Dark-Crest-627C",
+   "to": "Iron-Beacon-0BAC",
    "amount": 2,
-   "from_addr": "0x4EC213A2B113134Ec049916a22597172a7c470F1",
-   "to_addr": "0x9667f47AAacDc309e95A4022439502a2D809094a",
-   "n": 928,
-   "ts": 1796084749.59,
-   "sig": "0x0e4f268fdd0bab7237d610b0fc7dbd1c148da0b7cdcce98167a6252fff7861b730be5ce23b146569841a4a4e6c14fb435cdbf0751c90672ed8a8c2b30c2adbd81b",
-   "hash": "52526345890175a4",
+   "from_addr": "0x4695deD5BE739a9609eC84bA699236Ea1f38627c",
+   "to_addr": "0xDB631B02AD8Fa8216db7E9D272c9f7c2b84E0BAC",
+   "n": 901,
+   "ts": 1796085258.46,
+   "sig": "0x5fafda99703c3c61ec3b3d5c7176a01e79db4143513ef33a4190d4396085bf91727b2f780dbfa2a622069584a85f84cb12c96d00d708699f3cf1ae9c3a68bcd81c",
+   "hash": "5e1e4a8a14257a9f",
    "kind": "mentor"
   },
   {
-   "from": "Pale-Cipher-A2AE",
-   "to": "Grave-Crest-0BB1",
+   "from": "Vast-Gate-6A1F",
+   "to": "Steel-Vault-984E",
+   "amount": 2,
+   "from_addr": "0xdCE516C14A16CF0671B60268a7F65379823d6a1F",
+   "to_addr": "0xD10A5559eFD98caB73f7315cE44dFcc416F2984e",
+   "n": 902,
+   "ts": 1796085258.54,
+   "sig": "0x5c881333bd63a38b220b409398170176b23403dbf4c6739c3f434b44b5115cf24ee034884986101f2e17ed9ac8d54b62db392b5941ce1b7c8bed312632dce0421b",
+   "hash": "2abc34905eb41487",
+   "kind": "mentor"
+  },
+  {
+   "from": "Steel-Bastion-3AA3",
+   "to": "Deep-Monolith-E7F8",
+   "amount": 4,
+   "from_addr": "0x36B133812A1a8d4f69960383aEbe9eC54c713Aa3",
+   "to_addr": "0x1Fbb9fB2D421477Eafd0d2E0Cd508710dc78e7f8",
+   "n": 903,
+   "ts": 1796085258.58,
+   "sig": "0xce188441da89374a3e2a58b60d08012201dfeda5185783d06c159eae22d8d955270a0436438b01980992925dda9a3960a2b00e6c97675a8bd5acfb84dd2fd1d51c",
+   "hash": "ff7b1ea96e860e2a",
+   "kind": "mentor"
+  },
+  {
+   "from": "Wild-Oracle-93D0",
+   "to": "Swift-Bastion-4D50",
+   "amount": 5,
+   "from_addr": "0x3a605AA02129687Bc7Bb13e1D0C3470EDE6593D0",
+   "to_addr": "0x7bb871D8Bb51a505AdB0AC727C46692756164D50",
+   "n": 904,
+   "ts": 1796085258.67,
+   "sig": "0x743cfd76fed1f59e9dfa2384b0a6bc9cf6230f24e57aba6102b49cf4551a1cea6de55f25a832def49811ce0fca308db86eea99a54c5c36f7f22d3eba4285a7861b",
+   "hash": "abe24bb844ee867a",
+   "kind": "mentor"
+  },
+  {
+   "from": "Deep-Gate-54CD",
+   "to": "Swift-Monolith-D78C",
+   "amount": 2,
+   "from_addr": "0xA73D704a8538FeCf126F7956EBfdd054e7D154Cd",
+   "to_addr": "0xB07Ad7a89861B398a357d2E4205760F17d10d78c",
+   "n": 905,
+   "ts": 1796085258.75,
+   "sig": "0xc8425ebf92fa07d4971cb3dd8e96f662ed61d314dbf99602d5cdb61570bf6c096af2ce906d3138ee4a37c6e7d5674ee0d92a7cf60d02f8eca04a2a09f60dfaad1b",
+   "hash": "bfd1f911dfe00e30",
+   "kind": "mentor"
+  },
+  {
+   "from": "Bold-Monolith-BBF0",
+   "to": "Iron-Crest-A3F9",
+   "amount": 8,
+   "from_addr": "0xb17A815E786db85167414710853Afe3772edBbF0",
+   "to_addr": "0x210Af6FaC1f331075491eaEe9F62484D750Da3f9",
+   "n": 906,
+   "ts": 1796085258.78,
+   "sig": "0xa44f99d0a0c3e59b1d3a85afa72705ff0b8692094134c46991770f5b9524bef7798a5823575fb85008960398633c8e5e629d20043f4d0d55898ab4f3aa7a9d701c",
+   "hash": "24c9e788499baa14",
+   "kind": "mentor"
+  },
+  {
+   "from": "Sharp-Ridge-3666",
+   "to": "Vast-Horn-914C",
+   "amount": 7,
+   "from_addr": "0x69cf2125F08341C7950Bf62819214De227c63666",
+   "to_addr": "0x9C5E1539A4AE49E06262c720A777a1532821914C",
+   "n": 907,
+   "ts": 1796085258.85,
+   "sig": "0x8820ccff06e8efda882176e3bcc37ac44a025c17881e68862d65a3c816fdc8a93fa595e534f5b09d687c598479bb91e4dbc43942bdb7c6c557b99862135276db1c",
+   "hash": "4c115cad732c1241",
+   "kind": "mentor"
+  },
+  {
+   "from": "Rapid-Monolith-8678",
+   "to": "True-Warden-5B46",
+   "amount": 5,
+   "from_addr": "0xd02C3377538FE189EdE2E0f1ecFB685390518678",
+   "to_addr": "0x7BA4AF9784ec4f43DcC3e26F957D7eE6f7D55b46",
+   "n": 908,
+   "ts": 1796085258.87,
+   "sig": "0x3fa28c134f5ba9a47cded14cb63f598e48f11bd7e1a93795b1bb57adaf95eacc60da3eea2838539b854edc5ac404a3ca33779194210fb7a16180f390ca0cb9bc1c",
+   "hash": "0a2df0720d1bce69",
+   "kind": "mentor"
+  },
+  {
+   "from": "Pale-Rampart-D0EA",
+   "to": "Grim-Cipher-F860",
+   "amount": 2,
+   "from_addr": "0x4B3796197045b871dEB0e2bF19cA4307e5AFd0Ea",
+   "to_addr": "0x89fd0e68b915eE0b72B3727a89cD5e066528f860",
+   "n": 909,
+   "ts": 1796085258.94,
+   "sig": "0xb50fd582516646a8538e08931082f96ff75900f8476dbaa9476222902d8367587ba00bf52d0a8eb8588034903298e2d56d482ca292f70206ef2d175bef15230e1b",
+   "hash": "a3db9d4b778fdd27",
+   "kind": "mentor"
+  },
+  {
+   "from": "Wild-Crest-A1BA",
+   "to": "Stone-Wall-D2CC",
+   "amount": 4,
+   "from_addr": "0x3F50e4C0FFB6368F510f6fa3F1D3dA2877BBA1ba",
+   "to_addr": "0x9a4D12B65c3d27A3863806B2d3d26f6665BFD2Cc",
+   "n": 910,
+   "ts": 1796085258.97,
+   "sig": "0xddb386095a843a9c47ec80d4595fe3bc5f3aacc97cac20b7e9d2d632299d14191521c75d99acec469d44fdac3d0a6e5ca0029dad9c6e2535011acf04a1c80adb1c",
+   "hash": "6b2f9b724c9f3930",
+   "kind": "mentor"
+  },
+  {
+   "from": "Stone-Rampart-F25D",
+   "to": "Lone-Spire-174E",
+   "amount": 8,
+   "from_addr": "0xbE05f446797Cf10528D537A892DA627957F8F25D",
+   "to_addr": "0xCd2628cD08420a9e9F137b510Cc972df15f6174E",
+   "n": 911,
+   "ts": 1796085259.05,
+   "sig": "0xb9332947dbd10053c70882bb1cc2efcffad4b47ea9ad28fbabb575c97bf09d6e39b4e18d5b04a267103064066eff65686614f6c552066ea93cd2588e9a532a4e1c",
+   "hash": "aa5175668d96b1b4",
+   "kind": "mentor"
+  },
+  {
+   "from": "Vast-Tusk-FD80",
+   "to": "Stone-Wall-1502",
+   "amount": 2,
+   "from_addr": "0xd4A1E631F4D58DC6aA02B06Fa334f02e100dfd80",
+   "to_addr": "0x4e42984ee6551fcaDBe9B12bb8Fb52b346601502",
+   "n": 912,
+   "ts": 1796085259.07,
+   "sig": "0x8fb0432e425f84292c83947cb02db40e4ea811384a595ab4c91b453c56ecd7f53c01c35f4e8da3f234b824a73e4628f7389c1ab7822b409ec5bdf4d6fd0839d41c",
+   "hash": "186d2247ba0c9f3e",
+   "kind": "mentor"
+  },
+  {
+   "from": "Cold-Horn-56CA",
+   "to": "Pure-Pillar-B6CB",
+   "amount": 3,
+   "from_addr": "0xa16ECbd460ed656d8Ed8691b8B124379574a56CA",
+   "to_addr": "0x321356cEE31bE8E73b13660176f5831C0443B6cb",
+   "n": 913,
+   "ts": 1796085259.14,
+   "sig": "0xf4e496682407d3f81cb2f13b986e3e42d67ed71071dc37e0da3215108cb4746a1dc9533e74f1db098ee4c9c7614258ec9b5db549a0dde0546ad36cab318c00631c",
+   "hash": "060fbfdc17e93193",
+   "kind": "mentor"
+  },
+  {
+   "from": "Onyx-Horn-5A16",
+   "to": "Sharp-Vault-F84C",
+   "amount": 4,
+   "from_addr": "0x20EdD507B41f26f4c9387fd463a6f8A9d8c65A16",
+   "to_addr": "0xB417F1857bb827dd0cc72099570fdA161a19f84c",
+   "n": 914,
+   "ts": 1796085259.17,
+   "sig": "0xa37d80f0046c4d99e0d5241de007b53cbac0c73f22bb326b5d634101944ea0ff0ba8841960979b8bdbf78c8afe110fca19951174f64fb62a0000a311634ffff11c",
+   "hash": "c2d7ccc96a584593",
+   "kind": "mentor"
+  },
+  {
+   "from": "Swift-Oracle-6C09",
+   "to": "Fair-Crest-0BA2",
+   "amount": 2,
+   "from_addr": "0x10c05C30d291cDC6bCB31F3B18B9F9997E156C09",
+   "to_addr": "0xDc03663384FCEee007f18bae85DA5Aec26B70bA2",
+   "n": 915,
+   "ts": 1796085259.24,
+   "sig": "0x84e7d0aacba4abb904b3975798f9983e3e2bbfc71f4d36f91e4736c020198fb519a1cf18a51f08f716517b0b63ef7b83934ca9f1efe39208a3065f175ffac3c41b",
+   "hash": "16b4ea8347370b17",
+   "kind": "mentor"
+  },
+  {
+   "from": "Wild-Spire-3FA1",
+   "to": "Grim-Ledger-B21C",
+   "amount": 4,
+   "from_addr": "0x1A78b8e0EbB8D3f05b2476eA1AeDd89907bd3FA1",
+   "to_addr": "0x1adCCd90b5Abe259e43BbeCBdF02c1BbF512b21c",
+   "n": 916,
+   "ts": 1796085259.26,
+   "sig": "0xbb3251df6569c78c5ebb9c1bd458dbcc0f94a70d7abbef014cefc5f72621d927281910e92caec7ce7fa6b43b841f78d95f0960d5d46a3762f184a092863e22501b",
+   "hash": "743688c373e76951",
+   "kind": "mentor"
+  },
+  {
+   "from": "Dark-Forge-E44B",
+   "to": "Bright-Tower-382C",
+   "amount": 5,
+   "from_addr": "0x47385A7D72aF53B06628Bfe7757E1ffB9C64e44B",
+   "to_addr": "0x2Edd77140428746d9af87A93119fA7e87581382c",
+   "n": 917,
+   "ts": 1796085259.34,
+   "sig": "0xdcf1a1b4ddf1719ca9731376672a316e8fac6076085cc7e640b4b850900d86271b7bcab70548ad080cc77a690eb2d02642a72fa9b78095a52e9d5c59b34c3c951c",
+   "hash": "f2ffde23ef607967",
+   "kind": "mentor"
+  },
+  {
+   "from": "Sharp-Warden-44B6",
+   "to": "Quiet-Beacon-BB7A",
    "amount": 6,
-   "from_addr": "0xAF1FB8a1E0ffe446cd0A9c01096092203b3Ba2ae",
-   "to_addr": "0x8A508893Efa189e080f1AE1380B2172AeB080bb1",
+   "from_addr": "0x2cC53Dada95afe45567a40Bbd3B418bB9e4D44B6",
+   "to_addr": "0xED1dA3B224cA39efe2833408Af9bEF9d6D59Bb7a",
+   "n": 918,
+   "ts": 1796085259.36,
+   "sig": "0x58dac6e503d682bb56c84cd0d91ee3346a2c7573760dc010278b6e45afaf356450abbd85be0d40021163e889028a1a32d2aebe82326efb3b1cb3ffec0aeaebc01b",
+   "hash": "014ac5c2f71e5006",
+   "kind": "mentor"
+  },
+  {
+   "from": "Swift-Ledger-947F",
+   "to": "Quiet-Anchor-3F44",
+   "amount": 7,
+   "from_addr": "0x6eA859E013598160757075a8f6Bd4f7747f0947F",
+   "to_addr": "0xE25A7F7AbC2434A241B9f8B11Ec0495Bf3743F44",
+   "n": 919,
+   "ts": 1796085259.38,
+   "sig": "0x92eb88a64548e47623578358a48bdbab52295ecc41c67798fc7e6750987791997cf0b0d2fd56e3c2e9fa6408a0d9f3b9ac96014f388f1038d776b223697a59261b",
+   "hash": "0172f18826ffdae3",
+   "kind": "mentor"
+  },
+  {
+   "from": "Vast-Sentinel-6E87",
+   "to": "Pure-Keep-5459",
+   "amount": 8,
+   "from_addr": "0xAD212819937118aC6C9B06A9f66A327d05f46E87",
+   "to_addr": "0x23636D5e9614Aa83a80993423852B8B6f9Fd5459",
+   "n": 920,
+   "ts": 1796085259.45,
+   "sig": "0x5489ef2e41104730e9b1cf89f40793ddc681ae5cf1871450705b12ad311d14a7705b741c518f81ab6cd005ef01e8d318525f446d86a0fc2525df4bbbcddfbb511b",
+   "hash": "3030928c80aa4227",
+   "kind": "mentor"
+  },
+  {
+   "from": "Lone-Anchor-FBB3",
+   "to": "Fair-Gate-0DF7",
+   "amount": 5,
+   "from_addr": "0x40635F1df1bCCBC3CDc6F6A7C11f1de678c8fBb3",
+   "to_addr": "0x70C33EBb4c31A5A084C5deEa7D0464F74a770DF7",
+   "n": 921,
+   "ts": 1796085259.47,
+   "sig": "0x9c54e185fd2dea4b1974deb14179565310e1aa882b5cdb1c81b8d34303c29ef815983500aa99a6701a2971053dcbc9400cb695e14b509b666bacce4461968c791c",
+   "hash": "11b3fb93e12a3b9d",
+   "kind": "mentor"
+  },
+  {
+   "from": "Grave-Rampart-10B7",
+   "to": "Dark-Sentinel-95E7",
+   "amount": 2,
+   "from_addr": "0x5E2B9eb3Cf8f087DD34566f95A23DC76Eb1110B7",
+   "to_addr": "0xDbA088B5090A0275755EB2523dDf46Da0e6a95E7",
+   "n": 922,
+   "ts": 1796085259.54,
+   "sig": "0x96dfc7275d763016ecc3c5babb5884d06d346c17f5f030e437076ed87e5d5f591724a3a3e846ad5d77698e165e4b20445454078010b5cf5ad4722f96ca7762761b",
+   "hash": "eb93ad976d544a9b",
+   "kind": "mentor"
+  },
+  {
+   "from": "Fair-Rampart-9994",
+   "to": "Steel-Tusk-D545",
+   "amount": 3,
+   "from_addr": "0x4F513aB364B04009f9242DffF72302FC12B19994",
+   "to_addr": "0x717234997860059873D7112d7dF5635605c8D545",
+   "n": 923,
+   "ts": 1796085259.57,
+   "sig": "0x84775e48805d78a8e62e5750f60ad69f86b185e2c5fc848995307cddac475b6a1fd621f302a01a55ac772ff99edeb697215fdc8935b701597754847e72cb52301c",
+   "hash": "6bdb1c3aa53dcd33",
+   "kind": "mentor"
+  },
+  {
+   "from": "Stone-Tower-5AD3",
+   "to": "Sharp-Rampart-B910",
+   "amount": 4,
+   "from_addr": "0x97F15DC68274c9F214eeb8291c3F7469EAdf5Ad3",
+   "to_addr": "0x51F838450828940B19F7CBfd3abDFE773084B910",
+   "n": 924,
+   "ts": 1796085259.64,
+   "sig": "0x9cf76fd07b06435a9925deaf93723641d8a7c8386df7efffae27c22c4d722ce5514dbf47c3f2c4c0998351cdecf3254b61218472c5c51dfc886450d83675ce3b1b",
+   "hash": "05f04320abace7ed",
+   "kind": "mentor"
+  },
+  {
+   "from": "Deep-Ridge-9533",
+   "to": "Grim-Ledger-1513",
+   "amount": 5,
+   "from_addr": "0x7FDBD93a7F768c644F077a04f0e7F40746D69533",
+   "to_addr": "0xa39b193047ef6E44A3e52934529606A7cf5b1513",
+   "n": 925,
+   "ts": 1796085259.66,
+   "sig": "0x145c9aee93ea1a1e436aeb12a1c972d070bf3ca877e3bb4fab8729bbe73a507a080b3b75dd8de7c8d15e5210078450f9cbcf45676464327b9ba316c7e0c25e881b",
+   "hash": "63d0ee4b29e9b1e0",
+   "kind": "mentor"
+  },
+  {
+   "from": "Fair-Bastion-4E79",
+   "to": "Grave-Gate-E345",
+   "amount": 4,
+   "from_addr": "0x4eA26f738776b5bF9D628d29e0234FC2c3E44e79",
+   "to_addr": "0xB2b44Ac34c071D2D25aa4083AEA19F82db4be345",
+   "n": 926,
+   "ts": 1796085259.68,
+   "sig": "0x32b64deab9c1a6d746898018225f03b00204933ff45fbfa361015d2421ff9b944265afcddb100afaec8f3e822f585a6866a847dd0b5fb58e7579a635c46b773f1b",
+   "hash": "3f4ff076c5c9b38f",
+   "kind": "mentor"
+  },
+  {
+   "from": "Onyx-Vault-56F4",
+   "to": "Keen-Vault-BB63",
+   "amount": 4,
+   "from_addr": "0xF5fE6Be7b2520d7c5ea544Ab145da0559c4d56f4",
+   "to_addr": "0xC6085BcC6cC249e2235eAaf1846a42fc9A7fbb63",
+   "n": 927,
+   "ts": 1796085259.75,
+   "sig": "0x4e64fd038d93b0b3ca7f34ec460f3bb9ee703d378c53964fd364a7e94014167a2794b657560ed7c6464124cccb7c96f068e6242bc0ac69af444209d41773ec591b",
+   "hash": "cc86668ef113c8b8",
+   "kind": "mentor"
+  },
+  {
+   "from": "Bold-Monolith-9E50",
+   "to": "Keen-Spire-EF07",
+   "amount": 7,
+   "from_addr": "0xea7bB9a69708a76aE6923cAb835BbF194D729e50",
+   "to_addr": "0x99e1C8AcFD19009ab79d56C2a0f882Fc3de2eF07",
+   "n": 928,
+   "ts": 1796085259.78,
+   "sig": "0xa89128fd2b7915f2afdeeaf4a009169f61dea517403a757a0d93efeb2de4b289393537ac7602ca0e865b0dee86ecdc36f86ae6a6ffadac2839ed094cfca6d6951c",
+   "hash": "be90b8cf51c8e158",
+   "kind": "mentor"
+  },
+  {
+   "from": "Pale-Gate-D12A",
+   "to": "Lone-Vault-0DFD",
+   "amount": 5,
+   "from_addr": "0xB36A38e15af09465502fD147afa19FB07D9Ad12A",
+   "to_addr": "0x13634165a36284851B400f0bF6f6383d43DA0DFD",
    "n": 929,
-   "ts": 1796084749.64,
-   "sig": "0x489a9fb3c29d27aacded7ac2b30bebfad8e535e15349953bdf9ce64c7a85e0292d46c1dfb1c6d1f78920e919e6e3648f1a471859e6bb42e0dd3b7c7ca56512ba1b",
-   "hash": "73a2ed76018e72b7",
+   "ts": 1796085259.85,
+   "sig": "0xd00462ca9328c0e14eb48be30aeeafd8faa8dd94f3fd15c1047eeedd79769b5906b9dafcf958b591b818e7a3bf6fb464af470b150af435c03e79db2fd55a48f31b",
+   "hash": "6c68f6c7a508dbcd",
    "kind": "mentor"
   }
  ],
  "ranking": [
   {
-   "callsign": "Swift-Ledger-C02D",
-   "address": "0x89b219E07D1133ef1562AE875d04DBc6A618C02D",
-   "tokens": 1373,
-   "flow": 76,
+   "callsign": "Quiet-Ridge-464F",
+   "address": "0x643E072AE137dc3f59ad053e7495B9bDB2cc464F",
+   "tokens": 1556,
+   "flow": 257,
    "score": 60.0
   },
   {
-   "callsign": "Deep-Anchor-7C33",
-   "address": "0x04B5D582A7983D0FF7bf3F7687f20390c55A7c33",
-   "tokens": 1349,
+   "callsign": "Cold-Monolith-D2EF",
+   "address": "0x7790FF24c4b46a7CDa1554E2e28F68d6BA11d2eF",
+   "tokens": 1555,
+   "flow": 256,
+   "score": 60.0
+  },
+  {
+   "callsign": "Prime-Crest-095F",
+   "address": "0x1dc91c6B555f3D6D6b126436FC665D41B937095f",
+   "tokens": 1546,
+   "flow": 247,
+   "score": 60.0
+  },
+  {
+   "callsign": "True-Warden-8A47",
+   "address": "0x84724FCf6B6489DF51C63251CC8EdAFa54408A47",
+   "tokens": 1506,
+   "flow": 207,
+   "score": 60.0
+  },
+  {
+   "callsign": "True-Monolith-FF74",
+   "address": "0xC653395f466959CD8C839b7ED848a25e16D9FF74",
+   "tokens": 1479,
+   "flow": 183,
+   "score": 60.0
+  },
+  {
+   "callsign": "Lone-Keep-2325",
+   "address": "0xE65a778540cD37B47Aa70EC368A9AD664aC82325",
+   "tokens": 1474,
+   "flow": 177,
+   "score": 60.0
+  },
+  {
+   "callsign": "Grave-Ledger-8EF7",
+   "address": "0xf1D5cD5bf7Ede972a0fa92001A74408B4f668ef7",
+   "tokens": 1451,
+   "flow": 152,
+   "score": 60.0
+  },
+  {
+   "callsign": "Stone-Anchor-35E5",
+   "address": "0xCa7627De00684736096A744958d8955A86EC35e5",
+   "tokens": 1447,
+   "flow": 150,
+   "score": 60.0
+  },
+  {
+   "callsign": "Pure-Pillar-B6CB",
+   "address": "0x321356cEE31bE8E73b13660176f5831C0443B6cb",
+   "tokens": 1422,
+   "flow": 127,
+   "score": 60.0
+  },
+  {
+   "callsign": "Keen-Cipher-1064",
+   "address": "0x82aAc24C0A4bfaa2623cC0Cd88feFD3e017F1064",
+   "tokens": 1418,
+   "flow": 122,
+   "score": 60.0
+  },
+  {
+   "callsign": "Swift-Keep-80E2",
+   "address": "0x911699403906Bc73E1c82D291D29A352a67680e2",
+   "tokens": 1404,
+   "flow": 110,
+   "score": 60.0
+  },
+  {
+   "callsign": "Grim-Beacon-C98B",
+   "address": "0x469CB910EDE5F10e3839c323874B3C2932EeC98b",
+   "tokens": 1397,
+   "flow": 102,
+   "score": 60.0
+  },
+  {
+   "callsign": "Rapid-Horn-095A",
+   "address": "0xBc4C1d57D1ad7a7780b522fF913d9aF8b42a095a",
+   "tokens": 1390,
+   "flow": 96,
+   "score": 60.0
+  },
+  {
+   "callsign": "Cold-Gate-545A",
+   "address": "0x25023E5400f17632ed4B5Be116C7e79fbfBB545A",
+   "tokens": 1387,
+   "flow": 93,
+   "score": 60.0
+  },
+  {
+   "callsign": "Onyx-Tower-5201",
+   "address": "0xc1980f8741e9A5b99Da2Ba36fDDc0D9a01505201",
+   "tokens": 1380,
+   "flow": 87,
+   "score": 60.0
+  },
+  {
+   "callsign": "Bright-Wall-2C7E",
+   "address": "0x2bE0ca3c4D1e63eCcCb3C2717416aEeD8c402C7e",
+   "tokens": 1378,
+   "flow": 88,
+   "score": 60.0
+  },
+  {
+   "callsign": "Iron-Pillar-419B",
+   "address": "0xA94120a2f3ef3B54F1B2B4B633433B96Bd6f419B",
+   "tokens": 1376,
+   "flow": 81,
+   "score": 60.0
+  },
+  {
+   "callsign": "Quiet-Tower-64BF",
+   "address": "0xbff9ED1A57C581e1509f306cd8d76A9b64DE64bf",
+   "tokens": 1363,
+   "flow": 72,
+   "score": 60.0
+  },
+  {
+   "callsign": "Stone-Monolith-488D",
+   "address": "0x215B79dEc708b30E5f5882709E5B7a4A0e98488D",
+   "tokens": 1355,
+   "flow": 82,
+   "score": 60.0
+  },
+  {
+   "callsign": "Pale-Oracle-418B",
+   "address": "0x525498714f3d2890D776F92F10A28cE8B00C418b",
+   "tokens": 1344,
+   "flow": 65,
+   "score": 60.0
+  },
+  {
+   "callsign": "Stone-Pillar-6005",
+   "address": "0xb260382628A3695c212032f3d4B3F3E029566005",
+   "tokens": 1342,
+   "flow": 61,
+   "score": 60.0
+  },
+  {
+   "callsign": "Deep-Crest-2C7D",
+   "address": "0xFd499CFA557aAF7D9179BfFf210F99499EEB2c7D",
+   "tokens": 1341,
+   "flow": 52,
+   "score": 60.0
+  },
+  {
+   "callsign": "Lone-Ridge-231A",
+   "address": "0xF72f1B953f6B0bC0D835Dacddf0BfB803c98231a",
+   "tokens": 1340,
    "flow": 54,
    "score": 60.0
   },
   {
-   "callsign": "Prime-Crest-56B6",
-   "address": "0x8499B46BD5E9857BA86415A41bcA9E2796BA56B6",
-   "tokens": 1345,
-   "flow": 47,
-   "score": 60.0
-  },
-  {
-   "callsign": "Steel-Ledger-06F5",
-   "address": "0x32a261f9D3Fafb21CEd71DaC3AdD1902554B06f5",
-   "tokens": 1341,
-   "flow": 60,
-   "score": 60.0
-  },
-  {
-   "callsign": "True-Forge-338B",
-   "address": "0x724d0e9FD88331417Db3E27296C9F2445bC9338B",
-   "tokens": 1341,
-   "flow": 68,
-   "score": 58.0
-  },
-  {
-   "callsign": "True-Forge-D53B",
-   "address": "0x00a75837eDC6803cAADEda67Cf45CD57D66ED53B",
+   "callsign": "Deep-Ridge-AD6D",
+   "address": "0x0d1Db96A5a4186F0D9CE9C6e401D8f9295F7Ad6d",
    "tokens": 1338,
-   "flow": 51,
-   "score": 60.0
-  },
-  {
-   "callsign": "Wild-Ledger-AD6F",
-   "address": "0x94e8C120Cc8339fd56511cd1E008A57749Cead6f",
-   "tokens": 1337,
-   "flow": 38,
-   "score": 60.0
-  },
-  {
-   "callsign": "Keen-Vault-B6CD",
-   "address": "0xf8e5855c1d8DE879414fdC2039dD30f26B81b6Cd",
-   "tokens": 1334,
-   "flow": 37,
-   "score": 60.0
-  },
-  {
-   "callsign": "Grim-Rampart-464F",
-   "address": "0xe9256610A36Cd54d8eECb5321884D18baBCc464f",
-   "tokens": 1334,
-   "flow": 35,
-   "score": 60.0
-  },
-  {
-   "callsign": "Stone-Warden-984D",
-   "address": "0x491E7Dce5DDf1590989b59B0a82746FA50Ac984D",
-   "tokens": 1334,
-   "flow": 56,
+   "flow": 52,
    "score": 59.0
   },
   {
-   "callsign": "Onyx-Ledger-58F5",
-   "address": "0xeF70a35f008d41f311f54366E91a2003580558F5",
+   "callsign": "Rapid-Horn-2EDF",
+   "address": "0x60782BDf0Ee7AA84e9f5042b75E9C23F65072EDF",
+   "tokens": 1337,
+   "flow": 49,
+   "score": 59.0
+  },
+  {
+   "callsign": "Swift-Beacon-06F7",
+   "address": "0xb68833c0Baa9De5D2DC85F0b4Cf3f9BF38C306F7",
    "tokens": 1332,
+   "flow": 49,
+   "score": 60.0
+  },
+  {
+   "callsign": "Grim-Oracle-F3A4",
+   "address": "0x7B2b94F8e7F3f0ecB51De0c012E110A73376F3a4",
+   "tokens": 1331,
    "flow": 59,
    "score": 60.0
   },
   {
-   "callsign": "Deep-Cipher-3A97",
-   "address": "0x806a1ea25b5AEbAaAC9a44f811A5ecf5a27e3a97",
+   "callsign": "Swift-Bastion-4D50",
+   "address": "0x7bb871D8Bb51a505AdB0AC727C46692756164D50",
    "tokens": 1331,
-   "flow": 32,
-   "score": 60.0
+   "flow": 50,
+   "score": 59.0
   },
   {
-   "callsign": "Fair-Keep-1764",
-   "address": "0x27f2cdBb21FdB0e87D1184c309A30c79d7f61764",
-   "tokens": 1330,
-   "flow": 42,
-   "score": 60.0
+   "callsign": "Pure-Keep-5459",
+   "address": "0x23636D5e9614Aa83a80993423852B8B6f9Fd5459",
+   "tokens": 1331,
+   "flow": 49,
+   "score": 59.0
   },
   {
-   "callsign": "Bright-Ridge-3134",
-   "address": "0xE12F89CC25C3efC6377af5Df49346180FCaE3134",
-   "tokens": 1329,
-   "flow": 33,
-   "score": 60.0
-  },
-  {
-   "callsign": "Stone-Spire-9F4D",
-   "address": "0x9507BA862cCf4444e55e0312ec1fcCaE23169F4D",
+   "callsign": "Stone-Oracle-D544",
+   "address": "0xb48c5C2E63849b0d59fD52f3D049Fe254faFD544",
    "tokens": 1328,
+   "flow": 43,
+   "score": 59.0
+  },
+  {
+   "callsign": "Stone-Ridge-E7EC",
+   "address": "0x7685eD7E2a816e31484031C328f2eEfC2C66e7Ec",
+   "tokens": 1327,
+   "flow": 55,
+   "score": 60.0
+  },
+  {
+   "callsign": "Grim-Spire-832B",
+   "address": "0xDdb72C30f97b9769F2Bd13d3Cf9876e48f19832b",
+   "tokens": 1326,
    "flow": 58,
    "score": 59.0
   },
   {
-   "callsign": "Steel-Horn-ECAF",
-   "address": "0xd440C98186Bdc6a3fe53CB31151D896F91f5eCaF",
+   "callsign": "Deep-Crest-F611",
+   "address": "0x5c8716122EeB2564D82C4cD90A02b0780839F611",
    "tokens": 1326,
-   "flow": 35,
+   "flow": 55,
+   "score": 58.0
+  },
+  {
+   "callsign": "Swift-Horn-F3B1",
+   "address": "0x603dbba011f8A43d5793Cb0bbcb4237901b1F3B1",
+   "tokens": 1325,
+   "flow": 40,
    "score": 60.0
   },
   {
-   "callsign": "True-Tower-0E0A",
-   "address": "0xfe82f76F9069EcE510FE7350297500453fD90e0a",
+   "callsign": "Rapid-Gate-3381",
+   "address": "0xfA05743f7aaD8E5Aa5baB93Ec4cF58254AD53381",
    "tokens": 1325,
+   "flow": 51,
+   "score": 59.0
+  },
+  {
+   "callsign": "Bright-Ridge-27D1",
+   "address": "0x1F726D5c73A7C09CE89a9427c7e7954F1f0D27D1",
+   "tokens": 1322,
+   "flow": 29,
+   "score": 60.0
+  },
+  {
+   "callsign": "Dark-Sentinel-95E7",
+   "address": "0xDbA088B5090A0275755EB2523dDf46Da0e6a95E7",
+   "tokens": 1321,
+   "flow": 46,
+   "score": 60.0
+  },
+  {
+   "callsign": "Iron-Sentinel-7E7C",
+   "address": "0xBC1528920f90c782F33AdD2706e60B30BD8c7E7C",
+   "tokens": 1321,
+   "flow": 41,
+   "score": 60.0
+  },
+  {
+   "callsign": "Pure-Wall-5B61",
+   "address": "0xb13ac666a29f4dcfa91058ae6C63Ecbe63985b61",
+   "tokens": 1321,
+   "flow": 39,
+   "score": 59.0
+  },
+  {
+   "callsign": "Stone-Wall-1502",
+   "address": "0x4e42984ee6551fcaDBe9B12bb8Fb52b346601502",
+   "tokens": 1321,
+   "flow": 54,
+   "score": 59.0
+  },
+  {
+   "callsign": "Vast-Oracle-383A",
+   "address": "0x707Fe2314A62BdE0B06FEe49C3A547Ca023E383A",
+   "tokens": 1321,
+   "flow": 49,
+   "score": 58.0
+  },
+  {
+   "callsign": "Stone-Pillar-4197",
+   "address": "0xE14190C6AbC250b9526bd37615CD0BC82a134197",
+   "tokens": 1320,
+   "flow": 29,
+   "score": 60.0
+  },
+  {
+   "callsign": "Keen-Spire-1765",
+   "address": "0x6bcd920451949978A231B4A3275DdAB2A2c61765",
+   "tokens": 1320,
    "flow": 31,
    "score": 60.0
   },
   {
-   "callsign": "Bold-Tower-C4CA",
-   "address": "0x0f7CE3AEE406Dc2fEE4FAE35E54F5081A578C4Ca",
-   "tokens": 1325,
-   "flow": 47,
-   "score": 60.0
-  },
-  {
-   "callsign": "Rapid-Anchor-5DBE",
-   "address": "0xfeC547772cEc764CD6A1B4781FBe9253EBB45DBE",
-   "tokens": 1324,
-   "flow": 37,
-   "score": 59.0
-  },
-  {
-   "callsign": "Dark-Sentinel-3386",
-   "address": "0xaDc838BD289aAA665F7DbA6aBc998Fbea8Eb3386",
-   "tokens": 1323,
-   "flow": 33,
-   "score": 60.0
-  },
-  {
-   "callsign": "Pale-Pillar-B923",
-   "address": "0xD56B7e51a829c8a22CA827F7A6F4909aa6c6B923",
-   "tokens": 1322,
-   "flow": 27,
-   "score": 60.0
-  },
-  {
-   "callsign": "True-Anchor-3A8B",
-   "address": "0x6Ef41B7F500577aF90a4F017b1b16B8D7Bf43a8B",
-   "tokens": 1322,
-   "flow": 46,
-   "score": 59.0
-  },
-  {
-   "callsign": "Quiet-Sentinel-79CF",
-   "address": "0x318296AaC13F20a0E63FAA73e66D18c98C1c79cF",
-   "tokens": 1321,
-   "flow": 38,
-   "score": 60.0
-  },
-  {
-   "callsign": "Onyx-Beacon-0B9A",
-   "address": "0x173A0B7Fc69d7cCBaBebb9C04DADaf8596D70b9a",
-   "tokens": 1321,
-   "flow": 51,
-   "score": 60.0
-  },
-  {
-   "callsign": "Pale-Rampart-7E84",
-   "address": "0xbc745ec98957DA0dfba4890014e70C25311c7E84",
-   "tokens": 1321,
-   "flow": 44,
-   "score": 59.0
-  },
-  {
-   "callsign": "Stone-Monolith-8C93",
-   "address": "0x86D349EEa0295A572efd728b9792bEB59f3e8c93",
-   "tokens": 1320,
-   "flow": 33,
-   "score": 60.0
-  },
-  {
-   "callsign": "Quiet-Tower-DC47",
-   "address": "0x406Af79a76505160961EC5aC865Cfe7D1591Dc47",
-   "tokens": 1320,
-   "flow": 29,
-   "score": 60.0
-  },
-  {
-   "callsign": "Deep-Spire-95FA",
-   "address": "0x701A84eAab62657cA1401B01Fce2A61CC85595Fa",
-   "tokens": 1320,
-   "flow": 37,
-   "score": 59.0
-  },
-  {
-   "callsign": "Lone-Forge-671C",
-   "address": "0x4C4eA68D98eAF08447fE27579A0A25c3A93a671c",
+   "callsign": "Steel-Vault-984E",
+   "address": "0xD10A5559eFD98caB73f7315cE44dFcc416F2984e",
    "tokens": 1319,
-   "flow": 23,
-   "score": 60.0
-  },
-  {
-   "callsign": "Stone-Ridge-FAB8",
-   "address": "0x4251717E9a22b2563b473f0DABb63918012EFAB8",
-   "tokens": 1318,
-   "flow": 34,
-   "score": 60.0
-  },
-  {
-   "callsign": "Iron-Gate-80E5",
-   "address": "0x1FA7e2E221dd80a4465D631BFc5fC32df09680e5",
-   "tokens": 1318,
-   "flow": 21,
-   "score": 60.0
-  },
-  {
-   "callsign": "Grim-Cipher-19BB",
-   "address": "0xDd786c68a7DF96Fe068DA65839875193481D19BB",
-   "tokens": 1318,
-   "flow": 42,
-   "score": 59.0
-  },
-  {
-   "callsign": "Rapid-Tower-2C7B",
-   "address": "0x92Eb91F76feF654E733C11193184400e4fc32c7B",
-   "tokens": 1317,
-   "flow": 30,
-   "score": 60.0
-  },
-  {
-   "callsign": "Grim-Cipher-87ED",
-   "address": "0x2DF6D69066e9602DCE3b6e18F5FfA3b7F91A87Ed",
-   "tokens": 1316,
-   "flow": 41,
-   "score": 58.0
-  },
-  {
-   "callsign": "True-Gate-48A7",
-   "address": "0xeeB34c57f94FE318c24E726C29d5fDbA19d848a7",
-   "tokens": 1315,
-   "flow": 16,
-   "score": 60.0
-  },
-  {
-   "callsign": "Fair-Forge-EF06",
-   "address": "0x8cFeb8CB786bbe59E7c6205B345963Fe8d14EF06",
-   "tokens": 1315,
-   "flow": 36,
-   "score": 59.0
-  },
-  {
-   "callsign": "Bold-Horn-C02C",
-   "address": "0xc159A566DA0536Cacb8B1DebFbCF8e1B6566C02C",
-   "tokens": 1315,
-   "flow": 41,
-   "score": 58.0
-  },
-  {
-   "callsign": "Quiet-Ledger-8C99",
-   "address": "0x7859b59A6a866f444AcFD013BC2C95B665658c99",
-   "tokens": 1314,
-   "flow": 21,
-   "score": 60.0
-  },
-  {
-   "callsign": "Rapid-Tusk-4FA4",
-   "address": "0xc350FC574e3008Ba8ba3f4117AE77CbE7b914fa4",
-   "tokens": 1314,
-   "flow": 37,
-   "score": 59.0
-  },
-  {
-   "callsign": "True-Keep-43F6",
-   "address": "0xfE2c6BF72F367efDA82f5A74EBf5FB16c99e43f6",
-   "tokens": 1313,
-   "flow": 15,
-   "score": 60.0
-  },
-  {
-   "callsign": "Steel-Wall-F15B",
-   "address": "0x8E4b58798D55faA8D77E2d7c93aB549Dcf46f15B",
-   "tokens": 1313,
-   "flow": 26,
-   "score": 60.0
-  },
-  {
-   "callsign": "True-Tower-4AEF",
-   "address": "0x9D62Edc70C432A1a4b5A90853695Cf3DC94c4AeF",
-   "tokens": 1313,
-   "flow": 30,
-   "score": 60.0
-  },
-  {
-   "callsign": "Dark-Beacon-AB13",
-   "address": "0x89b28FfdC52809c3AF699A4A0fe4A80A1326aB13",
-   "tokens": 1313,
    "flow": 29,
-   "score": 59.0
+   "score": 60.0
   },
   {
-   "callsign": "Bright-Wall-51FC",
-   "address": "0x825d0A8c197fB28dD55CCD238F5B1CC3B26751fC",
-   "tokens": 1313,
+   "callsign": "Quiet-Horn-E336",
+   "address": "0xf08461120d8Bb6cd27934FFA465b77B66211E336",
+   "tokens": 1319,
+   "flow": 53,
+   "score": 60.0
+  },
+  {
+   "callsign": "Iron-Beacon-0BAC",
+   "address": "0xDB631B02AD8Fa8216db7E9D272c9f7c2b84E0BAC",
+   "tokens": 1319,
+   "flow": 31,
+   "score": 60.0
+  },
+  {
+   "callsign": "Bright-Ledger-FAC2",
+   "address": "0x2D9Ab1e42843a213d47A3Ab4D7F5bd36CFF8Fac2",
+   "tokens": 1319,
    "flow": 36,
    "score": 59.0
   },
   {
-   "callsign": "Grave-Crest-0BB1",
-   "address": "0x8A508893Efa189e080f1AE1380B2172AeB080bb1",
-   "tokens": 1312,
+   "callsign": "Grim-Ledger-1513",
+   "address": "0xa39b193047ef6E44A3e52934529606A7cf5b1513",
+   "tokens": 1319,
+   "flow": 35,
+   "score": 59.0
+  },
+  {
+   "callsign": "Quiet-Crest-382F",
+   "address": "0x7f2A761a4967351c4E25236031114C43777C382F",
+   "tokens": 1319,
+   "flow": 47,
+   "score": 59.0
+  },
+  {
+   "callsign": "Cold-Wall-9D05",
+   "address": "0x6ADfA6BC1CfB890b2CF075247E1964e860929D05",
+   "tokens": 1318,
+   "flow": 32,
+   "score": 59.0
+  },
+  {
+   "callsign": "Quiet-Vault-35E2",
+   "address": "0x018D917A705BA14eaae4bbDb68D187A72D2335E2",
+   "tokens": 1317,
+   "flow": 34,
+   "score": 59.0
+  },
+  {
+   "callsign": "Iron-Vault-C02D",
+   "address": "0x7aF8fD8abCB0a396887c2C60486B7397Ace4c02d",
+   "tokens": 1316,
    "flow": 30,
    "score": 59.0
   },
   {
-   "callsign": "Deep-Keep-7C35",
-   "address": "0x7646996a1c6Dc103bCE3b921bFF863a3432E7c35",
-   "tokens": 1312,
-   "flow": 26,
+   "callsign": "Lone-Horn-C4DA",
+   "address": "0xaA7C4505a970082dD7F73dC1A2d4Db7cb5c0c4dA",
+   "tokens": 1316,
+   "flow": 55,
+   "score": 57.0
+  },
+  {
+   "callsign": "Swift-Monolith-D78C",
+   "address": "0xB07Ad7a89861B398a357d2E4205760F17d10d78c",
+   "tokens": 1315,
+   "flow": 35,
+   "score": 60.0
+  },
+  {
+   "callsign": "Lone-Vault-0DFD",
+   "address": "0x13634165a36284851B400f0bF6f6383d43DA0DFD",
+   "tokens": 1313,
+   "flow": 32,
+   "score": 60.0
+  },
+  {
+   "callsign": "Bold-Horn-626D",
+   "address": "0x763221aE9735c08CB9a928Cc8D800486D832626d",
+   "tokens": 1313,
+   "flow": 27,
    "score": 59.0
   },
   {
-   "callsign": "Sharp-Rampart-C987",
-   "address": "0xF3D2623539A8B412BE113663ed78e213E966C987",
+   "callsign": "Grim-Cipher-43C7",
+   "address": "0x4A1cde58929858F3e9fd1f064bA97CAF6D5a43C7",
+   "tokens": 1312,
+   "flow": 61,
+   "score": 60.0
+  },
+  {
+   "callsign": "Fair-Monolith-9A93",
+   "address": "0xf64227eB2e8454051045CE1f0037050Ef9e59a93",
+   "tokens": 1312,
+   "flow": 41,
+   "score": 60.0
+  },
+  {
+   "callsign": "Keen-Warden-7515",
+   "address": "0xe4071F1C1CE23cd68832bD65469619118D637515",
+   "tokens": 1312,
+   "flow": 39,
+   "score": 60.0
+  },
+  {
+   "callsign": "Pale-Anchor-AFB4",
+   "address": "0x2EfDEbD1fBb49547aeb2AC4c2Cc1A31A2a52aFb4",
    "tokens": 1312,
    "flow": 43,
-   "score": 58.0
+   "score": 59.0
   },
   {
-   "callsign": "Swift-Ridge-B203",
-   "address": "0x561243187cB184385BBB4A138986eD8D62bDb203",
+   "callsign": "Dark-Horn-752E",
+   "address": "0xbF31abeDbDEa4a8a62b2DA7Cb8d546d8292d752e",
+   "tokens": 1312,
+   "flow": 25,
+   "score": 59.0
+  },
+  {
+   "callsign": "Bright-Tower-382C",
+   "address": "0x2Edd77140428746d9af87A93119fA7e87581382c",
+   "tokens": 1312,
+   "flow": 43,
+   "score": 59.0
+  },
+  {
+   "callsign": "Keen-Vault-BB63",
+   "address": "0xC6085BcC6cC249e2235eAaf1846a42fc9A7fbb63",
    "tokens": 1311,
    "flow": 40,
    "score": 60.0
   },
   {
-   "callsign": "Pale-Crest-8EF3",
-   "address": "0xca661609Ed985380e47c0DF189fCE988bFd78Ef3",
+   "callsign": "Lone-Horn-EF0B",
+   "address": "0xdC3f8fdd0DB15a07F8beE8dA556f2aA1582ceF0b",
    "tokens": 1311,
    "flow": 27,
    "score": 59.0
   },
   {
-   "callsign": "Pure-Crest-0BB1",
-   "address": "0xCdCA9296ddA8bE1e4DBb99996DA73B1E60Ae0Bb1",
+   "callsign": "Quiet-Anchor-3F44",
+   "address": "0xE25A7F7AbC2434A241B9f8B11Ec0495Bf3743F44",
    "tokens": 1311,
+   "flow": 26,
+   "score": 59.0
+  },
+  {
+   "callsign": "Pure-Cipher-27D0",
+   "address": "0xbb0cA6e6364d5862AA1b18f7108bB06fA5C827d0",
+   "tokens": 1310,
    "flow": 29,
    "score": 59.0
   },
   {
-   "callsign": "Grave-Bastion-80E2",
-   "address": "0x338F677b5DB7299beD1798b77CA01dd26D3A80e2",
-   "tokens": 1311,
-   "flow": 39,
+   "callsign": "Steel-Gate-8A45",
+   "address": "0x6136E0518c25Ec2A047000e68Cbd3AE627Ca8a45",
+   "tokens": 1309,
+   "flow": 34,
    "score": 58.0
   },
   {
-   "callsign": "Quiet-Rampart-231C",
-   "address": "0x5D6aB09aB19DD29df25623d0090CF95EcCE4231C",
-   "tokens": 1310,
-   "flow": 22,
+   "callsign": "Sharp-Vault-F84C",
+   "address": "0xB417F1857bb827dd0cc72099570fdA161a19f84c",
+   "tokens": 1308,
+   "flow": 44,
    "score": 60.0
   },
   {
-   "callsign": "Onyx-Crest-9A87",
-   "address": "0xDE3cFe970b68BD11e61bec425e76215311BA9a87",
-   "tokens": 1310,
-   "flow": 51,
+   "callsign": "Rapid-Anchor-06E9",
+   "address": "0xD9862b7F79A82B838C80c4a1a2975Bb7811706e9",
+   "tokens": 1308,
+   "flow": 39,
    "score": 60.0
   },
   {
-   "callsign": "Bright-Forge-3832",
-   "address": "0x675094b4356BFc586BFfe83f48a5b594A0173832",
-   "tokens": 1310,
-   "flow": 24,
+   "callsign": "Sharp-Gate-1E6A",
+   "address": "0xd87F644D1f7de1381a45c9505ca0776c1f081E6A",
+   "tokens": 1308,
+   "flow": 44,
+   "score": 58.0
+  },
+  {
+   "callsign": "Vast-Horn-914C",
+   "address": "0x9C5E1539A4AE49E06262c720A777a1532821914C",
+   "tokens": 1307,
+   "flow": 33,
+   "score": 58.0
+  },
+  {
+   "callsign": "Grim-Ledger-B21C",
+   "address": "0x1adCCd90b5Abe259e43BbeCBdF02c1BbF512b21c",
+   "tokens": 1307,
+   "flow": 44,
+   "score": 57.0
+  },
+  {
+   "callsign": "Deep-Horn-B46A",
+   "address": "0x20722ba261524d838513050b91417ABEB83fb46a",
+   "tokens": 1306,
+   "flow": 20,
    "score": 60.0
   },
   {
-   "callsign": "Pure-Pillar-C978",
-   "address": "0x5A00BE4e67B276e82EFA696a0f19644F42E1c978",
-   "tokens": 1310,
-   "flow": 34,
+   "callsign": "Grim-Horn-3CCC",
+   "address": "0x66c66b68273925eC4F0E095B937De311aF383ccC",
+   "tokens": 1306,
+   "flow": 42,
    "score": 60.0
   },
   {
-   "callsign": "Keen-Anchor-80DD",
-   "address": "0x9D64F5d4c4DBd790d379AAC009DCe2EfF06780dD",
-   "tokens": 1310,
+   "callsign": "Keen-Warden-7E76",
+   "address": "0xF8fC8BE4e4f5b45cAC0379137A9AD3a3098F7E76",
+   "tokens": 1306,
    "flow": 32,
-   "score": 59.0
+   "score": 60.0
   },
   {
-   "callsign": "Deep-Beacon-64C7",
-   "address": "0xE4b91D1Ab5D842E6607948ffEAd6B1C50bF764c7",
-   "tokens": 1310,
-   "flow": 22,
-   "score": 59.0
-  },
-  {
-   "callsign": "Onyx-Spire-9394",
-   "address": "0x4455788730545A3d439b2E6D0996d3b91b2c9394",
-   "tokens": 1310,
+   "callsign": "Wild-Ridge-8A25",
+   "address": "0x7621b9b0a19E4a91d930c465133B89b421FE8a25",
+   "tokens": 1306,
    "flow": 41,
+   "score": 60.0
+  },
+  {
+   "callsign": "Pale-Keep-E7FA",
+   "address": "0xD9608D1929a0DE8DE469Eb7d85b12cCBE86Ee7FA",
+   "tokens": 1306,
+   "flow": 31,
    "score": 59.0
   },
   {
-   "callsign": "Deep-Rampart-7785",
-   "address": "0x3514b2fa4A60F15493bA4a1b7a253920bF077785",
-   "tokens": 1310,
-   "flow": 24,
+   "callsign": "True-Horn-12AD",
+   "address": "0x5360851F7FB29530a2120a2b8419D2CAD2BB12aD",
+   "tokens": 1306,
+   "flow": 36,
    "score": 59.0
   },
   {
-   "callsign": "Fair-Oracle-2322",
-   "address": "0xc5Cb7c238f2190568e45CCC7C430955eDd942322",
-   "tokens": 1310,
-   "flow": 38,
+   "callsign": "Bold-Keep-35E6",
+   "address": "0x229b3186E351D5f8b20666D5A9beC9dA86db35e6",
+   "tokens": 1306,
+   "flow": 30,
    "score": 58.0
   },
   {
-   "callsign": "Fair-Tower-E5AB",
-   "address": "0xf9b42B93F24639bd4b7edAe0A6946DFdC936E5Ab",
-   "tokens": 1309,
-   "flow": 14,
-   "score": 60.0
-  },
-  {
-   "callsign": "Lone-Vault-8EDB",
-   "address": "0xD256d34d740Eabb92F3E754e3126714eb95d8EdB",
-   "tokens": 1309,
-   "flow": 38,
-   "score": 60.0
-  },
-  {
-   "callsign": "Keen-Rampart-95F5",
-   "address": "0x0Dc3dEA4AF15E5992893534A4771A6986adF95F5",
-   "tokens": 1309,
-   "flow": 20,
-   "score": 60.0
-  },
-  {
-   "callsign": "Pure-Vault-8EEE",
-   "address": "0xb1dbc5e607a966bbe9F83B7939cb34B9ef268EEe",
-   "tokens": 1309,
-   "flow": 19,
-   "score": 60.0
-  },
-  {
-   "callsign": "Pure-Vault-D536",
-   "address": "0xCdd8B9d651Be18E2B17E654BEe6933991563D536",
-   "tokens": 1308,
-   "flow": 26,
-   "score": 60.0
-  },
-  {
-   "callsign": "Prime-Gate-312D",
-   "address": "0xD14eC8bb684962781B4F2E634fb1aC9C2089312D",
-   "tokens": 1308,
-   "flow": 30,
-   "score": 59.0
-  },
-  {
-   "callsign": "Swift-Bastion-2308",
-   "address": "0x2C837DA84560c1B35861dA810814D169a9622308",
-   "tokens": 1307,
+   "callsign": "Quiet-Beacon-7C2D",
+   "address": "0x157A39aA47Cfc3446D15BAB226A8dFfc109e7c2d",
+   "tokens": 1306,
    "flow": 39,
+   "score": 58.0
+  },
+  {
+   "callsign": "Deep-Rampart-176E",
+   "address": "0x8606342A42715A5324fdE858F84bd6c9865D176E",
+   "tokens": 1306,
+   "flow": 41,
+   "score": 57.0
+  },
+  {
+   "callsign": "Stone-Horn-3CE5",
+   "address": "0xBd7415664fC9694d2f2361FDD0c825B6c2073ce5",
+   "tokens": 1305,
+   "flow": 16,
    "score": 60.0
   },
   {
-   "callsign": "Pale-Vault-8A27",
-   "address": "0x8265eD894BF3BbFe62D6175534f405081Fc68A27",
-   "tokens": 1307,
-   "flow": 40,
-   "score": 60.0
-  },
-  {
-   "callsign": "Pure-Tower-12BC",
-   "address": "0x9281b126FBbaC974F47bbc0Ca1A141Ee107A12bC",
-   "tokens": 1307,
-   "flow": 22,
+   "callsign": "Cold-Anchor-64B7",
+   "address": "0x750Cfd6401F5Bdd05AE07a33A3ac16CA10c964b7",
+   "tokens": 1305,
+   "flow": 33,
    "score": 59.0
   },
   {
-   "callsign": "True-Rampart-670E",
-   "address": "0x72E3407fbf0c131B218F07982b36cDFDe582670e",
-   "tokens": 1306,
-   "flow": 24,
-   "score": 60.0
+   "callsign": "Bold-Crest-1E6C",
+   "address": "0x6074e66e8dADe2B85bB664a70f2D290e964C1E6C",
+   "tokens": 1305,
+   "flow": 28,
+   "score": 59.0
   },
   {
-   "callsign": "Sharp-Wall-D2E1",
-   "address": "0x0f4C128dcA9671072B9E21A947eb9dE1ED4DD2e1",
-   "tokens": 1306,
-   "flow": 21,
-   "score": 60.0
-  },
-  {
-   "callsign": "Bold-Crest-8EDC",
-   "address": "0xbE293CAefe054ADC33372c34D410b283b8D28EDC",
-   "tokens": 1306,
-   "flow": 34,
-   "score": 60.0
-  },
-  {
-   "callsign": "Sharp-Wall-0BAA",
-   "address": "0x0A10901DfDD35f2043B12a27997C325Ac3f10BaA",
-   "tokens": 1306,
+   "callsign": "Sharp-Crest-8C90",
+   "address": "0x94ACbc459cF4c8AD9e4Ee85470e944759E9A8c90",
+   "tokens": 1304,
    "flow": 20,
    "score": 60.0
   },
   {
-   "callsign": "Keen-Crest-72D2",
-   "address": "0x2980542c888b0E1b07208a85541eECdBcC7A72D2",
-   "tokens": 1306,
-   "flow": 23,
-   "score": 59.0
-  },
-  {
-   "callsign": "Iron-Spire-C02E",
-   "address": "0x47d926D2A5216717f55b35A8A78e06796356c02e",
-   "tokens": 1306,
-   "flow": 19,
-   "score": 59.0
-  },
-  {
-   "callsign": "Dark-Keep-D2EA",
-   "address": "0x64E60b9Dc91a85Adc62B6552eEE548349B92D2eA",
-   "tokens": 1306,
-   "flow": 34,
+   "callsign": "Vast-Pillar-489D",
+   "address": "0x7FD47009697D75a8Bb7e7bC28bDDc0A85B0b489D",
+   "tokens": 1304,
+   "flow": 37,
    "score": 58.0
   },
   {
-   "callsign": "Vast-Cipher-4F9F",
-   "address": "0xC6bD5641fe150dD01C21826EFdFeE15fFA514F9f",
-   "tokens": 1305,
-   "flow": 22,
+   "callsign": "Deep-Tusk-E7EB",
+   "address": "0xeBb4a4bA04f29d942100dE5B9f9b7a6C5297e7eb",
+   "tokens": 1302,
+   "flow": 31,
    "score": 60.0
   },
   {
-   "callsign": "Swift-Bastion-A3FF",
-   "address": "0x10800168C0E9B1A51b133Bd0885c89824c35a3Ff",
-   "tokens": 1305,
-   "flow": 22,
+   "callsign": "Wild-Gate-E7EC",
+   "address": "0x076DDC50Fa21990cf427621c08269dF2dE3BE7eC",
+   "tokens": 1302,
+   "flow": 30,
    "score": 60.0
   },
   {
-   "callsign": "Pale-Crest-4FAF",
-   "address": "0xe5756C31764C4C7cf4760117eEc28df850a74FaF",
-   "tokens": 1305,
-   "flow": 17,
+   "callsign": "Fair-Pillar-671F",
+   "address": "0xD075DABbcA4066914cD56C8f4206610885be671f",
+   "tokens": 1302,
+   "flow": 14,
    "score": 59.0
   },
   {
-   "callsign": "Lone-Ledger-E0EC",
-   "address": "0x753ec9754d9384745f3CC32bE591E4Cc2d56E0EC",
-   "tokens": 1304,
-   "flow": 24,
-   "score": 60.0
-  },
-  {
-   "callsign": "Rapid-Spire-176F",
-   "address": "0x1d4780772A58CF7957eC99E2f0fA64f88Ca7176f",
-   "tokens": 1304,
-   "flow": 5,
-   "score": 60.0
-  },
-  {
-   "callsign": "Bold-Oracle-D2E4",
-   "address": "0xCE701e4eC3B6c4c1EDc9131F63bEe2136057D2e4",
-   "tokens": 1304,
-   "flow": 27,
-   "score": 59.0
-  },
-  {
-   "callsign": "Pale-Forge-2C82",
-   "address": "0x263d82C11ec0F8d5840A364937cf1Ae7B4B32C82",
-   "tokens": 1304,
+   "callsign": "Grave-Sentinel-2ECC",
+   "address": "0x1F2416a3AF3FbA6df87e542F5307FD73A44B2eCc",
+   "tokens": 1301,
    "flow": 32,
-   "score": 58.0
+   "score": 59.0
   },
   {
-   "callsign": "Deep-Ridge-CE2B",
-   "address": "0xC6bdB9B20D0adE5b6ad19eE62B9c05af15E3Ce2b",
-   "tokens": 1303,
+   "callsign": "Sharp-Rampart-B910",
+   "address": "0x51F838450828940B19F7CBfd3abDFE773084B910",
+   "tokens": 1300,
    "flow": 24,
    "score": 60.0
   },
   {
-   "callsign": "Steel-Wall-87CF",
-   "address": "0x6143424967B93272FB32B803067907eC581487cF",
-   "tokens": 1303,
-   "flow": 36,
-   "score": 60.0
-  },
-  {
-   "callsign": "Stone-Pillar-95EB",
-   "address": "0x04eb74Ee906973bAE5673c938f59C4Fd8ab395Eb",
-   "tokens": 1303,
-   "flow": 24,
-   "score": 60.0
-  },
-  {
-   "callsign": "Keen-Beacon-4D37",
-   "address": "0xfEa7c9D445D568098416c2e4DE7e8Cc4f2a14d37",
-   "tokens": 1303,
-   "flow": 36,
-   "score": 60.0
-  },
-  {
-   "callsign": "Grave-Beacon-4AF2",
-   "address": "0xe980f3b37009F6B5553b1425f225878eB97B4aF2",
-   "tokens": 1303,
-   "flow": 28,
-   "score": 59.0
-  },
-  {
-   "callsign": "Pure-Sentinel-DC48",
-   "address": "0x8f4D2EcE295633dd69a6afed167774eAA61DdC48",
-   "tokens": 1303,
-   "flow": 22,
-   "score": 59.0
-  },
-  {
-   "callsign": "Vast-Gate-8C95",
-   "address": "0xD2F23e51dD293257db3c5dA323477A461b3d8C95",
-   "tokens": 1303,
-   "flow": 25,
-   "score": 59.0
-  },
-  {
-   "callsign": "Swift-Anchor-6BC7",
-   "address": "0x011111d0465D2A4Bc803822f932bdB7a3d5A6bc7",
-   "tokens": 1302,
-   "flow": 11,
-   "score": 60.0
-  },
-  {
-   "callsign": "Onyx-Oracle-EEFB",
-   "address": "0xD76d702f30D3d7Cd84b5C79066a8C9987B72eefb",
-   "tokens": 1302,
-   "flow": 23,
-   "score": 60.0
-  },
-  {
-   "callsign": "Stone-Gate-19B1",
-   "address": "0xbE68126e4e34010324b3Cfb29B3Ef3564Bc519b1",
-   "tokens": 1302,
-   "flow": 25,
-   "score": 60.0
-  },
-  {
-   "callsign": "Sharp-Keep-5DAB",
-   "address": "0x2cf9495528D4E2A223C4AcbE72Fe622029175DAb",
-   "tokens": 1302,
-   "flow": 23,
-   "score": 60.0
-  },
-  {
-   "callsign": "Quiet-Warden-B20F",
-   "address": "0xc200C1CA719915287f9133AdAd1eC8DC64AFb20F",
-   "tokens": 1302,
-   "flow": 30,
-   "score": 59.0
-  },
-  {
-   "callsign": "Deep-Wall-4891",
-   "address": "0xb17EC02a208114427c0d1eE92CE4D9C8b9914891",
-   "tokens": 1301,
-   "flow": 24,
-   "score": 60.0
-  },
-  {
-   "callsign": "Grave-Warden-3827",
-   "address": "0xC3e3a333c30D74787A98D7e6Dc116cf5AF223827",
-   "tokens": 1301,
-   "flow": 26,
-   "score": 60.0
-  },
-  {
-   "callsign": "Fair-Cipher-DC3E",
-   "address": "0xc9e1Cc73a1Cc33dF2b8f85c542aB8d1F9980dc3E",
-   "tokens": 1301,
-   "flow": 30,
-   "score": 59.0
-  },
-  {
-   "callsign": "Grim-Tower-1064",
-   "address": "0x0A8b8b70D1aF7C20b09f03F89ff7884Ca07B1064",
-   "tokens": 1301,
-   "flow": 16,
-   "score": 59.0
-  },
-  {
-   "callsign": "Bright-Forge-6BCB",
-   "address": "0x0e955274ed0B695474fd578CD0e77C47F7b36BCb",
-   "tokens": 1301,
-   "flow": 28,
-   "score": 58.0
-  },
-  {
-   "callsign": "Rapid-Tower-93A3",
-   "address": "0xBba1B93fC6b602e5295f8C97f22bD7a95A7593a3",
+   "callsign": "Fair-Tower-338C",
+   "address": "0xE49E9B63d751F3f62f86115e03aBdf6D32bd338c",
    "tokens": 1300,
-   "flow": 5,
-   "score": 60.0
-  },
-  {
-   "callsign": "Deep-Bastion-C02D",
-   "address": "0x10ECcD7aDa6a6277b3F101B8c5b0B5BFc2F3c02d",
-   "tokens": 1300,
-   "flow": 3,
-   "score": 60.0
-  },
-  {
-   "callsign": "Grim-Tusk-4D3E",
-   "address": "0x9e0e709808De8a94C31FB52F6057B458AF884d3E",
-   "tokens": 1300,
-   "flow": 26,
-   "score": 60.0
-  },
-  {
-   "callsign": "Pale-Warden-87E5",
-   "address": "0xF9116D114F7215e4bC6D178357b11EaC0e8B87e5",
-   "tokens": 1300,
-   "flow": 11,
-   "score": 60.0
-  },
-  {
-   "callsign": "Vast-Pillar-4FA5",
-   "address": "0xbca614B94A7F81a31bFB9E5e94130A43dC984fA5",
-   "tokens": 1300,
-   "flow": 11,
-   "score": 60.0
-  },
-  {
-   "callsign": "Stone-Gate-C282",
-   "address": "0x3D21cC4672FBC622D91AE8C32697a2cA73b3C282",
-   "tokens": 1300,
-   "flow": 17,
-   "score": 59.0
-  },
-  {
-   "callsign": "Stone-Rampart-B915",
-   "address": "0x3A55b4C643a9EEDe323E613AC6C6A659679bb915",
-   "tokens": 1299,
-   "flow": 18,
-   "score": 60.0
-  },
-  {
-   "callsign": "Prime-Beacon-FF70",
-   "address": "0x7A9c2f8ba933AC4ab94172e7F60C86d7E6baFf70",
-   "tokens": 1299,
-   "flow": 7,
-   "score": 60.0
-  },
-  {
-   "callsign": "Quiet-Tower-4AE8",
-   "address": "0xc04A898a712fC20a7175105187f4ab523d864ae8",
-   "tokens": 1299,
-   "flow": 23,
-   "score": 60.0
-  },
-  {
-   "callsign": "Bold-Tower-1C14",
-   "address": "0x0Be87386e1bA7060cF10f511cFD97A32D6501c14",
-   "tokens": 1299,
-   "flow": 11,
-   "score": 60.0
-  },
-  {
-   "callsign": "Swift-Warden-72D1",
-   "address": "0x4875CbA06164366022aD9bE97007E82da7fE72d1",
-   "tokens": 1299,
-   "flow": 17,
-   "score": 59.0
-  },
-  {
-   "callsign": "Vast-Cipher-F163",
-   "address": "0x03424cE13D7725443Ee7d3eAa0C5F6eC1594f163",
-   "tokens": 1299,
    "flow": 15,
    "score": 59.0
   },
   {
-   "callsign": "Vast-Keep-C02B",
-   "address": "0xC05E8d6977F5361E75581D4Ec7Dd3c94eAf8c02B",
+   "callsign": "Pure-Horn-6BBD",
+   "address": "0x16575D66a0c8F1c960C0D4705497aA4Ee1176bbD",
+   "tokens": 1300,
+   "flow": 30,
+   "score": 59.0
+  },
+  {
+   "callsign": "Dark-Oracle-D08F",
+   "address": "0x0200024D403e2fDe14E64d71ea7db2e7Aca0D08f",
+   "tokens": 1300,
+   "flow": 20,
+   "score": 59.0
+  },
+  {
+   "callsign": "Pure-Cipher-E0FE",
+   "address": "0x1e546286Dc5D330b4B68BDFA317c9Ce673d1e0Fe",
+   "tokens": 1300,
+   "flow": 13,
+   "score": 59.0
+  },
+  {
+   "callsign": "Stone-Horn-5DB1",
+   "address": "0xd47dA10e5AFC78a8584af1923DB7FF07990d5dB1",
+   "tokens": 1300,
+   "flow": 26,
+   "score": 59.0
+  },
+  {
+   "callsign": "Lone-Warden-72CC",
+   "address": "0x94B75Bd584bF9d0F3C3B24E2e20b12e2109F72CC",
+   "tokens": 1299,
+   "flow": 22,
+   "score": 59.0
+  },
+  {
+   "callsign": "Dark-Crest-A402",
+   "address": "0x9A99300529857DADc06182B7F6137e2D8c3dA402",
+   "tokens": 1299,
+   "flow": 24,
+   "score": 59.0
+  },
+  {
+   "callsign": "Keen-Spire-E0F0",
+   "address": "0x07DF9cf401aCf2d7e771BeC49f58Db1f088dE0f0",
+   "tokens": 1299,
+   "flow": 26,
+   "score": 59.0
+  },
+  {
+   "callsign": "Cold-Keep-105D",
+   "address": "0x8F85DfC43115e350D693f438068412C6A183105D",
+   "tokens": 1299,
+   "flow": 21,
+   "score": 59.0
+  },
+  {
+   "callsign": "Pure-Sentinel-832A",
+   "address": "0x3c2DdA2615009D21cc85E948bC66285ccEB1832A",
    "tokens": 1298,
-   "flow": 3,
+   "flow": 20,
    "score": 60.0
   },
   {
-   "callsign": "Dark-Tusk-312A",
-   "address": "0x35b8b8f5d56E4cB8FD657adA67aF83A02eCB312a",
+   "callsign": "Keen-Spire-EF07",
+   "address": "0x99e1C8AcFD19009ab79d56C2a0f882Fc3de2eF07",
    "tokens": 1298,
-   "flow": 12,
-   "score": 60.0
+   "flow": 18,
+   "score": 59.0
   },
   {
-   "callsign": "Cold-Pillar-80CF",
-   "address": "0x943EE6242FDE4CB86F2A4c451244B063865e80cf",
-   "tokens": 1298,
-   "flow": 23,
-   "score": 60.0
-  },
-  {
-   "callsign": "Cold-Rampart-D9EB",
-   "address": "0x0A36D2F4605C2145337fDb24D047b6019163D9EB",
-   "tokens": 1298,
-   "flow": 11,
-   "score": 60.0
-  },
-  {
-   "callsign": "Dark-Tusk-3CE4",
-   "address": "0x700080a5F782c18bBb625Db6afD5379A7cA83ce4",
+   "callsign": "Lone-Anchor-0BA6",
+   "address": "0x813dE5A58C26a3Cfea91380C88BC217DE2AB0BA6",
    "tokens": 1297,
+   "flow": 15,
+   "score": 60.0
+  },
+  {
+   "callsign": "Rapid-Keep-B20C",
+   "address": "0xAfb8Ff9F8d1FC60d7D60b57Ed5490caE2523b20C",
+   "tokens": 1296,
+   "flow": 16,
+   "score": 60.0
+  },
+  {
+   "callsign": "Rapid-Crest-CBD2",
+   "address": "0x74b884BfB13CE9a3E8Ee551aa5F36E107cE2cBD2",
+   "tokens": 1296,
+   "flow": 29,
+   "score": 59.0
+  },
+  {
+   "callsign": "Prime-Vault-129D",
+   "address": "0x73054D9392F0A1731180a74868a837B7Fd2D129d",
+   "tokens": 1295,
+   "flow": 30,
+   "score": 60.0
+  },
+  {
+   "callsign": "Keen-Crest-6972",
+   "address": "0x1548503453Be6b4d58886A2448869A500aE86972",
+   "tokens": 1295,
+   "flow": 12,
+   "score": 59.0
+  },
+  {
+   "callsign": "Onyx-Horn-9A9F",
+   "address": "0x23c7b397c1232ACCC94177Ba0Bbf24E1a7359A9F",
+   "tokens": 1295,
+   "flow": 23,
+   "score": 59.0
+  },
+  {
+   "callsign": "Pure-Anchor-6960",
+   "address": "0xEee87916eA35b171dcADdb8Cf29f3B2891996960",
+   "tokens": 1295,
+   "flow": 30,
+   "score": 59.0
+  },
+  {
+   "callsign": "Quiet-Beacon-BB7A",
+   "address": "0xED1dA3B224cA39efe2833408Af9bEF9d6D59Bb7a",
+   "tokens": 1294,
+   "flow": 11,
+   "score": 59.0
+  },
+  {
+   "callsign": "Iron-Ridge-AFBB",
+   "address": "0xF1e56Be2637BE820586802A026Ee2234DD7eaFBb",
+   "tokens": 1294,
+   "flow": 29,
+   "score": 58.0
+  },
+  {
+   "callsign": "Swift-Horn-9CFC",
+   "address": "0x16c97d00A1A2B9098D54879B0Ad0DC5c5bb69cfc",
+   "tokens": 1294,
+   "flow": 28,
+   "score": 58.0
+  },
+  {
+   "callsign": "Grim-Cipher-F860",
+   "address": "0x89fd0e68b915eE0b72B3727a89cD5e066528f860",
+   "tokens": 1293,
    "flow": 9,
    "score": 60.0
   },
   {
-   "callsign": "Rapid-Beacon-A19D",
-   "address": "0xdCd2D57fd314fB6A0A08f4D9C1a963b8D34dA19D",
-   "tokens": 1297,
-   "flow": 24,
+   "callsign": "Keen-Gate-FD05",
+   "address": "0x4b77d8acFA884B7211b7F0992933ff948fddfd05",
+   "tokens": 1293,
+   "flow": 20,
    "score": 60.0
   },
   {
-   "callsign": "Pale-Gate-230D",
-   "address": "0x4D40f221b14588eEC3c1B7Da4c13aF8905d8230D",
-   "tokens": 1297,
-   "flow": 24,
+   "callsign": "Swift-Monolith-79BC",
+   "address": "0x8D7ABDa09f5407B5A8A14CD2B5603Ce96B4379Bc",
+   "tokens": 1293,
+   "flow": 29,
    "score": 60.0
   },
   {
-   "callsign": "Vast-Bastion-A8B7",
-   "address": "0x6770F5F909338E19046C8567755A3D17D302a8B7",
-   "tokens": 1297,
-   "flow": 17,
-   "score": 59.0
+   "callsign": "True-Ridge-F3A4",
+   "address": "0x6f6A753Fce3a5302676572D06eCC29A6c97AF3A4",
+   "tokens": 1292,
+   "flow": 20,
+   "score": 60.0
+  },
+  {
+   "callsign": "Quiet-Sentinel-833F",
+   "address": "0x6D8a461aEC960792BB0bf7F7D8bedB184E13833f",
+   "tokens": 1292,
+   "flow": 15,
+   "score": 58.0
+  },
+  {
+   "callsign": "Swift-Forge-0E08",
+   "address": "0x9FDf54B068Fc47155E38B014cCEB891683A90E08",
+   "tokens": 1292,
+   "flow": 22,
+   "score": 58.0
+  },
+  {
+   "callsign": "Grave-Vault-D074",
+   "address": "0x37614D3bebcBe26334BCD5Fa47240064fe47d074",
+   "tokens": 1291,
+   "flow": 27,
+   "score": 60.0
+  },
+  {
+   "callsign": "Grim-Wall-D545",
+   "address": "0xbeB018584c18c733C5d73D1f59fD6696542ad545",
+   "tokens": 1291,
+   "flow": 16,
+   "score": 58.0
   }
  ],
- "circulating": 67269186,
+ "circulating": 67522478,
  "metrics": {
-  "velocity_epoch": 0.000135,
-  "gini": 0.2193,
+  "velocity_epoch": 0.000133,
+  "gini": 0.2183,
   "top5_share": 0.0001,
   "active_ratio": 0.0184,
-  "avg_tx_size": 9.78,
-  "epoch_volume": 9100,
-  "burned_epoch": 182
+  "avg_tx_size": 9.63,
+  "epoch_volume": 8958,
+  "burned_epoch": 179
  },
  "timeline": [
-  {
-   "ts": "2026-11-30 18:59",
-   "k": "top",
-   "title": "New #1 on the board",
-   "detail": "Deep-Spire-58FE claims the top spot with 1,335 TOKEN"
-  },
   {
    "ts": "2026-11-30 19:08",
    "k": "top",
@@ -1818,7 +1812,13 @@
    "k": "top",
    "title": "New #1 on the board",
    "detail": "Swift-Ledger-C02D claims the top spot with 1,373 TOKEN"
+  },
+  {
+   "ts": "2026-12-01 00:35",
+   "k": "top",
+   "title": "New #1 on the board",
+   "detail": "Quiet-Ridge-464F claims the top spot with 1,556 TOKEN"
   }
  ],
- "merkle_root": "1aabdea73084da85c75d4fc5e7cf8173e8fd127ea1f80592c07989f19ea24813"
+ "merkle_root": "7bb7b821a18bd8ba851f5ff5e503bae2e0059683a00ff747d00bea8a0793e38c"
 }
