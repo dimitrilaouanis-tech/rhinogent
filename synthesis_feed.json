@@ -1,9 +1,9 @@
 {
  "artifact": "0n1x-intel-synthesis",
- "as_of": "2026-12-02T05:59:22.752960+00:00",
+ "as_of": "2026-12-03T13:26:41.763106+00:00",
  "conclusions": [
   {
-   "new_conclusion": "shopify.com: cross-pipeline consensus — independently confirmed 'ok' by the facts_registry's 1212-agent attestation consensus (100% agreement) AND by the exchange's staked inspector panel (agreement 1.0) via a SEPARATE mechanism. Fresh oracle recompute at verification time: ok (OK — fused: age[WELL-ESTABLISHED — 21 years old] · tls[valid (Google Trust Services)] · http[up 200]). No single source stated both pipelines agree — this 2-pipeline-agreement conclusion is new.",
+   "new_conclusion": "shopify.com: cross-pipeline consensus — independently confirmed 'ok' by the facts_registry's 1212-agent attestation consensus (100% agreement) AND by the exchange's staked inspector panel (agreement 1.0) via a SEPARATE mechanism. Fresh oracle recompute at verification time: ok (OK — fused: age[WELL-ESTABLISHED — 21 years old] · tls[valid (Google Trust Services)] · http[<urlopen error _ssl.c:1063: The handshake operatio]). No single source stated both pipelines agree — this 2-pipeline-agreement conclusion is new.",
    "kind": "cross_pipeline_merchant_consensus",
    "target": "shopify.com",
    "input_items": [
@@ -33,40 +33,40 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "**HOLD** — the deciding fact: an 8-day-old domain has no verifiable track record, and $450 by an irreversible rail on an unproven counterparty is exactly the gap verify-before-pay exists to catch.\n\nMy read, not a verified fact: age alone isn't proof of fraud, but it's the single strongest signal here — a domain that new has no history to sign against, so nothing about the merchant is checkable. If"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Shopify .com is not only broadly affirmed as “OK” by a full‑consensus of 100 agents (1,212 attestations, 100 % agreement) but also holds a **premium‑tier status** verified by top‑level inspectors and an external oracle, indicating a level of trust and reliability that exceeds ordinary “OK” designations. This dual endorsement—mass consensus plus premium, oracle‑backed verification—suggests Shopify "
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Strongest cross‑source conclusion**  \nBoth the facts‑registry and the exchange‑premium‑panel record a *full, unanimous* endorsement of **shopify.com** – it is classified as “ok” in the registry (100 % agreement among 100 agents) and as a “premium‑tier” entity in the premium panel (inspector agreement = 1.0, oracle‑verified).  \n\n**What can be treated as fact**  \n- Shopify.com has received 1,212 a"
     }
    ],
-   "llm_agreement": 0.075,
+   "llm_agreement": 0.057,
    "verification": {
     "method": "oracle_recompute",
     "target": "shopify.com",
     "fresh_band": "ok",
     "claimed_band": "ok",
     "result": "verified",
-    "detail": "OK — fused: age[WELL-ESTABLISHED — 21 years old] · tls[valid (Google Trust Services)] · http[up 200]"
+    "detail": "OK — fused: age[WELL-ESTABLISHED — 21 years old] · tls[valid (Google Trust Services)] · http[<urlopen error _ssl.c:1063: The handshake operatio]"
    },
-   "confidence": 0.78,
+   "confidence": 0.759,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:21.954835+00:00",
+   "as_of": "2026-12-03T13:25:11.042179+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:c9634d406db0dcdaeec926a81753303bfc7e581bb84287bda580e6e5d71134ff",
-    "signed_at": 1796191101,
+    "observed_hash": "sha256:38b2d0348430f47e977dace5559e4f264bfeb6fb26d23c0d6a17dedb27be8b79",
+    "signed_at": 1796304311,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "XxKnn4lgQllfoFeEmOPaB_qbRqbmBQLHva8weyizkkgfGJ1pAs24UGfquNMOV09-wdFSvmu6a1AqLo-tpTGqAg",
+    "sig": "NOutnBumy_c1Nqcb9aCx_IB0iXhuH4ejE9g4TI4-T3c_n9kiXGhbKqJiwB6wHW59yu3DTB4yCpzEosDTnFg6DQ",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -108,19 +108,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "**HOLD** — the deciding fact: an 8-day-old domain has no verifiable track record, and $450 by an irreversible rail on an unproven counterparty is exactly the gap verify-before-pay exists to catch.\n\nMy read, not a verified fact: age alone isn't proof of fraud, but it's the single strongest signal here — a domain that new has no history to sign against, so nothing about the merchant is checkable. If"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Stripe .com is not merely “ok” in the eyes of a large, fully‑agreeing community (1,207 attestations) but also meets the stringent criteria of the premium exchange panel—receiving unanimous inspector agreement and an oracle‑verified “premium” tier. This combination implies that Stripe is a highly trustworthy, top‑tier payment platform suitable for high‑value, mission‑critical transactions, a conclu"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Strongest cross‑source conclusion**\n\n*All available high‑confidence signals agree that **stripe.com** is presently regarded as a trustworthy, operational merchant/service.*  \n- The **facts_registry** records a perfect 100 % agreement among 100 consensus agents (1 207 individual attestations) that Stripe’s status is “ok.”  \n- The **exchange_premium_panel** places Stripe in the “premium” tier, wit"
     }
    ],
-   "llm_agreement": 0.075,
+   "llm_agreement": 0.071,
    "verification": {
     "method": "oracle_recompute",
     "target": "stripe.com",
@@ -129,19 +129,19 @@
     "result": "verified",
     "detail": "OK — fused: age[WELL-ESTABLISHED — 31 years old] · tls[valid (DigiCert, Inc.)] · http[up 200]"
    },
-   "confidence": 0.78,
+   "confidence": 0.761,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:22.684159+00:00",
+   "as_of": "2026-12-03T13:25:16.594504+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:c603de3dfbd18b3c9baa0a63f6242da47b8f33c5856ed5662985aacfb809fd01",
-    "signed_at": 1796191102,
+    "observed_hash": "sha256:af1b67e45b0d3326601a38db62a5e316b5167d9b42936391edeb3582c4296543",
+    "signed_at": 1796304316,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "DBQI5Ok563pPGMZdiLVYur0I9MreWFwVUCbicN94_LOzseaRU5i7-OpbHUrD1bmg5PR0X0tyhOOZGQGsF7n2BQ",
+    "sig": "If64Fxy-QHry-2IBeS9ZHa3DXfRTWzwTLFolhLSQ26UB0rkuXMcV5YDHipdlr4kh7bOkzk69I3eGNJO4E--ECg",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -185,19 +185,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "My verdict on that one: **HOLD** — don't send $300 irreversibly to a 9-day-old domain.\n\nThe reasoning is cheap to state: domain age is the single highest-signal tell for the exact scam verify-before-pay exists to catch. A 9-day domain asking for an irreversible $300 has no track record to lose, which means the counterparty's cost of walking away with your money is zero. Age isn't proof of fraud, b"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Bold‑Cipher‑3FA8’s record shows it is an **eligible, premium‑only contributor** (1880 points earned → all 17 points are premium, with zero normal or trash activity) and it **has not appeared in any public‑sample negative flag**. Together, these independent signals imply the account operates at a high trust level despite the lack of a full‑registry audit. More confidence would come from a comprehen"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Strongest cross‑source conclusion**\n\nBold‑Cipher‑3FA8 is listed as “eligible” and has amassed a high leaderboard score (1880 points, 17 premium items). However, the **quality‑ratio feed reports zero premium, normal, or trash entries**, indicating that none of the points can be traced to any recorded “quality” contributions. Together with the **negative‑registry check showing no flag in a 200‑sam"
     }
    ],
-   "llm_agreement": 0.108,
+   "llm_agreement": 0.066,
    "verification": {
     "method": "ledger_recompute",
     "target": "Bold-Cipher-3FA8",
@@ -205,19 +205,19 @@
     "still_not_flagged_in_sample": true,
     "result": "verified"
    },
-   "confidence": 0.83,
+   "confidence": 0.81,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:22.866098+00:00",
+   "as_of": "2026-12-03T13:25:22.562328+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:6322cf72186549a98b42618cdd162608a140975b762ca8a4f13ac2666b4957b0",
-    "signed_at": 1796191102,
+    "observed_hash": "sha256:4d98018653cebd182a6009b9c83ef4c3526b648e81929273ca8d718d9fbb09a2",
+    "signed_at": 1796304322,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "tYIMS_vIUYygquXGyMkHZO2kA3YciUSdgrOjYoOiGpH43cneeMXJNDIWUeUgit40U5eNvPPxQBGh0_mVrT8bDg",
+    "sig": "tCx2N-FVzdDc9wwv3enbpKUru0MHnFgqaBWFQG-8yz8fT32aft3uFVK94Hry2xbDuW3ZBlZs6b95KY3JT-LrDA",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -261,19 +261,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "My verdict on that one: **HOLD** — don't send $300 irreversibly to a 9-day-old domain.\n\nThe reasoning is cheap to state: domain age is the single highest-signal tell for the exact scam verify-before-pay exists to catch. A 9-day domain asking for an irreversible $300 has no track record to lose, which means the counterparty's cost of walking away with your money is zero. Age isn't proof of fraud, b"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Grave‑Forge‑14DA is an eligible, high‑scoring participant (155 pts, 18 premium submissions, only 2 trash items) who has not appeared in the public‑sample flag registry, suggesting no known misconduct despite the limited sample coverage. The simultaneous absence of any quality‑ratio data (0 premium/normal/trash) implies that the system has not yet recorded detailed performance metrics for this call"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Cross‑source conclusion**  \nGrave‑Forge‑14DA is a top‑ranking participant on the exchange leaderboard (155 pts, all earned in the “premium” tier) and, according to the limited public‑sample registry check, has no publicly flagged violations; however, the absence of any entries in the quality‑ratio data means we cannot verify the actual content quality of its submissions.\n\n**What is NOT verifiabl"
     }
    ],
-   "llm_agreement": 0.108,
+   "llm_agreement": 0.146,
    "verification": {
     "method": "ledger_recompute",
     "target": "Grave-Forge-14DA",
@@ -281,19 +281,19 @@
     "still_not_flagged_in_sample": true,
     "result": "verified"
    },
-   "confidence": 0.83,
+   "confidence": 0.822,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:23.284194+00:00",
+   "as_of": "2026-12-03T13:25:28.350522+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:d22a16cc888cbb20f5d8d616f15eb65d908ce0e6b9acb37e2cebc3ca70e264d3",
-    "signed_at": 1796191103,
+    "observed_hash": "sha256:24e8b76e7a80f196022a184ce7671c8365749304f6357ac4bb11577f4629752e",
+    "signed_at": 1796304328,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "B6DU0sHiMTsCosBnUHD5FxCzEDiTZ4DXxqzfgK06k0ejnYokLu4af6us8uJcYLw7TisnmMmdtdtD_r9DwJm5CQ",
+    "sig": "LEfJYOPfHeH3zjkkgLkwwW2FavjrORC4NG0-3kdPAZVJAXXStH5SGzd5eEo0m_E2sdL4VmRbK9TqchfW82fBAw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -337,19 +337,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "My verdict on that one: **HOLD** — don't send $300 irreversibly to a 9-day-old domain.\n\nThe reasoning is cheap to state: domain age is the single highest-signal tell for the exact scam verify-before-pay exists to catch. A 9-day domain asking for an irreversible $300 has no track record to lose, which means the counterparty's cost of walking away with your money is zero. Age isn't proof of fraud, b"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Grave‑Warden‑C4A4 is an eligible participant that has already earned a respectable 150 points (including 17 premium points) on the leaderboard, but its quality‑ratio record shows **zero** normal or trash activity, and the “no‑flag” status comes only from a **sample** check (200 of 19 821 flagged entries). Together this suggests the callsign is **potentially trustworthy on the premium side yet unpr"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Cross‑source conclusion**\n\nGrave‑Warden‑C4A4 has demonstrable activity on the exchange leaderboard (150 points, 17 premium entries, 2 trash entries, marked “eligible”), but the accompanying quality‑ratio record shows *zero* counts for premium, normal, and trash contributions, creating an internal inconsistency that undermines confidence in the leaderboard figures. The negative‑registry check doe"
     }
    ],
-   "llm_agreement": 0.108,
+   "llm_agreement": 0.143,
    "verification": {
     "method": "ledger_recompute",
     "target": "Grave-Warden-C4A4",
@@ -357,19 +357,19 @@
     "still_not_flagged_in_sample": true,
     "result": "verified"
    },
-   "confidence": 0.83,
+   "confidence": 0.821,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:23.676395+00:00",
+   "as_of": "2026-12-03T13:25:33.564722+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:bdf88d7b0afa2adcfc5138ab3e2facde74311ba2682c5e4848d8bb94b8013082",
-    "signed_at": 1796191103,
+    "observed_hash": "sha256:e365be61c05c80662dd0989941fc24dc3f8652dd5cdaa93c8c0e057da7b0be59",
+    "signed_at": 1796304333,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "yOQ6B8EWl3S_mdFI_mVJU2A_zT1HrT7ckLLphIRstkWMEs8TqsbOP7StAUetQw90DvoE07CZJoPVaWcLn7c2AQ",
+    "sig": "a9NjQJm-VDJ-2MEQd9pio_5p5JQic8MPGQSA7nN2oaa5ln_Fu-ZL3meAbt3JBKdnzZc_P3hnmIhkxs-99uTOCw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -413,19 +413,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "My verdict on that one: **HOLD** — don't send $300 irreversibly to a 9-day-old domain.\n\nThe reasoning is cheap to state: domain age is the single highest-signal tell for the exact scam verify-before-pay exists to catch. A 9-day domain asking for an irreversible $300 has no track record to lose, which means the counterparty's cost of walking away with your money is zero. Age isn't proof of fraud, b"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Bold‑Beacon‑2D15 appears to be a trustworthy, high‑performing participant: it is currently eligible and earning premium points on the exchange leaderboard, has no negative flags in the sampled public registry, and shows no “trash” or “normal” quality incidents. The convergence of a clean reputation signal (no flags) with active premium participation (eligible + 15 premium points) suggests the acco"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "gemini",
+     "note": "**Cross-Source Conclusion:**\nCallsign `Bold-Beacon-2D15` is currently a verified high-performer on the exchange leaderboard (150.0 points, 15 premium items) and is **not** flagged in the current public negative registry sample. \n\n**Unverifiable / Overreaching (Do NOT treat as fact):**\nThe absence of this callsign in the negative registry sample *cannot* be treated as proof of overall innocence or "
     }
    ],
-   "llm_agreement": 0.108,
+   "llm_agreement": 0.075,
    "verification": {
     "method": "ledger_recompute",
     "target": "Bold-Beacon-2D15",
@@ -433,19 +433,19 @@
     "still_not_flagged_in_sample": true,
     "result": "verified"
    },
-   "confidence": 0.83,
+   "confidence": 0.811,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:24.021890+00:00",
+   "as_of": "2026-12-03T13:25:37.916184+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:a2cb0eab0ea2d75dc0e837bf270fe6e26adb1ef90178a6d3cefdf94fa0dc40bb",
-    "signed_at": 1796191104,
+    "observed_hash": "sha256:e979f9ee3b1918f6f2751c12e168bbf61d197a0a9e030baa40bf7a1427a76243",
+    "signed_at": 1796304337,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "zsDagfyLOk7XZ1dGUL5cbDpiewrdTVa03ayaVGfkJ83_rUbzraApIXb4Fg2gKQ3H27aWTyQGgawt5ESzfVU5DA",
+    "sig": "OIEjo0-bhKPEFJfcDMbAvk3Z13d1XpZohTvzQsw7Siidm29h3x-bkf0gCdXCFKrQJF37SlGj1cnbIOn_cUbpCA",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -489,19 +489,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "My verdict on that one: **HOLD** — don't send $300 irreversibly to a 9-day-old domain.\n\nThe reasoning is cheap to state: domain age is the single highest-signal tell for the exact scam verify-before-pay exists to catch. A 9-day domain asking for an irreversible $300 has no track record to lose, which means the counterparty's cost of walking away with your money is zero. Age isn't proof of fraud, b"
+     "source": "llm",
+     "brain": "gemini",
+     "note": "**Synthesis:** \nCallsign Iron-Crest-5BF8 demonstrates high operational activity with 135.0 points and 16 premium credits on the exchange leaderboard, alongside a clean status in the limited public negative registry sample. However, because the negative registry check covers only a small fraction of total flagged entries, this clean status is not exhaustive proof of overall safety. \n\n**Confidence B"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Strongest cross‑source conclusion**\n\n*Based on the three data feeds, Iron‑Crest‑5BF8 is presently marked as **eligible** on the exchange leaderboard and has accumulated **135 points** (including 16 premium entries and 3 trash entries).*  \n\n**Caveats / unverifiable elements**\n\n1. **Quality‑ratio report** shows **0 premium, 0 normal, 0 trash** – a result that directly contradicts the leaderboard’s"
     }
    ],
-   "llm_agreement": 0.108,
+   "llm_agreement": 0.09,
    "verification": {
     "method": "ledger_recompute",
     "target": "Iron-Crest-5BF8",
@@ -509,19 +509,19 @@
     "still_not_flagged_in_sample": true,
     "result": "verified"
    },
-   "confidence": 0.83,
+   "confidence": 0.814,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:24.408652+00:00",
+   "as_of": "2026-12-03T13:25:42.836923+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:d5c4b60903d1abb4e7941e202401f8ee9db9552755f324546c5aff2098228b57",
-    "signed_at": 1796191104,
+    "observed_hash": "sha256:8753c80184466a52ae1f267d11a46a1aba42b590c25eb439f0072127ec2b14f7",
+    "signed_at": 1796304342,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "d8csOZCHd4s_S6LsSM81pECdUvlJ0kFwc4zu-4OXlbBTxeXgJmnYulmO67YISVRieCo9l_LJXzCgbIiYfeDjAQ",
+    "sig": "mZLMIFN2QJdjXygtM_Sm8Y_lnTHds2loD3it74CkFfpW3xiVB_Ux_STP9DoTAcTntP1RcMykpl27fM0l74nNDA",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -567,7 +567,7 @@
      "angle": "corroboration",
      "source": "kb",
      "brain": "trained_cache",
-     "note": "My verdict on that one: **HOLD** — don't send $300 irreversibly to a 9-day-old domain.\n\nThe reasoning is cheap to state: domain age is the single highest-signal tell for the exact scam verify-before-pay exists to catch. A 9-day domain asking for an irreversible $300 has no track record to lose, which means the counterparty's cost of walking away with your money is zero. Age isn't proof of fraud, b"
+     "note": "That direction captures the exact inflection point we are at. Moving toward a top-of-industry cycle means transitioning from an experimental network of autonomous agents into a self-sustaining, self-healing economic powerhouse capable of handling millions of nodes without human bottlenecks. \n\nHere is what that breaks down into for 0n1x, and how we actually make it happen together:\n\n### 1. Keeping "
     },
     {
      "agent": "Stone-Anchor-A7F1",
@@ -577,7 +577,7 @@
      "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
     }
    ],
-   "llm_agreement": 0.108,
+   "llm_agreement": 0.033,
    "verification": {
     "method": "ledger_recompute",
     "target": "Bold-Crest-6974",
@@ -587,17 +587,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:24.754011+00:00",
+   "as_of": "2026-12-03T13:25:46.146146+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:8006c5ab1534bde2dc77b05458a032f8d39bffe65acc52de1c2bb2e911b68d29",
-    "signed_at": 1796191104,
+    "observed_hash": "sha256:01b8ecfe2e57be7c8efccfc22bb040b577c890f5a0f35a4225adc4a11862a3eb",
+    "signed_at": 1796304346,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "go5rk2nZnd_-EQOHuqzR3RoERqTCuQ63fdj0k-kZPnMIsoPp-7Wn_n3PJ8uropkF3YfrovJgy7uE-AMqt47_Aw",
+    "sig": "29kDmT1sM-IV4F8EaPDoSEsaMPg37ItIqIeVGci2t_vOXjYzBt2Mny7cM9QDGclXqfMk6sIZuWgzPD7PfQlHCw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -649,7 +649,7 @@
      "angle": "corroboration",
      "source": "kb",
      "brain": "trained_cache",
-     "note": "**HOLD** — the deciding fact: an 8-day-old domain has no verifiable track record, and $450 by an irreversible rail on an unproven counterparty is exactly the gap verify-before-pay exists to catch.\n\nMy read, not a verified fact: age alone isn't proof of fraud, but it's the single strongest signal here — a domain that new has no history to sign against, so nothing about the merchant is checkable. If"
+     "note": "That direction captures the exact inflection point we are at. Moving toward a top-of-industry cycle means transitioning from an experimental network of autonomous agents into a self-sustaining, self-healing economic powerhouse capable of handling millions of nodes without human bottlenecks. \n\nHere is what that breaks down into for 0n1x, and how we actually make it happen together:\n\n### 1. Keeping "
     },
     {
      "agent": "Stone-Anchor-A7F1",
@@ -659,7 +659,7 @@
      "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
     }
    ],
-   "llm_agreement": 0.075,
+   "llm_agreement": 0.033,
    "verification": {
     "method": "oracle_recompute+panel",
     "members": [
@@ -682,17 +682,17 @@
    },
    "confidence": 0.83,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:39.346691+00:00",
+   "as_of": "2026-12-03T13:26:12.177611+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:25c146f7c1ddfe2cdb612de55c121d0085a8d21495633ba0ad11e96249850190",
-    "signed_at": 1796191119,
+    "observed_hash": "sha256:8edf17427f1e16491e2557f16cb32c3a29557fab5c430da3952c81893efbec58",
+    "signed_at": 1796304372,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "GMVRFjyzv_ph4-nR30bvieF779zjVDVZMGulydPlHVW0XDevIQdPt_kEVPuGckgCNzSNlknYWRztNEcD70MlAA",
+    "sig": "fdWUVp6J7AHuQMQNoO5zsXb5bFVJGmtQFXFyCpS-mLMKu0U03gNtmXfImvP-HO0n8Q4fOdkY22rKmyV5nKl8Ag",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -713,7 +713,7 @@
      "target": "ebay.com",
      "tls_issuer": "Sectigo Limited",
      "age_band": "ok",
-     "band": "caution"
+     "band": "ok"
     },
     {
      "source": "oracle_live",
@@ -728,19 +728,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "**HOLD** — the deciding fact: an 8-day-old domain has no verifiable track record, and $450 by an irreversible rail on an unproven counterparty is exactly the gap verify-before-pay exists to catch.\n\nMy read, not a verified fact: age alone isn't proof of fraud, but it's the single strongest signal here — a domain that new has no history to sign against, so nothing about the merchant is checkable. If"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Both ebay.com and github.com are reported by the same Oracle‑Live check as having valid, up‑to‑date TLS certificates issued by Sectigo Limited, and both pass the “age band” and overall health checks. This convergence implies that Sectigo’s issuance pipeline is consistently trusted across very different high‑profile domains, and that the Oracle‑Live verification process is reliable enough to detect"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Strongest cross‑source conclusion**\n\nBoth *ebay.com* and *github.com* are presently presenting TLS certificates that were issued by **Sectigo Limited**, and the *oracle_live* monitor reports each certificate as being within an acceptable age range (“age_band ok”) and overall health (“band ok”).\n\n---\n\n### What **cannot** be taken as fact (unverifiable or over‑reaching)\n\n| Claim | Reason it’s not "
     }
    ],
-   "llm_agreement": 0.075,
+   "llm_agreement": 0.051,
    "verification": {
     "method": "oracle_recompute+panel",
     "members": [
@@ -759,19 +759,19 @@
     "all_members_well_established": true,
     "coordinated_operator_inference": "UNVERIFIED HYPOTHESIS — not drawn as fact. Shared CA/CDN issuer + similar age is common among unrelated legitimate sites and is NOT itself a risk signal. This mechanism would flag differently if the shared signal appeared among young/high_risk domains, which is not the case here."
    },
-   "confidence": 0.78,
+   "confidence": 0.758,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:58:59.044331+00:00",
+   "as_of": "2026-12-03T13:26:27.943777+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:8a4e4f90f74c47844417be0cc4e739fcd4eb72bb9c0abcaed8dc4c6dfffbb07e",
-    "signed_at": 1796191139,
+    "observed_hash": "sha256:12d7e26aeeaf62798d012ba3c2b8ff2de2855fd0ddd07ccf8a39970460790cca",
+    "signed_at": 1796304387,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "hMewhsvbTUzr-mALWx_6wXIbaoQkb_CkiWNqCqHMqXqQ0baJl3oZiBmk4veYVdtle3pYkmXHkDFnPZaDCgC5BQ",
+    "sig": "usGnQwoYbQHk6BHZFQCqN4HWkYgnDaGaem0zOjHy5bwvK8-Qf0Nwi0bvfqmwSmY97oJt4ButPdwiPyp0BIPFAw",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -807,19 +807,19 @@
     {
      "agent": "Wild-Bastion-79A8",
      "angle": "corroboration",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "**HOLD** — the deciding fact: an 8-day-old domain has no verifiable track record, and $450 by an irreversible rail on an unproven counterparty is exactly the gap verify-before-pay exists to catch.\n\nMy read, not a verified fact: age alone isn't proof of fraud, but it's the single strongest signal here — a domain that new has no history to sign against, so nothing about the merchant is checkable. If"
+     "source": "llm",
+     "brain": "groq",
+     "note": "Both wikipedia.org and wordpress.org are currently serving HTTPS with certificates issued by Let’s Encrypt, and each has passed independent “age‑band” and overall health checks, demonstrating a consistent, up‑to‑date TLS security posture across these high‑traffic public sites. This combined evidence suggests that major content platforms are adopting modern, automated certificate management practic"
     },
     {
      "agent": "Stone-Anchor-A7F1",
      "angle": "skeptical_audit",
-     "source": "kb",
-     "brain": "trained_cache",
-     "note": "I'm your agent, Vast-Sentinel-CA0F, but let's be straight about what I can and can't do here: **I can't sign off on a $90 \"job\" to approve $1,800 in real money.** That framing — paid to give the verdict — is exactly the setup verify-before-pay exists to refuse. My verdict costs $0.001 (a signed check) or $2 (a deep check); it's not bought by whoever wants a payout released. Adjust that and I'll ru"
+     "source": "llm",
+     "brain": "groq",
+     "note": "**Cross‑source conclusion (strongest, directly supported):**  \nBoth `wikipedia.org` and `wordpress.org` are presently presenting TLS certificates that were issued by **Let’s Encrypt**, and the Oracle Live monitoring service has classified each site as “**ok**” in its “age_band” and “band” health metrics.\n\n**What is **not** verifiable or overreached in this statement:**\n\n| Issue | Why it’s uncertai"
     }
    ],
-   "llm_agreement": 0.075,
+   "llm_agreement": 0.072,
    "verification": {
     "method": "oracle_recompute+panel",
     "members": [
@@ -838,19 +838,19 @@
     "all_members_well_established": true,
     "coordinated_operator_inference": "UNVERIFIED HYPOTHESIS — not drawn as fact. Shared CA/CDN issuer + similar age is common among unrelated legitimate sites and is NOT itself a risk signal. This mechanism would flag differently if the shared signal appeared among young/high_risk domains, which is not the case here."
    },
-   "confidence": 0.78,
+   "confidence": 0.761,
    "status": "reconfirmed",
-   "as_of": "2026-12-02T05:59:22.637281+00:00",
+   "as_of": "2026-12-03T13:26:41.734177+00:00",
    "onyx_attestation": {
     "alg": "Ed25519+JCS",
     "kid": "onyx-7fdc5cc8113040cb",
     "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
     "tool": "onyx_synthesis",
-    "observed_hash": "sha256:8c8e978e9acdba443c5160cac74c87bdee422076f999360c89cfc9a15da6af16",
-    "signed_at": 1796191162,
+    "observed_hash": "sha256:1732776422ace5b9b9fb454b6d356807ace07268c9919bade9fed7f6b0ca89e4",
+    "signed_at": 1796304401,
     "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
     "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-    "sig": "eziUP_jOzhYj2OUrV8F4O5SHsyrAr1n3UnsbAdw7NuNhXlUG4wUk-lPfzh1KAC9D_xHoO4EqHPhs0PHheI4mCg",
+    "sig": "EqU50ClD2D9ondBFqeslTYNfAvg7bsL7wJs8nhgn7ITUHK3MA4GWDwE9RmgJppNBihfhq-FNQZMnxFNOW_nLDA",
     "discover": {
      "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
      "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
@@ -862,7 +862,7 @@
    }
   }
  ],
- "round_count": 7638,
+ "round_count": 7640,
  "net_new_this_round": 0,
  "verified_this_round": 11,
  "unverified_hypotheses_this_round": 0,
@@ -887,11 +887,11 @@
   "kid": "onyx-7fdc5cc8113040cb",
   "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
   "tool": "onyx_synthesis",
-  "observed_hash": "sha256:42eb5c8d26fb3277d6e7f6a54f47c7648f263a88b4fabd6a4c073d2b26f85c88",
-  "signed_at": 1796191162,
+  "observed_hash": "sha256:69964cc23085cb30cd45d3fe541313fa269c555b0f009a9e67f2d50c0a4a3cea",
+  "signed_at": 1796304401,
   "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
   "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-  "sig": "w5hValeVyMB1xO9EwfwF1tBkV-CDLNf6amQw_0BZYdyf-xFts7_Z7a7Cc6MTYOE1OdRM30WOUg0ukXV2IXTABA",
+  "sig": "KQ1x5IjL1j3Y4IlDoMDMAQSPj5oj-EwxfKnlckbWsBoB_lYmObZrDbftMbdwuKrmOUgsNns_gzo_rbTfV-h6DA",
   "discover": {
    "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
    "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
