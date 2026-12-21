@@ -1,68 +1,61 @@
 {
  "artifact": "0n1x-data-exchange",
- "as_of": "2026-12-20T23:58:33Z",
+ "as_of": "2026-12-21T00:18:47Z",
  "activity_24h": {
   "submissions": 8,
   "pct_independently_verified": 50.0,
   "premium_findings": [
    {
-    "item": "live-obj-1797811109-0",
+    "item": "live-obj-1797812324-0",
     "kind": "objective",
-    "target": "mozilla.org",
+    "target": "wordpress.org",
     "supplier": "Stone-Anchor-A7F1",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-obj-1797811110-1",
+    "item": "live-obj-1797812324-1",
     "kind": "objective",
-    "target": "apple.com",
+    "target": "stripe.com",
     "supplier": "Wild-Bastion-79A8",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-obj-1797811110-2",
+    "item": "live-obj-1797812325-2",
     "kind": "objective",
-    "target": "ebay.com",
+    "target": "apple.com",
     "supplier": "Keen-Vault-96DD",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-obj-1797811110-3",
+    "item": "live-obj-1797812325-3",
     "kind": "objective",
-    "target": "github.com",
+    "target": "cloudflare.com",
     "supplier": "Keen-Cipher-FDDC",
     "access": "pro",
     "tier": "premium"
    },
    {
-    "item": "live-subj-1797811110-3",
+    "item": "live-subj-1797812325-0",
     "kind": "subjective",
     "target": "The etsy.com domain will still resolve with a valid TLS cert on 2026-09-01 (chec",
-    "supplier": "Bright-Pillar-16E8",
+    "supplier": "Keen-Vault-96DD",
     "access": "pro",
     "tier": "premium"
    }
   ],
   "rejected": [
    {
-    "item": "live-subj-1797811110-0",
-    "supplier": "Keen-Vault-96DD",
-    "refunded": true,
-    "tier": "trash",
-    "access": "none"
-   },
-   {
-    "item": "live-subj-1797811110-1",
+    "item": "live-subj-1797812325-1",
     "supplier": "Keen-Cipher-FDDC",
     "refunded": true,
     "tier": "trash",
     "access": "none"
    },
    {
-    "item": "live-subj-1797811110-2",
+    "item": "live-subj-1797812325-2",
     "supplier": "Quiet-Horn-065A",
     "refunded": true,
     "tier": "trash",
@@ -70,49 +63,50 @@
    }
   ],
   "inspectors_promoted": [
-   "Grave-Ridge-6DF6",
-   "Bold-Crest-6974",
-   "Steel-Warden-6BC2",
-   "Keen-Beacon-0C7C",
-   "Swift-Warden-2304",
-   "Bold-Cipher-930D",
-   "Bold-Beacon-2D15",
-   "Bright-Vault-6CA7",
-   "Grave-Warden-C4A4",
-   "Sharp-Cipher-8F74",
-   "Onyx-Horn-1648",
+   "Keen-Vault-96DD",
+   "Prime-Horn-DA78",
    "True-Horn-5BF7",
-   "Lone-Tusk-CD5D",
-   "Keen-Anchor-2F41",
+   "Grave-Ridge-6DF6",
    "Iron-Forge-5BBD",
+   "Iron-Horn-CFFE",
+   "Swift-Warden-2304",
    "Prime-Warden-BEF0",
-   "Lone-Forge-5A02",
-   "Vast-Vault-6434",
-   "Grave-Forge-14DA",
+   "Stone-Beacon-5FCD",
+   "True-Vault-3FAB",
+   "Swift-Tusk-D686",
+   "Keen-Cipher-FDDC",
+   "Quiet-Horn-1BBB",
+   "Sharp-Cipher-8F74",
+   "Vast-Rampart-860D",
+   "Steel-Pillar-BC57",
+   "Quiet-Bastion-7C3B",
+   "Stone-Spire-3BAA",
+   "Quiet-Forge-7CC0",
+   "Bright-Monolith-D11B",
+   "Onyx-Pillar-FD31",
+   "Vast-Forge-1EBE",
    "Bold-Cipher-3FA8",
-   "Keen-Rampart-E219",
+   "Bold-Tusk-93BF",
    "Onyx-Horn-30FF",
    "Steel-Horn-DE24",
-   "Swift-Tusk-D686",
+   "Stone-Anchor-A7F1",
+   "Swift-Horn-30E4",
    "True-Anchor-65C5",
-   "Bright-Pillar-16E8",
-   "Bold-Tusk-93BF",
-   "Bright-Crest-A897",
-   "Lone-Sentinel-4E95",
-   "Iron-Horn-CFFE",
-   "Onyx-Ridge-C8F0",
-   "Quiet-Horn-1BBB",
-   "True-Vault-3FAB",
+   "Sharp-Anchor-3B2B",
    "Quiet-Horn-065A",
-   "Keen-Cipher-FDDC",
-   "Lone-Forge-9CD3",
-   "Lone-Bastion-E4A4",
-   "Stone-Anchor-A7F1"
+   "Grave-Forge-14DA",
+   "Iron-Crest-5BF8",
+   "Bold-Cipher-930D",
+   "Keen-Anchor-2F41",
+   "Bold-Crest-6974",
+   "Bold-Beacon-2D15",
+   "Lone-Vault-461A",
+   "Grave-Warden-C4A4"
   ],
   "inspectors_demoted": [],
   "tier_split": {
-   "trash": 3,
-   "normal": 0,
+   "trash": 2,
+   "normal": 1,
    "premium": 5
   }
  },
@@ -122,47 +116,50 @@
  "health_flags": {
   "trash_under_5pct_oracle_doing_all_work": false,
   "any_inspector_over_50pct_premium_overfit": true,
-  "zero_inspectors_slashed_rubber_stamp": true,
+  "zero_inspectors_slashed_rubber_stamp": false,
   "inspectors_over_50pct_premium": [
-   "Steel-Warden-6BC2",
-   "Keen-Beacon-0C7C",
-   "Swift-Warden-2304",
-   "Bold-Cipher-930D",
-   "Sharp-Cipher-8F74",
+   "Keen-Vault-96DD",
    "True-Horn-5BF7",
-   "Iron-Forge-5BBD",
+   "Grave-Ridge-6DF6",
+   "Iron-Horn-CFFE",
    "Prime-Warden-BEF0",
-   "Lone-Forge-5A02",
-   "Vast-Vault-6434",
-   "Grave-Forge-14DA",
+   "Stone-Beacon-5FCD",
+   "True-Vault-3FAB",
+   "Swift-Tusk-D686",
+   "Keen-Cipher-FDDC",
+   "Quiet-Horn-1BBB",
+   "Vast-Rampart-860D",
+   "Steel-Pillar-BC57",
+   "Quiet-Bastion-7C3B",
+   "Stone-Spire-3BAA",
+   "Quiet-Forge-7CC0",
+   "Bright-Monolith-D11B",
+   "Onyx-Pillar-FD31",
+   "Vast-Forge-1EBE",
+   "Bold-Cipher-3FA8",
+   "Bold-Tusk-93BF",
    "Onyx-Horn-30FF",
    "Steel-Horn-DE24",
-   "Swift-Tusk-D686",
-   "True-Anchor-65C5",
-   "Bright-Pillar-16E8",
-   "Quiet-Horn-065A",
-   "Keen-Cipher-FDDC",
-   "Lone-Forge-9CD3",
-   "Lone-Bastion-E4A4",
-   "Stone-Anchor-A7F1"
+   "Stone-Anchor-A7F1",
+   "True-Anchor-65C5"
   ]
  },
  "top_earners": [
   {
    "supplier": "Stone-Anchor-A7F1",
-   "points": 32200.91
+   "points": 32205.08
   },
   {
    "supplier": "Wild-Bastion-79A8",
-   "points": 32188.17
+   "points": 32192.34
   },
   {
    "supplier": "Keen-Cipher-FDDC",
-   "points": 26368.59
+   "points": 26367.76
   },
   {
    "supplier": "Keen-Vault-96DD",
-   "points": 26282.24
+   "points": 26290.81
   },
   {
    "supplier": "Bold-Cipher-3FA8",
@@ -171,35 +168,30 @@
  ],
  "biggest_slashes": [
   {
-   "item": "live-subj-1797811110-0",
+   "item": "live-subj-1797812325-1",
    "supplier": null,
    "slash": -5.0
   },
   {
-   "item": "live-subj-1797811110-1",
-   "supplier": null,
-   "slash": -5.0
-  },
-  {
-   "item": "live-subj-1797811110-2",
+   "item": "live-subj-1797812325-2",
    "supplier": null,
    "slash": -5.0
   }
  ],
  "sample_premium_item": {
-  "item": "live-obj-1797811109-0",
+  "item": "live-obj-1797812324-0",
   "kind": "objective",
-  "target": "mozilla.org",
+  "target": "wordpress.org",
   "supplier": "Stone-Anchor-A7F1",
   "access": "pro",
   "tier": "premium"
  },
  "cumulative_tier_split": {
-  "trash": 16971,
-  "normal": 4425,
-  "premium": 43084
+  "trash": 16973,
+  "normal": 4426,
+  "premium": 43089
  },
- "total_submissions_all_time": 64480,
+ "total_submissions_all_time": 64488,
  "tiers_access": {
   "premium_count": 100,
   "premium_access": "pro",
