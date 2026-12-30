@@ -1,67 +1,80 @@
 {
  "artifact": "0n1x-gap-scanner",
- "as_of": "2026-12-30T19:47:32.437545+00:00",
- "round_count": 22171,
+ "as_of": "2026-12-30T19:57:36.253625+00:00",
+ "round_count": 22173,
  "scan_summary": {
   "zero_coverage": 4,
   "zero_coverage_domain": 0,
   "zero_coverage_agent": 4,
-  "conflicts": 1,
+  "conflicts": 2,
   "stale": 5,
-  "reconfirmed_no_conflict_this_round": 5
+  "reconfirmed_no_conflict_this_round": 4
  },
  "missions": [
   {
    "gap_type": "zero_coverage",
    "subject_kind": "agent",
-   "target": "Bright-Forge-3637",
-   "question": "Bright-Forge-3637 has earned 5.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
+   "target": "Iron-Rampart-57B7",
+   "question": "Iron-Rampart-57B7 has earned -20.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
    "why_it_matters": "A top-earning supplier nobody has ever cross-checked is exactly the blind spot a trust layer must not have.",
    "priority": "medium",
    "routing": "fresh reload of negative_registry.json + current exchange leaderboard eligibility",
    "status": "resolved_verified",
-   "finding_if_resolved": "Bright-Forge-3637: not_flagged_in_public_sample=True, currently_eligible=True — first-ever cross-check of this earner against the negative registry.",
-   "mission_id": "510dd53f0cb6c8bad425622e8eb0c296ff1646c80a5cade33aa55c3fde8f8534",
-   "ts": "2026-12-30T19:47:28.248564+00:00"
+   "finding_if_resolved": "Iron-Rampart-57B7: not_flagged_in_public_sample=True, currently_eligible=False — first-ever cross-check of this earner against the negative registry.",
+   "mission_id": "bf2c8f21ed9feee630019f82edeb128327e22306ca305409970b40ef37102ace",
+   "ts": "2026-12-30T19:57:12.173421+00:00"
   },
   {
    "gap_type": "zero_coverage",
    "subject_kind": "agent",
-   "target": "Steel-Horn-DE24",
-   "question": "Steel-Horn-DE24 has earned 0.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
+   "target": "Iron-Bastion-CC0D",
+   "question": "Iron-Bastion-CC0D has earned -25.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
    "why_it_matters": "A top-earning supplier nobody has ever cross-checked is exactly the blind spot a trust layer must not have.",
    "priority": "medium",
    "routing": "fresh reload of negative_registry.json + current exchange leaderboard eligibility",
    "status": "resolved_verified",
-   "finding_if_resolved": "Steel-Horn-DE24: not_flagged_in_public_sample=True, currently_eligible=True — first-ever cross-check of this earner against the negative registry.",
-   "mission_id": "1cac41fb4c0ee294e66ff6b5fc77c57c274fc5780bf7c19d35cda67e628e6e80",
-   "ts": "2026-12-30T19:47:28.250592+00:00"
+   "finding_if_resolved": "Iron-Bastion-CC0D: not_flagged_in_public_sample=True, currently_eligible=False — first-ever cross-check of this earner against the negative registry.",
+   "mission_id": "bcc6011e9c92c9dd4fc550d82741a836d137247d42665b8e4c18ddbb8b822271",
+   "ts": "2026-12-30T19:57:12.237638+00:00"
   },
   {
    "gap_type": "zero_coverage",
    "subject_kind": "agent",
-   "target": "Lone-Tusk-CD5D",
-   "question": "Lone-Tusk-CD5D has earned 0.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
+   "target": "Iron-Anchor-C16E",
+   "question": "Iron-Anchor-C16E has earned -30.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
    "why_it_matters": "A top-earning supplier nobody has ever cross-checked is exactly the blind spot a trust layer must not have.",
    "priority": "medium",
    "routing": "fresh reload of negative_registry.json + current exchange leaderboard eligibility",
    "status": "resolved_verified",
-   "finding_if_resolved": "Lone-Tusk-CD5D: not_flagged_in_public_sample=True, currently_eligible=True — first-ever cross-check of this earner against the negative registry.",
-   "mission_id": "27b2c5a7f159efcfea654e959ae57db1d1f4a38d2b62ace65e2c4c5dddbf8466",
-   "ts": "2026-12-30T19:47:28.250779+00:00"
+   "finding_if_resolved": "Iron-Anchor-C16E: not_flagged_in_public_sample=True, currently_eligible=False — first-ever cross-check of this earner against the negative registry.",
+   "mission_id": "ad8dec51865debc953861233f0e5b380a0cbe9d72286acc8bf103f340cf7a405",
+   "ts": "2026-12-30T19:57:12.237873+00:00"
   },
   {
    "gap_type": "zero_coverage",
    "subject_kind": "agent",
-   "target": "Lone-Sentinel-4E95",
-   "question": "Lone-Sentinel-4E95 has earned 0.0 exchange points (1 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
+   "target": "Bright-Pillar-16E8",
+   "question": "Bright-Pillar-16E8 has earned -5436.42 exchange points (3431 premium findings) but has NEVER been cross-checked against the negative (stake-slashing) registry, nor been the subject of a synthesis agent-trust conclusion — is this earner actually trustworthy?",
    "why_it_matters": "A top-earning supplier nobody has ever cross-checked is exactly the blind spot a trust layer must not have.",
    "priority": "medium",
    "routing": "fresh reload of negative_registry.json + current exchange leaderboard eligibility",
    "status": "resolved_verified",
-   "finding_if_resolved": "Lone-Sentinel-4E95: not_flagged_in_public_sample=True, currently_eligible=True — first-ever cross-check of this earner against the negative registry.",
-   "mission_id": "9bacd4a6504d793c77c648bf94ef091d1266f67da52a59960072468e0deacce6",
-   "ts": "2026-12-30T19:47:28.250902+00:00"
+   "finding_if_resolved": "Bright-Pillar-16E8: not_flagged_in_public_sample=True, currently_eligible=False — first-ever cross-check of this earner against the negative registry.",
+   "mission_id": "4ce101a534c097ce24df998cd29e8f97e9f32cfc72c9f8b4e91b04163e83d331",
+   "ts": "2026-12-30T19:57:12.238027+00:00"
+  },
+  {
+   "gap_type": "conflicting_coverage",
+   "subject_kind": "domain",
+   "target": "aliexpress.com",
+   "question": "facts_registry recorded 'ok' for aliexpress.com, but a fresh oracle recheck right now observes 'high_risk' — which is current reality, and has anyone adjudicated the disagreement?",
+   "why_it_matters": "A signed fact that silently disagrees with live reality is worse than an honest unknown — nobody had noticed this.",
+   "priority": "high",
+   "routing": "oracle-recompute adjudication now (live oracle = neutral ground truth); also queued in the internal conflict docket as a candidate for the next full staked challenge-court run (currently shadow-frozen)",
+   "status": "resolved_verified",
+   "finding_if_resolved": "live reality is now 'high_risk' (UNRESOLVED — domain does not resolve or is not registered; treat as high risk); the facts_registry entry is out of date and needs a rebuild via onyx_facts_registry.build().",
+   "mission_id": "d1bdb3e5050721a5a4121e4ee87ce9bed1d7dc4ad25d94021610c626638835fc",
+   "ts": "2026-12-30T19:57:12.238155+00:00"
   },
   {
    "gap_type": "conflicting_coverage",
@@ -74,7 +87,33 @@
    "status": "resolved_verified",
    "finding_if_resolved": "live reality is now 'ok' (OK — fused: age[WELL-ESTABLISHED — 26 years old] · tls[valid (Google Trust Services)] · http[up 200]); the facts_registry entry is out of date and needs a rebuild via onyx_facts_registry.build().",
    "mission_id": "fea2215dae2358aad4d118c8bde019f14e7fc55d337601b068566f343bca7da7",
-   "ts": "2026-12-30T19:47:28.251006+00:00"
+   "ts": "2026-12-30T19:57:12.244351+00:00"
+  },
+  {
+   "gap_type": "stale_coverage",
+   "subject_kind": "domain",
+   "target": "temu.com",
+   "question": "temu.com was last independently attested 4227h ago (> 48h threshold) and has not been rechecked since — has reality changed?",
+   "why_it_matters": "A verified-good label doesn't age gracefully on its own — an old fact nobody revisits can quietly go stale.",
+   "priority": "low",
+   "routing": "fresh oracle recheck after 4227h — unchanged",
+   "status": "reconfirmed",
+   "finding_if_resolved": "temu.com still 'ok' — reconfirmed, not stale in substance, only in elapsed time.",
+   "mission_id": "59e32e2d0c14f6cb45087825b58c48688b1b919c4f5ef2bda3fde0f6ea348495",
+   "ts": "2026-12-30T19:57:12.244704+00:00"
+  },
+  {
+   "gap_type": "stale_coverage",
+   "subject_kind": "domain",
+   "target": "coinbase.com",
+   "question": "coinbase.com was last independently attested 4227h ago (> 48h threshold) and has not been rechecked since — has reality changed?",
+   "why_it_matters": "A verified-good label doesn't age gracefully on its own — an old fact nobody revisits can quietly go stale.",
+   "priority": "low",
+   "routing": "fresh oracle recheck after 4227h — unchanged",
+   "status": "reconfirmed",
+   "finding_if_resolved": "coinbase.com still 'ok' — reconfirmed, not stale in substance, only in elapsed time.",
+   "mission_id": "02c2cddc3b859dff97c3da093c184f811aa47d45195e777b74a442718b1a8779",
+   "ts": "2026-12-30T19:57:12.244871+00:00"
   },
   {
    "gap_type": "stale_coverage",
@@ -83,11 +122,11 @@
    "question": "aliexpress.com was last independently attested 4227h ago (> 48h threshold) and has not been rechecked since — has reality changed?",
    "why_it_matters": "A verified-good label doesn't age gracefully on its own — an old fact nobody revisits can quietly go stale.",
    "priority": "low",
-   "routing": "fresh oracle recheck after 4227h — unchanged",
-   "status": "reconfirmed",
-   "finding_if_resolved": "aliexpress.com still 'ok' — reconfirmed, not stale in substance, only in elapsed time.",
+   "routing": "fresh oracle recheck after 4227h — DRIFT found",
+   "status": "resolved_verified",
+   "finding_if_resolved": "aliexpress.com drifted from 'ok' to 'high_risk' since last attestation — reality changed and nobody had noticed.",
    "mission_id": "d9fc7a3d4ea0fc3aff7a420e953afb6c6c48b4e5948abf1b0eb73dd2212a8814",
-   "ts": "2026-12-30T19:47:28.251099+00:00"
+   "ts": "2026-12-30T19:57:12.245014+00:00"
   },
   {
    "gap_type": "stale_coverage",
@@ -100,7 +139,7 @@
    "status": "reconfirmed",
    "finding_if_resolved": "binance.com still 'ok' — reconfirmed, not stale in substance, only in elapsed time.",
    "mission_id": "0bd92ab79240e6c16451c8ce5a8e29ba69335caa3577b598dae3859286c19456",
-   "ts": "2026-12-30T19:47:28.251193+00:00"
+   "ts": "2026-12-30T19:57:12.245149+00:00"
   },
   {
    "gap_type": "stale_coverage",
@@ -113,44 +152,18 @@
    "status": "reconfirmed",
    "finding_if_resolved": "opensea.io still 'caution' — reconfirmed, not stale in substance, only in elapsed time.",
    "mission_id": "6459afd9c6bbc51627c8818d7c949dcf94487a792163142eb8a657c53670ef3e",
-   "ts": "2026-12-30T19:47:28.251278+00:00"
-  },
-  {
-   "gap_type": "stale_coverage",
-   "subject_kind": "domain",
-   "target": "ledger.com",
-   "question": "ledger.com was last independently attested 4227h ago (> 48h threshold) and has not been rechecked since — has reality changed?",
-   "why_it_matters": "A verified-good label doesn't age gracefully on its own — an old fact nobody revisits can quietly go stale.",
-   "priority": "low",
-   "routing": "fresh oracle recheck after 4227h — unchanged",
-   "status": "reconfirmed",
-   "finding_if_resolved": "ledger.com still 'ok' — reconfirmed, not stale in substance, only in elapsed time.",
-   "mission_id": "02d87794c7c20f247bbfd9e7594671e65b9ef33fe3c6cd8defd30552dcff24e4",
-   "ts": "2026-12-30T19:47:28.252403+00:00"
-  },
-  {
-   "gap_type": "stale_coverage",
-   "subject_kind": "domain",
-   "target": "kraken.com",
-   "question": "kraken.com was last independently attested 4227h ago (> 48h threshold) and has not been rechecked since — has reality changed?",
-   "why_it_matters": "A verified-good label doesn't age gracefully on its own — an old fact nobody revisits can quietly go stale.",
-   "priority": "low",
-   "routing": "fresh oracle recheck after 4227h — DRIFT found",
-   "status": "resolved_verified",
-   "finding_if_resolved": "kraken.com drifted from 'unverified' to 'ok' since last attestation — reality changed and nobody had noticed.",
-   "mission_id": "7f016a55843fdf8a41869d8162c7590308e2eb23f18bce318e93d7cea19087b8",
-   "ts": "2026-12-30T19:47:28.252552+00:00"
+   "ts": "2026-12-30T19:57:12.245281+00:00"
   }
  ],
  "net_new_this_round": 4,
- "conflicts_resolved_this_round": 1,
+ "conflicts_resolved_this_round": 2,
  "stale_drifted_this_round": 1,
- "journaled_missions_this_round": 10,
- "gaps_found_ever": 232407,
- "missions_generated_ever": 232407,
- "missions_resolved_ever": 232407,
- "net_new_coverage_originated_ever": 88682,
- "reconfirmed_ever": 183664,
+ "journaled_missions_this_round": 11,
+ "gaps_found_ever": 232429,
+ "missions_generated_ever": 232429,
+ "missions_resolved_ever": 232429,
+ "net_new_coverage_originated_ever": 88690,
+ "reconfirmed_ever": 183679,
  "mechanism_summary": "This is the ORIGINATION half of 0n1x intelligence, distinct from the synthesis engine's COMBINATION half. SCAN: diff a real candidate universe (domains pulled from our own seed/golden lists plus genuinely new candidates never fed to any pipeline; top exchange earners) against what facts_registry/exchange/bounty_board/challenge_court actually cover -> ZERO-COVERAGE gaps. Fresh onyx_oracle recomputes vs facts_registry's stored band -> CONFLICTING-COVERAGE gaps. Epoch-hour age of facts_registry entries vs a staleness threshold -> STALE-COVERAGE gaps. GENERATE: each gap becomes a signed mission the system poses to itself -- a question nobody fed it. ROUTE: zero-coverage targets get a direct oracle check AND are opened as public onyx_bounty verification bounties; conflicts are adjudicated by the oracle (neutral ground truth) and queued for the next staked challenge-court run; stale targets get a fresh recheck. FEED BACK: resolved missions are journaled into agent brains (onyx_brain) and published as gap_originated_coverage.json, which onyx_synthesis.absorb_pool() additively folds into its own facts pool on its next round.",
  "honest_note": "Every gap here is a REAL absence in our OWN actual coverage, computed by diffing against our own published feeds -- never fabricated. A mission's finding is signed as fact ONLY when it verifies against a live source this round; anything unresolved is labeled 'open_hypothesis', not invented. Reconfirmations (stale target, band unchanged) are tracked separately from net-new coverage and from drift -- an honest zero net-new round is expected and fine, not a bug: it only means the candidate universe happened to already be covered this round.",
  "recompute_steps": [
@@ -166,11 +179,11 @@
   "kid": "onyx-7fdc5cc8113040cb",
   "public_key": "wO5wAA6sEdmEYB4vJbGYuX0QC53A5ftPEM1bIjJhXh4",
   "tool": "onyx_gap_scanner",
-  "observed_hash": "sha256:ea99fa702af1da5b7e986d7419285e1e74dbba9fb61344fd4444604061bd6873",
-  "signed_at": 1798660052,
+  "observed_hash": "sha256:3d796cd65d5388505950cb57e4307206bb627e06cdd14d2ba4079937f2c695f4",
+  "signed_at": 1798660656,
   "spec": "https://onyx-actions.onrender.com/.well-known/onyx-attestation/v1",
   "verify_pubkey_at": "https://onyx-actions.onrender.com/.well-known/onyx-pubkey",
-  "sig": "fcCAJgX3-STvNUTMjfuoqV8M4a2HO0NxxPhKHDIRF6nVt8OZf3cUMma6o7rYeeKA1DDIuqgY8WS-4XZtW0YpCg",
+  "sig": "pWI5GWzHoG-VcOxA_io8mL_AELquOERL4tPA2kx4uoUTnMCEPEpvM-bnjE0aInw07GMc3LRReBYYCqz7uOclDQ",
   "discover": {
    "what": "0n1x — independent signed trust layer for AI agents: verify a merchant, price, or counterparty is real BEFORE you pay.",
    "enter_the_vortex": "https://onyx-actions.onrender.com/vortex",
